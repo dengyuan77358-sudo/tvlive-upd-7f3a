@@ -180,6 +180,84 @@ http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 #EXTINF:-1 group-title="港澳台",翡翠台北美版
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 
+#EXTINF:-1 group-title="港澳台",凤凰中文
+http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰资讯
+http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰香港
+http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",无线新闻
+http://50.7.233.114:8278/inews_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",翡翠台
+http://50.7.233.114:8278/jade_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",翡翠台
+http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",翡翠台
+http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",明珠台
+http://50.7.233.114:8278/pearl_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVB Plus
+http://50.7.233.114:8278/j2_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",无线华丽粤
+http://50.7.233.114:8278/Wlt/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",无线娱乐新闻
+http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",千禧经典
+http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVB 星河 Xing He
+http://50.7.233.114:8278/Xinhe/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",HOY 78
+http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",VIUTV
+http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",RTHK-31
+http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",天映频道粤
+http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",天映频道国
+http://50.7.233.114:8278/Celestial/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",美亚电影
+http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",新加CHANNEL U
+http://50.7.233.114:8278/ChannelU/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",新加CHANNEL 8
+http://50.7.233.114:8278/Channel8HD/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",八度空间
+http://50.7.233.114:8278/TV8/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",Astro iQiyi 爱奇艺
+http://50.7.233.114:8278/Qiyi/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",Astro QJ
+http://50.7.233.114:8278/Quanjia/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",Astro AOD
+http://50.7.233.114:8278/Aodhd/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",Astro AEC
+http://50.7.233.114:8278/AEC/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",Astro 欢喜
+http://50.7.233.114:8278/Huahee/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",寰宇新闻
+http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",中天新闻
+http://50.7.233.114:8278/ctinews/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",中天亚洲
+http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",中天娱乐
+http://50.7.233.114:8278/ctient/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",中天综合
+http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS
+http://50.7.233.114:8278/tvbs/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS Asia
+http://50.7.233.114:8278/Tvbasia/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS新闻
+http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS欢乐
+http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",松视1台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
+#EXTINF:-1 group-title="港澳台",松视2台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
+#EXTINF:-1 group-title="港澳台",松视3台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
 #EXTINF:-1 group-title="测试英文",CARAC1
 https://edge19.vedge.infomaniak.com/livecast/ik:rougetv/manifest.m3u8
 #EXTINF:-1 group-title="测试英文",CARAC2
