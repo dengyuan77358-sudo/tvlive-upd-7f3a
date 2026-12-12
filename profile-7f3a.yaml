@@ -1,0 +1,1401 @@
+# ============================================================
+# mirolink 软路由完整版 · OpenClash / Clash.Meta 专用
+# 分流逻辑：局域网直连 / 国内直连 / 国外走代理
+# 用法：OpenClash → 配置文件 → 上传本文件 → 启用
+# 说明：节点端口按路由器优化，未写死 DNS 监听，由 OpenClash 接管
+# ============================================================
+mixed-port: 7890
+socks-port: 7891
+redir-port: 7892
+tproxy-port: 7893
+allow-lan: true
+bind-address: "*"
+mode: rule
+log-level: warning
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: "off"
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "+.local"
+    - "localhost.ptlogin2.qq.com"
+    - "*.msftconnecttest.com"
+    - "*.msftncsi.com"
+    - "time.*.com"
+    - "ntp.*.com"
+    - "+.ntp.org"
+    - "time1.cloud.tencent.com"
+    - "+.pool.ntp.org"
+    - "stun.*.*"
+    - "stun.*.*.*"
+    - "+.stun.*.*"
+    - "+.srv.nintendo.net"
+    - "+.stun.playstation.net"
+    - "*.battlenet.com.cn"
+    - "+.qq.com"
+    - "+.tencent.com"
+    - "+.gtimg.com"
+    - "+.baidu.com"
+    - "+.bdstatic.com"
+    - "+.taobao.com"
+    - "+.tmall.com"
+    - "+.alipay.com"
+    - "+.alicdn.com"
+    - "+.jd.com"
+    - "+.bilibili.com"
+    - "+.hdslb.com"
+    - "+.zhihu.com"
+    - "+.163.com"
+    - "+.126.net"
+    - "+.aliyun.com"
+    - "+.aliyuncs.com"
+    - "+.douyin.com"
+    - "+.xiaomi.com"
+    - "+.huawei.com"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://doh.pub/dns-query
+    - 223.5.5.5
+  fallback:
+    - https://dns.google/dns-query
+    - https://1.1.1.1/dns-query
+    - https://doh.opendns.com/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/8
+
+proxies:
+- name: "🇯🇵日本•移联01"
+  type: "vless"
+  server: "chuixuevl1.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "updates.cdn-apple.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "safari"
+  reality-opts:
+    public-key: "70V0gDLKL3niFsNn__9MQhPMCTB_M4kNdbOKNIulii4"
+    short-id: "3191b53b"
+- name: "🇺🇸United States 01"
+  type: "vless"
+  server: "us1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "0_UOGGSOr0NZqCA-nQo-Ct0MjQPfghmBL_sh6XU5pW8"
+    short-id: "12c6d298a70f28a2"
+- name: "🇯🇵日本•移联02"
+  type: "vless"
+  server: "chuixuevl2.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "updates.cdn-apple.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "XKNiiKGcjlO5JmFjfXAyWj3utWzrVJRRmoiCF_pVPDQ"
+    short-id: "471edb92"
+- name: "🇺🇸United States 02"
+  type: "vless"
+  server: "us2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "w5egR8fKNXrEJns2AfwStSzRQ9yHY_invtW7tnqm8Dk"
+    short-id: "12c6d298a70f28a2"
+- name: "🇸🇬新加坡•移联01"
+  type: "vless"
+  server: "chuixuevl5.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "safari"
+  reality-opts:
+    public-key: "230FTZ3Ru5jE7nCLs4KAhEQiBM_EpBp7O9_NG3u7ERc"
+    short-id: "d5740dcf"
+- name: "🇺🇸United States 03"
+  type: "vless"
+  server: "us3.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Xxlyh5wfeoNPedBBkb8Sq8rjGEwmNHfE-sVyU7pJEnA"
+    short-id: "12c6d298a70f28a2"
+- name: "🇸🇬新加坡•移联02"
+  type: "vless"
+  server: "chuixuevl6.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "NuSMwFxLxd9qfns2RiEYN-fJ-UUqbzQbmNSO9RAPzRc"
+    short-id: "e49dd779"
+- name: "🇺🇸United States 04"
+  type: "vless"
+  server: "us4.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "download-porter.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "zyuUbkfNG5nWHUVIVjGCCYIs85gKcxho6vmHKXVMIWA"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰香港•移联01"
+  type: "vless"
+  server: "chuixuevl9.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "safari"
+  reality-opts:
+    public-key: "Bt8p1w1P5zWruU_Blg11Y0bBiB7mHy6-4GZLZtPeREw"
+    short-id: "b2248634"
+- name: "🇲🇾Malaysia 01"
+  type: "vless"
+  server: "my1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.setel.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰香港•移联02"
+  type: "vless"
+  server: "chuixuevl10.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "888QlOQEHED3U5VxsxhV_VXnpfADETzFK9UDN6ah_SA"
+    short-id: "c2024015"
+- name: "🇲🇾Malaysia 02"
+  type: "vless"
+  server: "my2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.setel.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "R6q8qhMxgq3ynJPUgudaRkcDXj0qgoc_UU1N0SWGLwM"
+    short-id: "12c6d298a70f28a2"
+- name: "🇨🇳台湾•移联01"
+  type: "vless"
+  server: "chuixuevl13.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "safari"
+  reality-opts:
+    public-key: "x5IsvrCQ4FHXVbMDyPGwAhz6WXpIVmbLTnXy75NnaBs"
+    short-id: "811796cb"
+- name: "🇸🇬Singapore 01"
+  type: "vless"
+  server: "sg1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "sg-hyp-api.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "vUhHTgZiXSho6Nv84w_JZW7Mo7XjJr0TsOBf19Dpols"
+    short-id: "12c6d298a70f28a2"
+- name: "🇰🇷韩国•移联01"
+  type: "vless"
+  server: "chuixuevl15.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "fn0ZwK-F94hdTCZvJfZ7uLsDrWqdwBmV6rYLgOP5YTQ"
+    short-id: "ecd3afe5"
+- name: "🇸🇬Singapore 02"
+  type: "vless"
+  server: "sg2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "sg-hyp-api.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Oh-r_LCdfRhSzm9zQEv-0jMO57hebZJzOmSTTGveh2c"
+    short-id: "12c6d298a70f28a2"
+- name: "🇺🇸美国•移联01"
+  type: "vless"
+  server: "chuixuevl17.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "DUrmcdsv85_SgKUm7w5vjyd8m6WgHkpmumfrfPQCTxQ"
+    short-id: "78a81ddc"
+- name: "🇸🇬Singapore 03"
+  type: "vless"
+  server: "sg3.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "mms.vod.susercontent.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "kEB6pxifWUD0HpIyATtcDxthaQLkheek46bkIxPyDV0"
+    short-id: "12c6d298a70f28a2"
+- name: "🇬🇧英国•移联01"
+  type: "vless"
+  server: "chuixuevl20.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "safari"
+  reality-opts:
+    public-key: "8kEyxV5uB0TQzUbTw2olPNb0tLmAcLlwoRilMdnsGDA"
+    short-id: "c4cd3ee1"
+- name: "🇸🇬Singapore 04"
+  type: "vless"
+  server: "sg4.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "mms.vod.susercontent.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "1PreFAh7nw0pDyzGHhWHaxnWHrRYIRv0rSXDpI90JV0"
+    short-id: "12c6d298a70f28a2"
+- name: "🇩🇪德国•移联01"
+  type: "vless"
+  server: "chuixuevl22.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "cdn-dynmedia-1.microsoft.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "ios"
+  reality-opts:
+    public-key: "ob_T9VBi0SdFhWh8MfyRnnjqoyvBpjrt10RcT-49hmc"
+    short-id: "f4008fa8"
+- name: "🇯🇵Japan 01"
+  type: "vless"
+  server: "jp1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.capcom.co.jp"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "0gYZJnHAz7yMRQjZH5Twd9ETHfKjzQimUgbzb1yLlhM"
+    short-id: "12c6d298a70f28a2"
+- name: "🇯🇵日本•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-jp1.cyberguard-u1s1.top"
+  client-fingerprint: "ios"
+  ws-opts:
+    path: "/chuixue/jp1"
+    headers:
+      Host: "vipjp1.cyberguard-u1s1.top"
+- name: "🇯🇵Japan 02"
+  type: "vless"
+  server: "jp2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.capcom.co.jp"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "3yorIs_psiYbIeESwMdne5mPe2JVzeNOpDa2IJxQ-Es"
+    short-id: "12c6d298a70f28a2"
+- name: "🇯🇵日本•电信02"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-jp2.cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/jp2"
+    headers:
+      Host: "vipjp2.cyberguard-u1s1.top"
+- name: "🇯🇵Japan 03"
+  type: "vless"
+  server: "jp3.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.bandainamcoent.co.jp"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "HtrHyKJvjeh9xNVlNXidqFra8n_DhlL8EGu4ERst8QI"
+    short-id: "12c6d298a70f28a2"
+- name: "🇸🇬新加坡•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-sg1.cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/sg1"
+    headers:
+      Host: "vipsg1.cyberguard-u1s1.top"
+- name: "🇯🇵Japan 04"
+  type: "vless"
+  server: "jp4.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.bandainamcoent.co.jp"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "qkSw1mYeebLzLGFAxnSu0CuNaSQXdhR-doksZoqEniA"
+    short-id: "12c6d298a70f28a2"
+- name: "🇸🇬新加坡•电信02"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-sg2.cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/sg2"
+    headers:
+      Host: "vipsg2.cyberguard-u1s1.top"
+- name: "🇰🇷Korea 01"
+  type: "vless"
+  server: "kr1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.coway.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "7wI0UsM_xv7YfQ1yfBRVEaSpegvoGZeCzPgz_4kmDxY"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰香港•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-hk1.cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/hk1"
+    headers:
+      Host: "viphk1.cyberguard-u1s1.top"
+- name: "🇰🇷Korea 02"
+  type: "vless"
+  server: "kr2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.coway.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "6pZxjabeHoyJlsc2cP3Q5YK7G0bIOQwzWFyiarbUQXc"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰香港•电信02"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-hk2.cyberguard-u1s1.top"
+  client-fingerprint: "ios"
+  ws-opts:
+    path: "/chuixue/hk2"
+    headers:
+      Host: "viphk2.cyberguard-u1s1.top"
+- name: "🇳🇱Netherlands 01"
+  type: "vless"
+  server: "nl1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.philips.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "AFQAIB5u9Uu6nf9fkP1BdcSHivSuUv97l4FH-LoFYgw"
+    short-id: "12c6d298a70f28a2"
+- name: "🇨🇳台湾•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-tw1.cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/tw1"
+    headers:
+      Host: "viptw1.cyberguard-u1s1.top"
+- name: "🇳🇱Netherlands 02"
+  type: "vless"
+  server: "nl2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.philips.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Ncb78PVwvwU2tB1eiOlJd0ZCG2CbqG7-dPIHztlq2yM"
+    short-id: "12c6d298a70f28a2"
+- name: "🇰🇷韩国•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-kr1.cyberguard-u1s1.top"
+  client-fingerprint: "ios"
+  ws-opts:
+    path: "/chuixue/kr1"
+    headers:
+      Host: "vipkr1.cyberguard-u1s1.top"
+- name: "🇬🇧United Kingdom 01"
+  type: "vless"
+  server: "uk1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.bp.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "WXKNF5XZXBoydtaffIr0kjrYwoE0qOnqmU6A-Ix1lXI"
+    short-id: "12c6d298a70f28a2"
+- name: "🇺🇸美国•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "vip-us1.cyberguard-u1s1.top"
+  client-fingerprint: "ios"
+  ws-opts:
+    path: "/chuixue/us1"
+    headers:
+      Host: "vipus1.cyberguard-u1s1.top"
+- name: "🇬🇧United Kingdom 02"
+  type: "vless"
+  server: "uk2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.bp.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "QdYs12kmf0mAXNOEPgMpLN5dbZUlgvRK2zCqynOmqBk"
+    short-id: "12c6d298a70f28a2"
+- name: "🇬🇧英国•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "cyberguard-u1s1.top"
+  client-fingerprint: "ios"
+  ws-opts:
+    path: "/chuixue/gb1"
+    headers:
+      Host: "vipgb1.cyberguard-u1s1.top"
+- name: "🇭🇰Hong Kong 03"
+  type: "vless"
+  server: "hk3.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "hk4e-launcher-static.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "zV4Sja0iajpdzkR1iBMbI7RRWL2nlpgwGOtirQSG-zc"
+    short-id: "12c6d298a70f28a2"
+- name: "🇩🇪德国•电信01"
+  type: "vless"
+  server: "chuixuecf.blowingsnowclouds.cc"
+  port: 443
+  uuid: "de052dce-f43b-4dc6-bdd7-0bfe8525e18e"
+  network: "ws"
+  udp: true
+  tls: true
+  servername: "cyberguard-u1s1.top"
+  client-fingerprint: "safari"
+  ws-opts:
+    path: "/chuixue/de1"
+    headers:
+      Host: "vipde1.cyberguard-u1s1.top"
+- name: "🇭🇰Hong Kong 04"
+  type: "vless"
+  server: "hk4.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "hk4e-launcher-static.hoyoverse.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "KhRbgahSFqlPKB6QNp9QYb4oXMy2SIgi440tm6iFZHA"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰Hong Kong 05"
+  type: "vless"
+  server: "hk5.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "api.watsons.com.hk"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "fowOEe6gm6S6hK_qnsR8WozN5p0KcMXj3XO-HstwqDE"
+    short-id: "12c6d298a70f28a2"
+- name: "🇭🇰Hong Kong 06"
+  type: "vless"
+  server: "hk6.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "api.watsons.com.hk"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "SGUc1-48x12C0P2qBBh6K1ii6GhPLPoL7eY3Lt6A0mI"
+    short-id: "12c6d298a70f28a2"
+- name: "🇹🇼Taiwan 03"
+  type: "vless"
+  server: "tw3.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "dlcdnets.asus.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "JE82iOR_U_H7ffxJ5yfoxXeRkMlE-aVu1wxR7n6jrVM"
+    short-id: "12c6d298a70f28a2"
+- name: "🇹🇼Taiwan 04"
+  type: "vless"
+  server: "tw4.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "dlcdnets.asus.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "IqsN_cPeCP6oEXtYQMMWBiUim-r9lxq7YGj_mE3992g"
+    short-id: "12c6d298a70f28a2"
+- name: "🇩🇪Germany 01"
+  type: "vless"
+  server: "de1.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.siemens.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "aEAdhhksLgyI_GWf7l_ES5hMZhigMAIWBn9emSXdaHc"
+    short-id: "12c6d298a70f28a2"
+- name: "🇩🇪Germany 02"
+  type: "vless"
+  server: "de2.oh-node.com"
+  port: 443
+  uuid: "7da4cf91-6c88-4dba-ae92-ee630e9b5f5c"
+  network: "tcp"
+  udp: true
+  tls: true
+  servername: "www.siemens.com"
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "JH9UnU0LFCDS3Q8zR7dhQDYrQ4iZGDgDB-sQcQ1q-kA"
+    short-id: "12c6d298a70f28a2"
+
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+    - "♻️ 自动选择"
+    - "🔯 故障转移"
+    - "🇭🇰 香港"
+    - "🇯🇵 日本"
+    - "🇸🇬 新加坡"
+    - "🇺🇸 美国"
+    - "🇨🇳 台湾"
+    - "🇰🇷 韩国"
+    - "🇬🇧 英国"
+    - "🇩🇪 德国"
+    - "🇳🇱 荷兰"
+    - "🇲🇾 马来西亚"
+    - "DIRECT"
+- name: ♻️ 自动选择
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇯🇵日本•移联01"
+    - "🇺🇸United States 01"
+    - "🇯🇵日本•移联02"
+    - "🇺🇸United States 02"
+    - "🇸🇬新加坡•移联01"
+    - "🇺🇸United States 03"
+    - "🇸🇬新加坡•移联02"
+    - "🇺🇸United States 04"
+    - "🇭🇰香港•移联01"
+    - "🇲🇾Malaysia 01"
+    - "🇭🇰香港•移联02"
+    - "🇲🇾Malaysia 02"
+    - "🇨🇳台湾•移联01"
+    - "🇸🇬Singapore 01"
+    - "🇰🇷韩国•移联01"
+    - "🇸🇬Singapore 02"
+    - "🇺🇸美国•移联01"
+    - "🇸🇬Singapore 03"
+    - "🇬🇧英国•移联01"
+    - "🇸🇬Singapore 04"
+    - "🇩🇪德国•移联01"
+    - "🇯🇵Japan 01"
+    - "🇯🇵日本•电信01"
+    - "🇯🇵Japan 02"
+    - "🇯🇵日本•电信02"
+    - "🇯🇵Japan 03"
+    - "🇸🇬新加坡•电信01"
+    - "🇯🇵Japan 04"
+    - "🇸🇬新加坡•电信02"
+    - "🇰🇷Korea 01"
+    - "🇭🇰香港•电信01"
+    - "🇰🇷Korea 02"
+    - "🇭🇰香港•电信02"
+    - "🇳🇱Netherlands 01"
+    - "🇨🇳台湾•电信01"
+    - "🇳🇱Netherlands 02"
+    - "🇰🇷韩国•电信01"
+    - "🇬🇧United Kingdom 01"
+    - "🇺🇸美国•电信01"
+    - "🇬🇧United Kingdom 02"
+    - "🇬🇧英国•电信01"
+    - "🇭🇰Hong Kong 03"
+    - "🇩🇪德国•电信01"
+    - "🇭🇰Hong Kong 04"
+    - "🇭🇰Hong Kong 05"
+    - "🇭🇰Hong Kong 06"
+    - "🇹🇼Taiwan 03"
+    - "🇹🇼Taiwan 04"
+    - "🇩🇪Germany 01"
+    - "🇩🇪Germany 02"
+- name: 🔯 故障转移
+  type: fallback
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇯🇵日本•移联01"
+    - "🇺🇸United States 01"
+    - "🇯🇵日本•移联02"
+    - "🇺🇸United States 02"
+    - "🇸🇬新加坡•移联01"
+    - "🇺🇸United States 03"
+    - "🇸🇬新加坡•移联02"
+    - "🇺🇸United States 04"
+    - "🇭🇰香港•移联01"
+    - "🇲🇾Malaysia 01"
+    - "🇭🇰香港•移联02"
+    - "🇲🇾Malaysia 02"
+    - "🇨🇳台湾•移联01"
+    - "🇸🇬Singapore 01"
+    - "🇰🇷韩国•移联01"
+    - "🇸🇬Singapore 02"
+    - "🇺🇸美国•移联01"
+    - "🇸🇬Singapore 03"
+    - "🇬🇧英国•移联01"
+    - "🇸🇬Singapore 04"
+    - "🇩🇪德国•移联01"
+    - "🇯🇵Japan 01"
+    - "🇯🇵日本•电信01"
+    - "🇯🇵Japan 02"
+    - "🇯🇵日本•电信02"
+    - "🇯🇵Japan 03"
+    - "🇸🇬新加坡•电信01"
+    - "🇯🇵Japan 04"
+    - "🇸🇬新加坡•电信02"
+    - "🇰🇷Korea 01"
+    - "🇭🇰香港•电信01"
+    - "🇰🇷Korea 02"
+    - "🇭🇰香港•电信02"
+    - "🇳🇱Netherlands 01"
+    - "🇨🇳台湾•电信01"
+    - "🇳🇱Netherlands 02"
+    - "🇰🇷韩国•电信01"
+    - "🇬🇧United Kingdom 01"
+    - "🇺🇸美国•电信01"
+    - "🇬🇧United Kingdom 02"
+    - "🇬🇧英国•电信01"
+    - "🇭🇰Hong Kong 03"
+    - "🇩🇪德国•电信01"
+    - "🇭🇰Hong Kong 04"
+    - "🇭🇰Hong Kong 05"
+    - "🇭🇰Hong Kong 06"
+    - "🇹🇼Taiwan 03"
+    - "🇹🇼Taiwan 04"
+    - "🇩🇪Germany 01"
+    - "🇩🇪Germany 02"
+- name: 🇭🇰 香港
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇭🇰香港•移联01"
+    - "🇭🇰香港•移联02"
+    - "🇭🇰香港•电信01"
+    - "🇭🇰香港•电信02"
+    - "🇭🇰Hong Kong 03"
+    - "🇭🇰Hong Kong 04"
+    - "🇭🇰Hong Kong 05"
+    - "🇭🇰Hong Kong 06"
+- name: 🇯🇵 日本
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇯🇵日本•移联01"
+    - "🇯🇵日本•移联02"
+    - "🇯🇵Japan 01"
+    - "🇯🇵日本•电信01"
+    - "🇯🇵Japan 02"
+    - "🇯🇵日本•电信02"
+    - "🇯🇵Japan 03"
+    - "🇯🇵Japan 04"
+- name: 🇸🇬 新加坡
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇸🇬新加坡•移联01"
+    - "🇸🇬新加坡•移联02"
+    - "🇸🇬Singapore 01"
+    - "🇸🇬Singapore 02"
+    - "🇸🇬Singapore 03"
+    - "🇸🇬Singapore 04"
+    - "🇸🇬新加坡•电信01"
+    - "🇸🇬新加坡•电信02"
+- name: 🇺🇸 美国
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇺🇸United States 01"
+    - "🇺🇸United States 02"
+    - "🇺🇸United States 03"
+    - "🇺🇸United States 04"
+    - "🇺🇸美国•移联01"
+    - "🇺🇸美国•电信01"
+- name: 🇨🇳 台湾
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇨🇳台湾•移联01"
+    - "🇨🇳台湾•电信01"
+    - "🇹🇼Taiwan 03"
+    - "🇹🇼Taiwan 04"
+- name: 🇰🇷 韩国
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇰🇷韩国•移联01"
+    - "🇰🇷Korea 01"
+    - "🇰🇷Korea 02"
+    - "🇰🇷韩国•电信01"
+- name: 🇬🇧 英国
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇬🇧英国•移联01"
+    - "🇬🇧United Kingdom 01"
+    - "🇬🇧United Kingdom 02"
+    - "🇬🇧英国•电信01"
+- name: 🇩🇪 德国
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇩🇪德国•移联01"
+    - "🇩🇪德国•电信01"
+    - "🇩🇪Germany 01"
+    - "🇩🇪Germany 02"
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇳🇱Netherlands 01"
+    - "🇳🇱Netherlands 02"
+- name: 🇲🇾 马来西亚
+  type: url-test
+  url: "http://www.gstatic.com/generate_204"
+  interval: 300
+  tolerance: 50
+  proxies:
+    - "🇲🇾Malaysia 01"
+    - "🇲🇾Malaysia 02"
+- name: 📺 流媒体
+  type: select
+  proxies:
+    - "🚀 节点选择"
+    - "♻️ 自动选择"
+    - "🇭🇰 香港"
+    - "🇯🇵 日本"
+    - "🇸🇬 新加坡"
+    - "🇺🇸 美国"
+    - "🇨🇳 台湾"
+    - "🇰🇷 韩国"
+    - "🇬🇧 英国"
+    - "🇩🇪 德国"
+    - "🇳🇱 荷兰"
+    - "🇲🇾 马来西亚"
+- name: 🤖 AI 服务
+  type: select
+  proxies:
+    - "♻️ 自动选择"
+    - "🇺🇸 美国"
+    - "🇯🇵 日本"
+    - "🇸🇬 新加坡"
+    - "🇭🇰 香港"
+    - "🚀 节点选择"
+- name: 💬 Telegram
+  type: select
+  proxies:
+    - "🚀 节点选择"
+    - "♻️ 自动选择"
+    - "🇸🇬 新加坡"
+    - "🇭🇰 香港"
+    - "🇯🇵 日本"
+- name: 🍎 苹果服务
+  type: select
+  proxies:
+    - "DIRECT"
+    - "🚀 节点选择"
+    - "♻️ 自动选择"
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+    - "REJECT"
+    - "DIRECT"
+- name: 🎯 全球直连
+  type: select
+  proxies:
+    - "DIRECT"
+    - "🚀 节点选择"
+
+
+rules:
+# ---- 局域网 / 保留地址 ----
+- DOMAIN-SUFFIX,local,🎯 全球直连
+- DOMAIN-SUFFIX,lan,🎯 全球直连
+- DOMAIN,localhost,🎯 全球直连
+- IP-CIDR,127.0.0.0/8,🎯 全球直连,no-resolve
+- IP-CIDR,10.0.0.0/8,🎯 全球直连,no-resolve
+- IP-CIDR,172.16.0.0/12,🎯 全球直连,no-resolve
+- IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
+- IP-CIDR,100.64.0.0/10,🎯 全球直连,no-resolve
+- IP-CIDR,169.254.0.0/16,🎯 全球直连,no-resolve
+- IP-CIDR,224.0.0.0/4,🎯 全球直连,no-resolve
+- IP-CIDR,255.255.255.255/32,🎯 全球直连,no-resolve
+- DST-PORT,123,🎯 全球直连
+
+# ---- 广告拦截 ----
+- DOMAIN-SUFFIX,doubleclick.net,🛑 广告拦截
+- DOMAIN-SUFFIX,googleadservices.com,🛑 广告拦截
+- DOMAIN-SUFFIX,googlesyndication.com,🛑 广告拦截
+- DOMAIN-SUFFIX,google-analytics.com,🛑 广告拦截
+- DOMAIN-SUFFIX,googletagmanager.com,🛑 广告拦截
+- DOMAIN-SUFFIX,adservice.google.com,🛑 广告拦截
+- DOMAIN-SUFFIX,pagead2.googlesyndication.com,🛑 广告拦截
+- DOMAIN-SUFFIX,analytics.google.com,🛑 广告拦截
+- DOMAIN-SUFFIX,scorecardresearch.com,🛑 广告拦截
+- DOMAIN-SUFFIX,quantserve.com,🛑 广告拦截
+- DOMAIN-SUFFIX,criteo.com,🛑 广告拦截
+- DOMAIN-SUFFIX,criteo.net,🛑 广告拦截
+- DOMAIN-SUFFIX,taboola.com,🛑 广告拦截
+- DOMAIN-SUFFIX,outbrain.com,🛑 广告拦截
+- DOMAIN-SUFFIX,adsrvr.org,🛑 广告拦截
+- DOMAIN-SUFFIX,adnxs.com,🛑 广告拦截
+- DOMAIN-SUFFIX,rubiconproject.com,🛑 广告拦截
+- DOMAIN-SUFFIX,pubmatic.com,🛑 广告拦截
+- DOMAIN-SUFFIX,openx.net,🛑 广告拦截
+- DOMAIN-SUFFIX,casalemedia.com,🛑 广告拦截
+- DOMAIN-SUFFIX,moatads.com,🛑 广告拦截
+- DOMAIN-SUFFIX,adcolony.com,🛑 广告拦截
+- DOMAIN-SUFFIX,applovin.com,🛑 广告拦截
+- DOMAIN-SUFFIX,unityads.unity3d.com,🛑 广告拦截
+- DOMAIN-SUFFIX,vungle.com,🛑 广告拦截
+- DOMAIN-SUFFIX,ironsrc.com,🛑 广告拦截
+- DOMAIN-SUFFIX,chartboost.com,🛑 广告拦截
+- DOMAIN-SUFFIX,inmobi.com,🛑 广告拦截
+- DOMAIN-SUFFIX,startappservice.com,🛑 广告拦截
+- DOMAIN-SUFFIX,umeng.com,🛑 广告拦截
+- DOMAIN-SUFFIX,umengcloud.com,🛑 广告拦截
+- DOMAIN-SUFFIX,cnzz.com,🛑 广告拦截
+- DOMAIN-SUFFIX,pos.baidu.com,🛑 广告拦截
+- DOMAIN-SUFFIX,cpro.baidu.com,🛑 广告拦截
+- DOMAIN-SUFFIX,hm.baidu.com,🛑 广告拦截
+- DOMAIN-SUFFIX,eclick.baidu.com,🛑 广告拦截
+- DOMAIN-SUFFIX,tanx.com,🛑 广告拦截
+- DOMAIN-SUFFIX,alimama.com,🛑 广告拦截
+- DOMAIN-SUFFIX,mmstat.com,🛑 广告拦截
+- DOMAIN-SUFFIX,simba.taobao.com,🛑 广告拦截
+- DOMAIN-SUFFIX,log.mmstat.com,🛑 广告拦截
+
+# ---- 苹果 ----
+- DOMAIN-SUFFIX,apple.com,🍎 苹果服务
+- DOMAIN-SUFFIX,icloud.com,🍎 苹果服务
+- DOMAIN-SUFFIX,icloud-content.com,🍎 苹果服务
+- DOMAIN-SUFFIX,mzstatic.com,🍎 苹果服务
+- DOMAIN-SUFFIX,cdn-apple.com,🍎 苹果服务
+- DOMAIN-SUFFIX,aaplimg.com,🍎 苹果服务
+- DOMAIN-SUFFIX,apple-dns.net,🍎 苹果服务
+
+# ---- Telegram ----
+- DOMAIN-SUFFIX,telegram.org,💬 Telegram
+- DOMAIN-SUFFIX,telegram.me,💬 Telegram
+- DOMAIN-SUFFIX,t.me,💬 Telegram
+- DOMAIN-SUFFIX,tdesktop.com,💬 Telegram
+- DOMAIN-SUFFIX,telegra.ph,💬 Telegram
+- DOMAIN-SUFFIX,telegram-cdn.org,💬 Telegram
+- DOMAIN-SUFFIX,telesco.pe,💬 Telegram
+- DOMAIN-SUFFIX,tg.dev,💬 Telegram
+- IP-CIDR,91.108.4.0/22,💬 Telegram,no-resolve
+- IP-CIDR,91.108.8.0/22,💬 Telegram,no-resolve
+- IP-CIDR,91.108.12.0/22,💬 Telegram,no-resolve
+- IP-CIDR,91.108.16.0/22,💬 Telegram,no-resolve
+- IP-CIDR,91.108.20.0/22,💬 Telegram,no-resolve
+- IP-CIDR,91.108.56.0/22,💬 Telegram,no-resolve
+- IP-CIDR,149.154.160.0/20,💬 Telegram,no-resolve
+- IP-CIDR,185.76.151.0/24,💬 Telegram,no-resolve
+
+# ---- AI 服务 ----
+- DOMAIN-SUFFIX,openai.com,🤖 AI 服务
+- DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务
+- DOMAIN-SUFFIX,oaistatic.com,🤖 AI 服务
+- DOMAIN-SUFFIX,oaiusercontent.com,🤖 AI 服务
+- DOMAIN-SUFFIX,sora.com,🤖 AI 服务
+- DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务
+- DOMAIN-SUFFIX,claude.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,claudeusercontent.com,🤖 AI 服务
+- DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务
+- DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务
+- DOMAIN-SUFFIX,perplexity.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,x.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,grok.com,🤖 AI 服务
+- DOMAIN-SUFFIX,poe.com,🤖 AI 服务
+- DOMAIN-SUFFIX,huggingface.co,🤖 AI 服务
+- DOMAIN-SUFFIX,hf.co,🤖 AI 服务
+- DOMAIN-SUFFIX,replicate.com,🤖 AI 服务
+- DOMAIN-SUFFIX,midjourney.com,🤖 AI 服务
+- DOMAIN-SUFFIX,suno.com,🤖 AI 服务
+- DOMAIN-SUFFIX,elevenlabs.io,🤖 AI 服务
+- DOMAIN-SUFFIX,mistral.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,cohere.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,together.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,groq.com,🤖 AI 服务
+- DOMAIN-SUFFIX,openrouter.ai,🤖 AI 服务
+- DOMAIN-SUFFIX,cursor.com,🤖 AI 服务
+- DOMAIN-SUFFIX,cursor.sh,🤖 AI 服务
+
+# ---- 流媒体 ----
+- DOMAIN-SUFFIX,netflix.com,📺 流媒体
+- DOMAIN-SUFFIX,nflxvideo.net,📺 流媒体
+- DOMAIN-SUFFIX,nflximg.net,📺 流媒体
+- DOMAIN-SUFFIX,nflxext.com,📺 流媒体
+- DOMAIN-SUFFIX,nflxso.net,📺 流媒体
+- DOMAIN-SUFFIX,disneyplus.com,📺 流媒体
+- DOMAIN-SUFFIX,disney-plus.net,📺 流媒体
+- DOMAIN-SUFFIX,dssott.com,📺 流媒体
+- DOMAIN-SUFFIX,bamgrid.com,📺 流媒体
+- DOMAIN-SUFFIX,hulu.com,📺 流媒体
+- DOMAIN-SUFFIX,hbomax.com,📺 流媒体
+- DOMAIN-SUFFIX,max.com,📺 流媒体
+- DOMAIN-SUFFIX,discoveryplus.com,📺 流媒体
+- DOMAIN-SUFFIX,primevideo.com,📺 流媒体
+- DOMAIN-SUFFIX,aiv-cdn.net,📺 流媒体
+- DOMAIN-SUFFIX,aiv-delivery.net,📺 流媒体
+- DOMAIN-SUFFIX,youtube.com,📺 流媒体
+- DOMAIN-SUFFIX,youtu.be,📺 流媒体
+- DOMAIN-SUFFIX,ytimg.com,📺 流媒体
+- DOMAIN-SUFFIX,googlevideo.com,📺 流媒体
+- DOMAIN-SUFFIX,yt3.ggpht.com,📺 流媒体
+- DOMAIN-SUFFIX,spotify.com,📺 流媒体
+- DOMAIN-SUFFIX,scdn.co,📺 流媒体
+- DOMAIN-SUFFIX,tidal.com,📺 流媒体
+- DOMAIN-SUFFIX,soundcloud.com,📺 流媒体
+- DOMAIN-SUFFIX,deezer.com,📺 流媒体
+- DOMAIN-SUFFIX,twitch.tv,📺 流媒体
+- DOMAIN-SUFFIX,ttvnw.net,📺 流媒体
+- DOMAIN-SUFFIX,tiktok.com,📺 流媒体
+- DOMAIN-SUFFIX,tiktokv.com,📺 流媒体
+- DOMAIN-SUFFIX,tiktokcdn.com,📺 流媒体
+- DOMAIN-SUFFIX,muscdn.com,📺 流媒体
+- DOMAIN-SUFFIX,abema.tv,📺 流媒体
+- DOMAIN-SUFFIX,dmm.com,📺 流媒体
+- DOMAIN-SUFFIX,dmm.co.jp,📺 流媒体
+- DOMAIN-SUFFIX,niconico.jp,📺 流媒体
+
+# ---- 社交 / 常用国外服务 ----
+- DOMAIN-SUFFIX,x.com,🚀 节点选择
+- DOMAIN-SUFFIX,twitter.com,🚀 节点选择
+- DOMAIN-SUFFIX,twimg.com,🚀 节点选择
+- DOMAIN-SUFFIX,t.co,🚀 节点选择
+- DOMAIN-SUFFIX,x.com,🚀 节点选择
+- DOMAIN-SUFFIX,facebook.com,🚀 节点选择
+- DOMAIN-SUFFIX,fbcdn.net,🚀 节点选择
+- DOMAIN-SUFFIX,instagram.com,🚀 节点选择
+- DOMAIN-SUFFIX,cdninstagram.com,🚀 节点选择
+- DOMAIN-SUFFIX,threads.net,🚀 节点选择
+- DOMAIN-SUFFIX,whatsapp.com,🚀 节点选择
+- DOMAIN-SUFFIX,whatsapp.net,🚀 节点选择
+- DOMAIN-SUFFIX,whatsapp.org,🚀 节点选择
+- DOMAIN-SUFFIX,discord.com,🚀 节点选择
+- DOMAIN-SUFFIX,discordapp.com,🚀 节点选择
+- DOMAIN-SUFFIX,discord.gg,🚀 节点选择
+- DOMAIN-SUFFIX,discord.media,🚀 节点选择
+- DOMAIN-SUFFIX,line.me,🚀 节点选择
+- DOMAIN-SUFFIX,telegram.org,🚀 节点选择
+- DOMAIN-SUFFIX,signal.org,🚀 节点选择
+- DOMAIN-SUFFIX,snapchat.com,🚀 节点选择
+- DOMAIN-SUFFIX,pinterest.com,🚀 节点选择
+- DOMAIN-SUFFIX,tumblr.com,🚀 节点选择
+- DOMAIN-SUFFIX,minecraft.net,🚀 节点选择
+
+# ---- 谷歌 / 开发 / 技术站 ----
+- DOMAIN-SUFFIX,google.com,🚀 节点选择
+- DOMAIN-SUFFIX,googleapis.com,🚀 节点选择
+- DOMAIN-SUFFIX,gstatic.com,🚀 节点选择
+- DOMAIN-SUFFIX,googleusercontent.com,🚀 节点选择
+- DOMAIN-SUFFIX,ggpht.com,🚀 节点选择
+- DOMAIN-SUFFIX,gmail.com,🚀 节点选择
+- DOMAIN-SUFFIX,blogspot.com,🚀 节点选择
+- DOMAIN-SUFFIX,google.com.hk,🚀 节点选择
+- DOMAIN-SUFFIX,google.co.jp,🚀 节点选择
+- DOMAIN-SUFFIX,github.com,🚀 节点选择
+- DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择
+- DOMAIN-SUFFIX,githubassets.com,🚀 节点选择
+- DOMAIN-SUFFIX,github.io,🚀 节点选择
+- DOMAIN-SUFFIX,ghcr.io,🚀 节点选择
+- DOMAIN-SUFFIX,npmjs.com,🚀 节点选择
+- DOMAIN-SUFFIX,npmjs.org,🚀 节点选择
+- DOMAIN-SUFFIX,yarnpkg.com,🚀 节点选择
+- DOMAIN-SUFFIX,pypi.org,🚀 节点选择
+- DOMAIN-SUFFIX,pythonhosted.org,🚀 节点选择
+- DOMAIN-SUFFIX,docker.com,🚀 节点选择
+- DOMAIN-SUFFIX,docker.io,🚀 节点选择
+- DOMAIN-SUFFIX,gcr.io,🚀 节点选择
+- DOMAIN-SUFFIX,quay.io,🚀 节点选择
+- DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择
+- DOMAIN-SUFFIX,stackexchange.com,🚀 节点选择
+- DOMAIN-SUFFIX,medium.com,🚀 节点选择
+- DOMAIN-SUFFIX,reddit.com,🚀 节点选择
+- DOMAIN-SUFFIX,wikipedia.org,🚀 节点选择
+- DOMAIN-SUFFIX,wikimedia.org,🚀 节点选择
+- DOMAIN-SUFFIX,archive.org,🚀 节点选择
+- DOMAIN-SUFFIX,sourceforge.net,🚀 节点选择
+- DOMAIN-SUFFIX,jetbrains.com,🚀 节点选择
+- DOMAIN-SUFFIX,gradle.org,🚀 节点选择
+- DOMAIN-SUFFIX,maven.org,🚀 节点选择
+- DOMAIN-SUFFIX,crates.io,🚀 节点选择
+- DOMAIN-SUFFIX,golang.org,🚀 节点选择
+- DOMAIN-SUFFIX,go.dev,🚀 节点选择
+- DOMAIN-SUFFIX,rust-lang.org,🚀 节点选择
+- DOMAIN-SUFFIX,cloudflare.com,🚀 节点选择
+- DOMAIN-SUFFIX,cdnjs.cloudflare.com,🚀 节点选择
+- DOMAIN-SUFFIX,jsdelivr.net,🚀 节点选择
+- DOMAIN-SUFFIX,unpkg.com,🚀 节点选择
+- DOMAIN-SUFFIX,speedtest.net,🚀 节点选择
+- DOMAIN-SUFFIX,fast.com,🚀 节点选择
+
+# ---- 国内直连 ----
+- DOMAIN-SUFFIX,baidu.com,🎯 全球直连
+- DOMAIN-SUFFIX,bdstatic.com,🎯 全球直连
+- DOMAIN-SUFFIX,bdimg.com,🎯 全球直连
+- DOMAIN-SUFFIX,baidupcs.com,🎯 全球直连
+- DOMAIN-SUFFIX,qq.com,🎯 全球直连
+- DOMAIN-SUFFIX,qpic.cn,🎯 全球直连
+- DOMAIN-SUFFIX,qlogo.cn,🎯 全球直连
+- DOMAIN-SUFFIX,gtimg.com,🎯 全球直连
+- DOMAIN-SUFFIX,tencent.com,🎯 全球直连
+- DOMAIN-SUFFIX,weixin.com,🎯 全球直连
+- DOMAIN-SUFFIX,wechat.com,🎯 全球直连
+- DOMAIN-SUFFIX,taobao.com,🎯 全球直连
+- DOMAIN-SUFFIX,tmall.com,🎯 全球直连
+- DOMAIN-SUFFIX,alipay.com,🎯 全球直连
+- DOMAIN-SUFFIX,alipayobjects.com,🎯 全球直连
+- DOMAIN-SUFFIX,alibaba.com,🎯 全球直连
+- DOMAIN-SUFFIX,aliyun.com,🎯 全球直连
+- DOMAIN-SUFFIX,aliyuncs.com,🎯 全球直连
+- DOMAIN-SUFFIX,alicdn.com,🎯 全球直连
+- DOMAIN-SUFFIX,jd.com,🎯 全球直连
+- DOMAIN-SUFFIX,360buyimg.com,🎯 全球直连
+- DOMAIN-SUFFIX,pinduoduo.com,🎯 全球直连
+- DOMAIN-SUFFIX,yangkeduo.com,🎯 全球直连
+- DOMAIN-SUFFIX,meituan.com,🎯 全球直连
+- DOMAIN-SUFFIX,meituan.net,🎯 全球直连
+- DOMAIN-SUFFIX,dianping.com,🎯 全球直连
+- DOMAIN-SUFFIX,ele.me,🎯 全球直连
+- DOMAIN-SUFFIX,bilibili.com,🎯 全球直连
+- DOMAIN-SUFFIX,hdslb.com,🎯 全球直连
+- DOMAIN-SUFFIX,bilivideo.com,🎯 全球直连
+- DOMAIN-SUFFIX,b23.tv,🎯 全球直连
+- DOMAIN-SUFFIX,douyin.com,🎯 全球直连
+- DOMAIN-SUFFIX,bytedance.com,🎯 全球直连
+- DOMAIN-SUFFIX,ixigua.com,🎯 全球直连
+- DOMAIN-SUFFIX,toutiao.com,🎯 全球直连
+- DOMAIN-SUFFIX,snssdk.com,🎯 全球直连
+- DOMAIN-SUFFIX,zijieapi.com,🎯 全球直连
+- DOMAIN-SUFFIX,kuaishou.com,🎯 全球直连
+- DOMAIN-SUFFIX,gifshow.com,🎯 全球直连
+- DOMAIN-SUFFIX,xiaohongshu.com,🎯 全球直连
+- DOMAIN-SUFFIX,xhscdn.com,🎯 全球直连
+- DOMAIN-SUFFIX,weibo.com,🎯 全球直连
+- DOMAIN-SUFFIX,sina.com.cn,🎯 全球直连
+- DOMAIN-SUFFIX,sinaimg.cn,🎯 全球直连
+- DOMAIN-SUFFIX,sina.cn,🎯 全球直连
+- DOMAIN-SUFFIX,sohu.com,🎯 全球直连
+- DOMAIN-SUFFIX,163.com,🎯 全球直连
+- DOMAIN-SUFFIX,126.net,🎯 全球直连
+- DOMAIN-SUFFIX,126.com,🎯 全球直连
+- DOMAIN-SUFFIX,netease.com,🎯 全球直连
+- DOMAIN-SUFFIX,zhihu.com,🎯 全球直连
+- DOMAIN-SUFFIX,zhimg.com,🎯 全球直连
+- DOMAIN-SUFFIX,csdn.net,🎯 全球直连
+- DOMAIN-SUFFIX,juejin.cn,🎯 全球直连
+- DOMAIN-SUFFIX,gitee.com,🎯 全球直连
+- DOMAIN-SUFFIX,oschina.net,🎯 全球直连
+- DOMAIN-SUFFIX,cnblogs.com,🎯 全球直连
+- DOMAIN-SUFFIX,segmentfault.com,🎯 全球直连
+- DOMAIN-SUFFIX,mi.com,🎯 全球直连
+- DOMAIN-SUFFIX,xiaomi.com,🎯 全球直连
+- DOMAIN-SUFFIX,huawei.com,🎯 全球直连
+- DOMAIN-SUFFIX,hicloud.com,🎯 全球直连
+- DOMAIN-SUFFIX,oppo.com,🎯 全球直连
+- DOMAIN-SUFFIX,vivo.com,🎯 全球直连
+- DOMAIN-SUFFIX,realme.com,🎯 全球直连
+- DOMAIN-SUFFIX,meizu.com,🎯 全球直连
+- DOMAIN-SUFFIX,lenovo.com.cn,🎯 全球直连
+- DOMAIN-SUFFIX,lenovo.com,🎯 全球直连
+- DOMAIN-SUFFIX,thinkpad.com,🎯 全球直连
+- DOMAIN-SUFFIX,youku.com,🎯 全球直连
+- DOMAIN-SUFFIX,iqiyi.com,🎯 全球直连
+- DOMAIN-SUFFIX,qiyi.com,🎯 全球直连
+- DOMAIN-SUFFIX,mgtv.com,🎯 全球直连
+- DOMAIN-SUFFIX,pptv.com,🎯 全球直连
+- DOMAIN-SUFFIX,1905.com,🎯 全球直连
+- DOMAIN-SUFFIX,douban.com,🎯 全球直连
+- DOMAIN-SUFFIX,ximalaya.com,🎯 全球直连
+- DOMAIN-SUFFIX,qingting.fm,🎯 全球直连
+- DOMAIN-SUFFIX,ctrip.com,🎯 全球直连
+- DOMAIN-SUFFIX,qunar.com,🎯 全球直连
+- DOMAIN-SUFFIX,12306.cn,🎯 全球直连
+- DOMAIN-SUFFIX,xiaojukeji.com,🎯 全球直连
+- DOMAIN-SUFFIX,amap.com,🎯 全球直连
+- DOMAIN-SUFFIX,autohome.com.cn,🎯 全球直连
+- DOMAIN-SUFFIX,ke.com,🎯 全球直连
+- DOMAIN-SUFFIX,lianjia.com,🎯 全球直连
+- DOMAIN-SUFFIX,58.com,🎯 全球直连
+- DOMAIN-SUFFIX,ganji.com,🎯 全球直连
+- DOMAIN-SUFFIX,battlenet.com.cn,🎯 全球直连
+- DOMAIN-SUFFIX,wangyi.com,🎯 全球直连
+- DOMAIN-SUFFIX,163yun.com,🎯 全球直连
+- DOMAIN-KEYWORD,-cn,🎯 全球直连
+- DOMAIN-SUFFIX,cn,🎯 全球直连
+
+# ---- 兜底 ----
+- GEOIP,CN,🎯 全球直连
+- MATCH,🚀 节点选择
