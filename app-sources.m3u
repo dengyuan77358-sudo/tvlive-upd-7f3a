@@ -109,3 +109,223 @@ https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="香港官方",RTHK32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="stream-ee4d3df4-4f77-4afb-a59c-abc7378295a9" tvg-name="HOY76" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/2/2b/HoYIBC_logo.png" group-title="香港公益",HOY76
+http://caonima.898757.xyz/l/CLnhXM9XwNhx9l4VzoVnV12nWL0KdOPlvwQ72K7delu08nRtEXiMLdjcyRiRMJQD/index.m3u8
+#EXTINF:-1 tvg-id="stream-0823bdee-d1c2-4503-a1ea-eaeaaa4b106a" tvg-name="NOW星影粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="香港公益",NOW星影粤
+http://caonima.898757.xyz/l/eYd12orXlI00Vva17Ga5PZJDq592HzZRJTvlqMrfB1QLmi_uWdT2UBYwHyBJ3OrC/play
+#EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="NOW爆谷粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="香港公益",NOW爆谷粤
+http://caonima.898757.xyz/l/C4tHr7L4qVooOjx8MZROnJccUVsghLFVukLsMpvq9vor6e15BPvYHKcpcnbrz-1J/play
+#EXTINF:-1 tvg-id="stream-be0d19da-338e-47b9-8314-fde8729e2e3f" tvg-name="ViuTV" tvg-logo="https://epg.v1.mk/logo/viutv.png" group-title="香港公益",ViuTV
+http://caonima.898757.xyz/l/It5H-8hQw-c8orQa1caA0AYPH1Pl9K4zrkcKvv0RNrJh3zgW5CSOWPO1GEyMWYBO/index.m3u8
+#EXTINF:-1 tvg-id="stream-24234509-6656-45dd-bfd1-46d5f8fa3459" tvg-name="Now新闻台" tvg-logo="https://epg.v1.mk/logo/now新闻台.png" group-title="香港公益",Now新闻台
+http://caonima.898757.xyz/l/RJm_KZYWQkumj4h8mJR0_7WYCXZ9niCbljv2ktl7Q3xR1214wJtgIoihJeSayrQJ/index.m3u8
+#EXTINF:-1 tvg-id="stream-09d8c476-e73d-45ea-99fd-d574f576cd08" tvg-name="HOY TV" tvg-logo="https://epg.v1.mk/logo/hoytv.png" group-title="香港公益",HOY TV
+http://caonima.898757.xyz/l/sueFnqNhKzPbQmmn-ohnxWdxl4N5A0XUxmUtXC3eOFUOnDm8dQRn28WZwdDvjtIN/index.m3u8
+#EXTINF:-1 tvg-id="stream-1da6bd90-ffe9-4c30-8ab4-b0d9c6eb7898" tvg-name="HOY资讯台" tvg-logo="https://epg.v1.mk/logo/hoy资讯台.png" group-title="香港公益",HOY资讯台
+http://caonima.898757.xyz/l/r5oOU8dcVIKbexO7SMncD_f0HlDg4U8eZR5T5BvMxltYB6EXsRCS89fivTaie7qU/index.m3u8
+#EXTINF:-1 tvg-id="stream-991c7524-e603-417c-a191-8379b0e7e19a" tvg-name="凤凰卫视" group-title="香港公益",凤凰卫视
+http://caonima.898757.xyz/l/7h9CukexAJR-1N84QjdqKMQ4sZvK9NidzMP3K3d7Nx9L0PjigNgMi4OwtHKCsGlk/index.m3u8
+#EXTINF:-1 tvg-id="stream-aba2f242-5734-4500-b9a3-1df44dcefb69" tvg-name="凤凰香港" group-title="香港公益",凤凰香港
+http://caonima.898757.xyz/l/6Mz4CJH_-HYmSJysqpNwA0M1fNJzQckCMoKDinHyvxMBHB_NgoTsfpd1ePBCvsBv/index.m3u8
+#EXTINF:-1 tvg-id="stream-df166b2f-51a5-4347-88e2-f71dadb06c19" tvg-name="凤凰中文" tvg-logo="https://epg.v1.mk/logo/凤凰中文.png" group-title="香港公益",凤凰中文
+http://caonima.898757.xyz/l/CCS2Dywd11Nfz558QSIxYOgVMBQcSDy3dki6hOct9j1Vc-aWspWNepSYXHpUgHiM/index.m3u8
+#EXTINF:-1 tvg-id="stream-1021f7e2-5888-4900-a1e9-3a74365cb198" tvg-name="凤凰资讯" tvg-logo="https://epg.v1.mk/logo/凤凰资讯.png" group-title="香港公益",凤凰资讯
+http://caonima.898757.xyz/l/QrK9mDo1AKKpqDyB36_0wdnWE7irPD5ExBxwYxR7zSq2L6u_t1NmXUaJJMs0mo-D/index.m3u8
+#EXTINF:-1 tvg-id="stream-9af9f54c-6939-4167-bc16-5b007c6e3724" tvg-name="凤凰香港" tvg-logo="https://epg.v1.mk/logo/凤凰香港.png" group-title="香港公益",凤凰香港
+http://caonima.898757.xyz/l/Fzj-Mxli_e0MgKO8RPvNNoX-ZdeEiLI-6Gszewd5fniRKoLKNvyT7YIbbGm2-Iwb/index.m3u8
+#EXTINF:-1 tvg-id="stream-5929ffa2-0fe7-4200-9415-fec8470d4044" tvg-name="翡翠台" tvg-logo="https://php.946985.filegear-sg.me/logo/翡翠台.png" group-title="香港公益",翡翠台
+http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
+#EXTINF:-1 tvg-id="stream-a4f08b46-16f7-43ba-8bb9-6f139a341f6c" tvg-name="翡翠台 4K" tvg-logo="https://php.946985.filegear-sg.me/logo/翡翠台.png" group-title="香港公益",翡翠台 4K
+http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
+#EXTINF:-1 tvg-id="stream-c92b7492-2a14-459f-8f06-88143a341b79" tvg-name="TVB Plus" tvg-logo="https://php.946985.filegear-sg.me/logo/TVBPlus.png" group-title="香港公益",TVB Plus
+http://caonima.898757.xyz/l/RWJSZyf4gwP8CxgkOT5ledScXtHclUYdygC4cpQWPwJCXznYTSBiAbWGUQCk3IPT/index.m3u8
+#EXTINF:-1 tvg-id="stream-76049b75-00f3-4eee-b193-306f32742fd1" tvg-name="無綫新聞台" tvg-logo="https://php.946985.filegear-sg.me/logo/無綫新聞台.png" group-title="香港公益",無綫新聞台
+http://caonima.898757.xyz/l/6FcD7JoTP1x6pd2oK23az21I0ldDva1sx5-FmuxGa3O1fQE7MvvcdRvvY3tby-7C/index.m3u8
+#EXTINF:-1 tvg-id="stream-3b4e154d-b864-4d71-90a7-b9fcc5fd2115" tvg-name="明珠台" tvg-logo="https://php.946985.filegear-sg.me/logo/明珠台.png" group-title="香港公益",明珠台
+http://caonima.898757.xyz/l/fJR3i3ETD3OJLy0h-uM6dxsSZ0jDX-GAvbhC8dDWmUnPGmphyPGYKJY5x64PutSf/index.m3u8
+#EXTINF:-1 tvg-id="stream-790f15d9-eb28-4b11-a36c-0de14c2d8e81" tvg-name="黃金華劇台" tvg-logo="https://php.946985.filegear-sg.me/logo/黃金華劇台.png" group-title="香港公益",黃金華劇台
+http://caonima.898757.xyz/l/jt5DuQTh8S9RZKg_plSwY9qfyo7oXcoeJnjGvfGgQfpv9pUbIl-Hog_-J9Dg3SuD/index.m3u8
+#EXTINF:-1 tvg-id="stream-706f70bd-9eed-4363-ac58-0d05b04a9c46" tvg-name="戲曲台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",戲曲台
+http://caonima.898757.xyz/l/HSzmb1WazfOo8XUjJLEi4D5TSNyryNcaiF7uG7allDFO2hUCCzwgPsQ6NE2azaA1/index.m3u8
+#EXTINF:-1 tvg-id="stream-b0065080-91e4-421b-96ae-8a11dad1cad4" tvg-name="美亞電影台 (原聲)" tvg-logo="https://php.946985.filegear-sg.me/logo/美亞電影台.png" group-title="香港公益",美亞電影台 (原聲)
+http://caonima.898757.xyz/l/B-h6_mmBXOqqw3P61hWF1gmR0FL4UMTY2GgzeWc7wE5xwGHhJReSSWCDz0BJakvO/index.m3u8
+#EXTINF:-1 tvg-id="stream-9e07d421-d4d4-4698-afce-a7b9eb6a4ab9" tvg-name="美亞電影台 (國語)" tvg-logo="https://php.946985.filegear-sg.me/logo/美亞電影台.png" group-title="香港公益",美亞電影台 (國語)
+http://caonima.898757.xyz/l/Gu8GYsyo9XYHt_m8ic9rkXomaCuS3InkwPiEHg_r46S8J0e0Go0dIMdycns3xlAT/index.m3u8
+#EXTINF:-1 tvg-id="stream-e55f1d00-5bb6-4df7-b566-ddcf3826852c" tvg-name="美亞電影台" tvg-logo="https://php.946985.filegear-sg.me/logo/美亞電影台.png" group-title="香港公益",美亞電影台
+http://caonima.898757.xyz/l/N2s3QTgjgnJL8BojchiOOBQVw_xWsVwqSzMwFvBAv6Y8mEtbytSJvyF12VHw2mUR/index.m3u8
+#EXTINF:-1 tvg-id="stream-af586acd-fb33-462c-83db-89513e43a340" tvg-name="娛樂新聞台" tvg-logo="https://php.946985.filegear-sg.me/logo/娛樂新聞.png" group-title="香港公益",娛樂新聞台
+http://caonima.898757.xyz/l/E7kpjGEIeKYi0gM3VDEMEZGzrX_0RAvPxDJ46P0XlCOshefgRbrsH-aJHX-RYIEY/index.m3u8
+#EXTINF:-1 tvg-id="stream-cbdac41c-fc7c-4c94-8f75-b9f01c0dde03" tvg-name="黃金翡翠台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",黃金翡翠台
+http://caonima.898757.xyz/l/FyS9u0Ya1NMgen9er0acilVIiKjBk4q7LQyZMIqddcutNKGzc-qLQyQRtp22U10M/index.m3u8
+#EXTINF:-1 tvg-id="stream-cef0154c-c0e8-4d66-80d7-382b0e822d93" tvg-name="千禧經典台" tvg-logo="https://php.946985.filegear-sg.me/logo/千禧經典台.png" group-title="香港公益",千禧經典台
+http://caonima.898757.xyz/l/I1DNJl0MeOWga0tWW_4XGGfU0QCfp9NFrPVLJA6GOwTjCGLeouJKmIhhEzCcyJAc/index.m3u8
+#EXTINF:-1 tvg-id="stream-4cef6920-a917-454e-9990-8e612bd334a0" tvg-name="華語劇台" tvg-logo="https://php.946985.filegear-sg.me/logo/華語劇台.png" group-title="香港公益",華語劇台
+http://caonima.898757.xyz/l/OQ8mVYAFzQgfNyRQXgw6J8kPuN4qeihm2xN3j2qn0UD30Pov4G1ufDXmRLiqFFNh/index.m3u8
+#EXTINF:-1 tvg-id="stream-3cc2c91d-cde9-4b25-8f2a-8583d185d544" tvg-name="粵語片台" tvg-logo="https://php.946985.filegear-sg.me/logo/粤语片台.png" group-title="香港公益",粵語片台
+http://caonima.898757.xyz/l/oDu-Q8DHMECq5DQIuIcXX6cQNCa1hhIg-tB1ZwSLTuAgLUFk0Vy1HlukdSMzGHs7/index.m3u8
+#EXTINF:-1 tvg-id="stream-93958544-32d7-4a7a-a949-0351c469c0e7" tvg-name="亞洲劇台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",亞洲劇台
+http://caonima.898757.xyz/l/xd49k00Ef-RW6i1EmTLH9nzlYL9xv3_hc1hO2b2svg95M9RtrETDrl1yKAgJ5mkn/index.m3u8
+#EXTINF:-1 tvg-id="stream-ca056210-36f4-4d4d-aa37-04b160da8687" tvg-name="Thrill" tvg-logo="https://php.946985.filegear-sg.me/logo/Thrill.png" group-title="香港公益",Thrill
+http://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
+#EXTINF:-1 tvg-id="stream-f24fe790-934d-4573-b21c-21d8e9df2162" tvg-name="天映經典頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/天映经典.png" group-title="香港公益",天映經典頻道
+http://caonima.898757.xyz/l/YuYmmo0HzQrG_JFQgbbAT9wYaMgfhgkLnUHD__ly5eyTzzT24DCZw-xSq12XTc4x/index.m3u8
+#EXTINF:-1 tvg-id="stream-5be3f385-bbaf-418e-a29d-e053589995c8" tvg-name="中國電影頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/ChinaMovie.png" group-title="香港公益",中國電影頻道
+http://caonima.898757.xyz/l/9C3rvVnU8svhrqWAQeqwkJwt08sGNB0zPZYfJLBWocIR9lE-afeYhn-y3i5IRT_H/index.m3u8
+#EXTINF:-1 tvg-id="stream-1ca8e557-2d18-4f5c-b4ec-ca9202a14330" tvg-name="ROCK Action" tvg-logo="https://php.946985.filegear-sg.me/logo/RockAction.png" group-title="香港公益",ROCK Action
+http://caonima.898757.xyz/l/VkoFuHYj3vDsYqPTAsSsEthElEvraYWO6D4VjaEBhHY5IMoCMgFJq5Hr4obfrbOA/index.m3u8
+#EXTINF:-1 tvg-id="stream-98c644ca-f977-4f2d-8e6e-d0c3883cfb6a" tvg-name="ROCK Extreme" tvg-logo="https://php.946985.filegear-sg.me/logo/RockExtreme.png" group-title="香港公益",ROCK Extreme
+http://caonima.898757.xyz/l/pty4yZ39yHNssFNFBDtSRsREU-Q1jWUj1YA3Jtb3YNQKBXNpdwJj94DdmkUCSE-j/index.m3u8
+#EXTINF:-1 tvg-id="stream-6a81731d-9c7d-4a3f-8a97-c672f003f245" tvg-name="ROCK 綜藝娛樂" tvg-logo="https://php.946985.filegear-sg.me/logo/RockEntertainment.png" group-title="香港公益",ROCK 綜藝娛樂
+http://caonima.898757.xyz/l/nX28UkEzUaK22whMTv5bL53C4KBn7o4t1JgVAWM0BsxmZGZuqm1eOQGVoQo97RpJ/index.m3u8
+#EXTINF:-1 tvg-id="stream-565aa0b3-9478-41c2-8668-a4503c93cc73" tvg-name="KIX" tvg-logo="https://php.946985.filegear-sg.me/logo/Kix.png" group-title="香港公益",KIX
+http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
+#EXTINF:-1 tvg-id="stream-34f38fbf-3646-4d7a-b550-3cb9e2bffd21" tvg-name="Love Nature" tvg-logo="https://php.946985.filegear-sg.me/logo/Love-Nature.png" group-title="香港公益",Love Nature
+http://caonima.898757.xyz/l/OuWze-wvqFA3lCD5A5t5O_zn39VHhHmvR1XwlA1PfpFgR4PuU2kJXrA7fOzKI0h7/index.m3u8
+#EXTINF:-1 tvg-id="stream-bf521c8d-0ec0-4b75-a826-be2d67f65834" tvg-name="Love Nature 4K" tvg-logo="https://php.946985.filegear-sg.me/logo/LoveNature4K.png" group-title="香港公益",Love Nature 4K
+http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OIlC_xbzQKKmdi/index.m3u8
+#EXTINF:-1 tvg-id="stream-080a65ba-6bc3-4f3e-8406-91c06f8420a7" tvg-name="Global Trekker" tvg-logo="https://php.946985.filegear-sg.me/logo/Global-Trekker.png" group-title="香港公益",Global Trekker
+http://caonima.898757.xyz/l/yR7EmMaI3v-sD88Uymr6w38iphq6vFqcK8q_5T-RYRiiaHYiT1bLVH68Y0ezgv9C/index.m3u8
+#EXTINF:-1 tvg-id="stream-bc82da15-e1e6-45a5-bdb8-98c558bdff48" tvg-name="tvN" tvg-logo="https://php.946985.filegear-sg.me/logo/tvN.png" group-title="香港公益",tvN
+http://caonima.898757.xyz/l/k3dcGjJlvW4jijfPhZbB15_yUgA8uTJGknICq5yDYtRGhIH4U4fWvs9Md7KQ0DPP/index.m3u8
+#EXTINF:-1 tvg-id="stream-773c3dea-1837-4a06-8e7e-b7be58a8f1cb" tvg-name="無線衛星亞洲台" tvg-logo="https://php.946985.filegear-sg.me/logo/TVBS亞洲台.png" group-title="香港公益",無線衛星亞洲台
+http://caonima.898757.xyz/l/KnRbwpl_n_I87AvbIYHliS6lrQA2HbIb3P3M6yViZdrk27keXhrzR8RrYqECSAQc/index.m3u8
+#EXTINF:-1 tvg-id="stream-4c7f7f15-49f0-48eb-8bfb-5d999ac64de2" tvg-name="創世電視" tvg-logo="https://php.946985.filegear-sg.me/logo/创世电视.png" group-title="香港公益",創世電視
+http://caonima.898757.xyz/l/-sjX7Kud3BEEymRUfhkUZo1ekzWCidHhn6slB44wN5Zp5ft7PNlyVAOtkIe5nuh4/index.m3u8
+#EXTINF:-1 tvg-id="stream-2a96ac26-3fa5-4d54-8dad-8a43dbe07c97" tvg-name="Mezzo Live HD" tvg-logo="https://php.946985.filegear-sg.me/logo/MezzoLive.png" group-title="香港公益",Mezzo Live HD
+http://caonima.898757.xyz/l/vROZNuKJ92TJ7F5WZbVbMn2Y7SfsvmVxFqB2ach95i2WyM6ZHrZ-pUrHjipGrkyd/index.m3u8
+#EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="香港公益",PopC
+http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
+#EXTINF:-1 tvg-id="stream-1d724cf1-1f3f-48f6-8971-31312620d1ab" tvg-name="無線衛星新聞台" tvg-logo="https://php.946985.filegear-sg.me/logo/TVBS新聞.png" group-title="香港公益",無線衛星新聞台
+http://caonima.898757.xyz/l/e8IR5_nJUSwVznz989G8M0zrXiWzSkDgDi1WvzHBGi_7wNRbu_rFKTUJVYefqa8o/index.m3u8
+#EXTINF:-1 tvg-id="stream-2a952033-a4f2-47c8-9233-7de48c5c3aa4" tvg-name="亞洲新聞台" tvg-logo="https://php.946985.filegear-sg.me/logo/CNA.png" group-title="香港公益",亞洲新聞台
+http://caonima.898757.xyz/l/JK8tzvVIyyLdQtZUC3R5ah5u5_T88cPtmce7r4n4PsYrb7Luku_qJumx4ThAk4Ik/index.m3u8
+#EXTINF:-1 tvg-id="stream-c889903b-b847-42d1-ada7-ca6530a2d32c" tvg-name="半島電視台英語頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/半岛电视台.png" group-title="香港公益",半島電視台英語頻道
+http://caonima.898757.xyz/l/Ua_0sASiHAdz3SWLlqMifMTwsvrteUUaCDW2AVaWXEKj_BMU6RWM7LCdfBod2Lw6/index.m3u8
+#EXTINF:-1 tvg-id="stream-9a23da03-c28d-4913-8ee1-3d07b66f4c85" tvg-name="France 24" tvg-logo="https://php.946985.filegear-sg.me/logo/FRANCE24.png" group-title="香港公益",France 24
+http://caonima.898757.xyz/l/AFc8VOTRtujS5o2YIm0HhRbrISuef3I966RMx_5-BRi_Pn62uettszmDlR9c2Tek/index.m3u8
+#EXTINF:-1 tvg-id="stream-534d9b95-c825-49d6-94ce-e42d9a92b2f8" tvg-name="DW" tvg-logo="https://php.946985.filegear-sg.me/logo/DW.png" group-title="香港公益",DW
+http://caonima.898757.xyz/l/JEBAW79_ShAkH2uVioCNlmC_yjf4Xu4eVfzb2wU1xvW9Frbmo_JyYDaBukoa-_fX/index.m3u8
+#EXTINF:-1 tvg-id="stream-52705efe-db6e-4b8a-838e-dfa8b728241c" tvg-name="NHK World-Japan" tvg-logo="https://php.946985.filegear-sg.me/logo/NHKWORLD.png" group-title="香港公益",NHK World-Japan
+http://caonima.898757.xyz/l/CgSPiFrMC_fX6O0RYNRFx4Xdjzixzh4mpFdYk62ha-YE7agcuh4KxAlVw1-xNTDw/index.m3u8
+#EXTINF:-1 tvg-id="stream-1d1e87f1-c423-491d-a9e4-d1db51a403a5" tvg-name="Arirang TV" tvg-logo="https://php.946985.filegear-sg.me/logo/Arirang-TV.png" group-title="香港公益",Arirang TV
+http://caonima.898757.xyz/l/vB34u-aMo4W3t1WqPV7mdQm6hl4coiFjYWrs1YPHAoP5fs_Z0SFNkvfpHPz2PpYm/index.m3u8
+#EXTINF:-1 tvg-id="stream-566e8d75-65f6-406d-abbc-04b4f2846f65" tvg-name="SUPER Sports" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER Sports
+http://caonima.898757.xyz/l/9rvLyR0YHSUys575U3T-ZCbE3UhbFj7eNoKC4LrO8esdilFQGVdBrySGNd_nZnvw/index.m3u8
+#EXTINF:-1 tvg-id="stream-5af5d5a4-4337-454a-98f7-f9c6e63e4948" tvg-name="myTV SUPER 18台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 18台
+http://caonima.898757.xyz/l/wvkyK_pxHTlDmMF0hqvWgWHPVUIprTWmc9Vv9_w4R-fo5H8p-iDfYPLLRR-hXt_y/index.m3u8
+#EXTINF:-1 tvg-id="stream-c832059b-01bf-4cff-981e-0a85b02603a3" tvg-name="myTV SUPER 直播足球2台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 直播足球2台
+http://caonima.898757.xyz/l/yNGG2jngSGiOEthicV0IRaic9dKuzRkIZCwURRimQrH4-PA6wK2yMbIcvBTC-ZSP/index.m3u8
+#EXTINF:-1 tvg-id="stream-f792680e-c9e3-49d7-ae7b-4a07b2240876" tvg-name="myTV SUPER 直播足球3台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 直播足球3台
+http://caonima.898757.xyz/l/d_hpnA-RxBTZq68X9mf1xLhVQGCMzzuuA0Jy7-FQvtS9gX7rIzNokqB5Z8vt9UPf/index.m3u8
+#EXTINF:-1 tvg-id="stream-cf680a46-7dde-43e7-8d86-b18207ca563d" tvg-name="myTV SUPER直播足球4台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER直播足球4台
+http://caonima.898757.xyz/l/Oor2LRamG-drY_mmQ1RVn3BEdd9hx-3uDhj-Ugo92jlYVeXmnHHQNAPXWCG42Y9V/index.m3u8
+#EXTINF:-1 tvg-id="stream-a653a4b6-5080-4f82-8cf9-39ff41286cf9" tvg-name="myTV SUPER 直播足球5台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 直播足球5台
+http://caonima.898757.xyz/l/G7Hfo2k3e9JtbFgCHMa3gc7Xaq5t-JoqJOG0L4Vn-dFNEfVM5cm6gIz5TjgpZU0r/index.m3u8
+#EXTINF:-1 tvg-id="stream-624a8d94-9205-40fa-92d6-6e2656c1d682" tvg-name="myTV SUPER 直播足球6台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 直播足球6台
+http://caonima.898757.xyz/l/yPrE_PusoOjVPdmcIFpxMxXiDWwvEEgGNK-IElbI1esK5snbSQda4z1pX8r12Rfm/index.m3u8
+#EXTINF:-1 tvg-id="stream-5e3f6090-299e-4762-b743-bc188d4d23ed" tvg-name="myTV SUPER 直播足球7台" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",myTV SUPER 直播足球7台
+http://caonima.898757.xyz/l/aLPbbVT76fywz8Dq2dtRlepBXiOAfL0RHSTn84iaCTuJXanvGjtZu1Qw0GMbkprO/index.m3u8
+#EXTINF:-1 tvg-id="stream-46148d21-4c60-4f2d-937c-197871eefc24" tvg-name="互動窗 1" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",互動窗 1
+http://caonima.898757.xyz/l/UT0LVrvdCvRCt8S0TeejER_DKtNbUp6uQxXvtt4-mbQV6WxsxN4RXzIjRMv2NHAW/index.m3u8
+#EXTINF:-1 tvg-id="stream-4200edaf-ec4c-4148-bbf7-81431fd1be90" tvg-name="互動窗 2" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",互動窗 2
+http://caonima.898757.xyz/l/sjSQhonuYi0n6bebk0sFe60aoE9ry-Dg80nHcizEh0bmAIanmiOnsWJ3Md8WSGfN/index.m3u8
+#EXTINF:-1 tvg-id="stream-52fc0db6-bcd2-4282-856c-98d4ac1501d5" tvg-name="SUPER Kids Channel" tvg-logo="https://php.946985.filegear-sg.me/logo/SUPERKidsChannel.png" group-title="香港公益",SUPER Kids Channel
+http://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
+#EXTINF:-1 tvg-id="stream-a955df40-7e83-4e09-b502-b90bbdd6cd66" tvg-name="ZooMoo" tvg-logo="https://php.946985.filegear-sg.me/logo/ZooMoo.png" group-title="香港公益",ZooMoo
+http://caonima.898757.xyz/l/iRlImdn-lF3ILSYKRRcGnSoNjT4PK3OMBhztd42iUFuJNu-UA5JMeoCsiA_-mI2z/index.m3u8
+#EXTINF:-1 tvg-id="stream-8344dbdc-20e4-4807-8553-aebc1cbd7945" tvg-name="Nickelodeon" tvg-logo="https://php.946985.filegear-sg.me/logo/Nickelodeon.png" group-title="香港公益",Nickelodeon
+http://caonima.898757.xyz/l/Hum7ImcfTAvrw7bJjqZ8WFBr4eZJu0tReL-InY5qFHAWBv48hS02jDkH-eoeY43L/index.m3u8
+#EXTINF:-1 tvg-id="stream-a9d54a67-9c29-4a34-b90f-f2a20eb6e5ac" tvg-name="Nick Jr." tvg-logo="https://php.946985.filegear-sg.me/logo/Nickjr.png" group-title="香港公益",Nick Jr.
+http://caonima.898757.xyz/l/UEitopnI0sEx9o53-kRZTwASjrkL3zxBf4FtoOAM40Jl57slPHD-6l6ml7VykJt1/index.m3u8
+#EXTINF:-1 tvg-id="stream-feb7711c-4972-4b5e-867c-78fe85748b1d" tvg-name="SUPER 獎門人" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 獎門人
+http://caonima.898757.xyz/l/f-DEWB1W0ZnVtilxqdpGBVl6R5xfaHAAZx37qu54c-tcHmk_UhXxwEIazgTL0cwR/index.m3u8
+#EXTINF:-1 tvg-id="stream-e3d7b876-7fc5-4991-8471-0d83cf6ff8df" tvg-name="SUPER EYT" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER EYT
+http://caonima.898757.xyz/l/59HqCZ2bzJj_vKLMXryXIbCDkQxQ2T1e34nE0bHlTPJKYgauE45aOmaY3wOLrMtV/index.m3u8
+#EXTINF:-1 tvg-id="stream-0143ff68-b9b2-4e56-b02e-2618db9651e5" tvg-name="SUPER 識食" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 識食
+http://caonima.898757.xyz/l/x5F3-6oTT8kVG2cd9fXdYswoQIB6uJBxYb411uu5ZyM23z38GZ6gwaFepnexH9j-/index.m3u8
+#EXTINF:-1 tvg-id="stream-0dbe7da3-6dec-4ee3-9ab7-c7cfdeb8a2fe" tvg-name="SUPER 識嘆" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 識嘆
+http://caonima.898757.xyz/l/EyUy3XA0b5MjNYCYhXtj4zvDw0z048e5_e9SNKKgBkaiia6xDjdeL_uEK2GpyErD/index.m3u8
+#EXTINF:-1 tvg-id="stream-40f50654-1684-4906-8c04-1095f3c7efd9" tvg-name="SUPER Music" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER Music
+http://caonima.898757.xyz/l/iX1sUzZzg7sgLIx_KHwwUtlh1rR37zNVqeziaPyotQRtufZEzrpummads08jwcuh/index.m3u8
+#EXTINF:-1 tvg-id="stream-82b2827f-e8d1-4529-8583-e032f3e71f96" tvg-name="SUPER 金曲" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 金曲
+http://caonima.898757.xyz/l/xQdgs5wUKO7QrxLlFTlS_zbLOFXUeovdDCUcvItZ54RqtqMlVsria7QYFzxaWPbe/index.m3u8
+#EXTINF:-1 tvg-id="stream-c4347d68-223b-4221-a9f7-94438ae630f7" tvg-name="SUPER 煲劇" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 煲劇
+http://caonima.898757.xyz/l/VuQe2jGoMcLYRQ2HI699fcP8yfMrZ8uVw51tM2Gvg-sBewv3mgQzWWFOZOwA9Oli/index.m3u8
+#EXTINF:-1 tvg-id="stream-adf860d1-f4b0-418e-a4e1-ed99b1a07a3a" tvg-name="SUPER 單元劇" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER 單元劇
+http://caonima.898757.xyz/l/4Q4aUKYscZdK3xeGWGKI40BYaJOe08UGDOF0FWDxHk_YTcsbxdYFnDsGCtLT_q3P/index.m3u8
+#EXTINF:-1 tvg-id="stream-02bf0a04-5c84-494c-9497-50c96d59a8ba" tvg-name="真情SUPER煲" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",真情SUPER煲
+http://caonima.898757.xyz/l/EWMrPQb34iMqNANctD7LEVcWBw6VO1bFfJR3X2e1EGEeuGm6xd6TFWkzGJRV3reN/index.m3u8
+#EXTINF:-1 tvg-id="stream-546c692a-b2e8-449c-8307-ae0d096436a0" tvg-name="中央電視台 綜合頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CCTV1.png" group-title="香港公益",中央電視台 綜合頻道
+http://caonima.898757.xyz/l/blAOyp40EzKnIZB6Z-gEHql_iCCyQIas2Gaf8MbNC_d7EtELJDpMxWI-c9axuEYY/index.m3u8
+#EXTINF:-1 tvg-id="stream-0c977cd4-bb46-422b-9e66-afbbea16fea7" tvg-name="中央電視台 中文國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CCTV4.png" group-title="香港公益",中央電視台 中文國際頻道
+http://caonima.898757.xyz/l/Qowfmateb1Fx4o8dEyQSxWXZgjquvvpVhBLClbtStOdvo0uumh_WKfT3Wpcc8vi4/index.m3u8
+#EXTINF:-1 tvg-id="stream-aacfe615-8cf1-44bb-81dd-b601a5d131c4" tvg-name="中央電視台 娛樂頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CCTV娱乐.png" group-title="香港公益",中央電視台 娛樂頻道
+http://caonima.898757.xyz/l/niQc6YRDxwqdNX6vER4SuAQ4FxjIZh-VEOB2dCAJ-VtfGhvnXG2nxVWL806A-QA7/index.m3u8
+#EXTINF:-1 tvg-id="stream-77f2fc53-a8a3-4264-be42-2d1788526361" tvg-name="中央電視台 戲曲頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CCTV戏曲.png" group-title="香港公益",中央電視台 戲曲頻道
+http://caonima.898757.xyz/l/YuY_JZUnnRlamLH8LPI-8tOjNYiWap9ME5-T9W7XLAmqyiFUrH-8NfuVnMbcU0Md/index.m3u8
+#EXTINF:-1 tvg-id="stream-24cd40ec-bd04-4eab-8423-542bcfeaa4cb" tvg-name="CGTN 記錄頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CGTN纪录.png" group-title="香港公益",CGTN 記錄頻道
+http://caonima.898757.xyz/l/MI0c7eS0O4e5ANzE11yGsMA3e5C3YQGxzYfb00TZW6dI5EHZmNblqe6j-qI7DMHY/index.m3u8
+#EXTINF:-1 tvg-id="stream-cf7b8f99-11a9-4a9d-bcb0-a2acb221f1a5" tvg-name="CGTN 英語頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/CGTN.png" group-title="香港公益",CGTN 英語頻道
+http://caonima.898757.xyz/l/ad6au2OkMyAA3HriZuuV_e582tDuy0HI4yLqhWOZG90-ZbyXqnzgIZUtd2uv1w6b/index.m3u8
+#EXTINF:-1 tvg-id="stream-ebd1c1fc-5fe1-425e-92d7-5738a2d2642f" tvg-name="雲南瀾湄國際衛視" tvg-logo="https://php.946985.filegear-sg.me/logo/澜湄国际.png" group-title="香港公益",雲南瀾湄國際衛視
+http://caonima.898757.xyz/l/18RWO-31tMnENiVZ5QBJNsoGoA-WZ8UmONVusU6AlystTwT52hTrUFNgPNu-qg1J/index.m3u8
+#EXTINF:-1 tvg-id="stream-9ec8b709-500a-4dd2-9bb5-bfe132778917" tvg-name="東方衛視國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/东方卫视.png" group-title="香港公益",東方衛視國際頻道
+http://caonima.898757.xyz/l/9tmY6V4O-C0W6loEheaI4UtjncfLj_1MbWR43u6S8_MAJy5Se3MS4kQOso-2ury-/index.m3u8
+#EXTINF:-1 tvg-id="stream-4173a622-8f89-4ad3-86a7-2639d4358efb" tvg-name="安徽廣播電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/安徽卫视.png" group-title="香港公益",安徽廣播電視台國際頻道
+http://caonima.898757.xyz/l/oGu-s38aycfKZNAvqpy0HK-3P_txPUqnzAvrAhKuNmMYoRqJOof59SvVxmydCyzC/index.m3u8
+#EXTINF:-1 tvg-id="stream-17e032ec-1109-4aa3-8a3b-f6228befddd8" tvg-name="北京電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/北京卫视.png" group-title="香港公益",北京電視台國際頻道
+http://caonima.898757.xyz/l/qglUDxO7rv2s-nxZJRyrW3oBsCUkW3u9KqZZSZTiO_bnsM--ympYnKC4xU3fwV7a/index.m3u8
+#EXTINF:-1 tvg-id="stream-b266e7ae-d86c-4a00-bc52-d867cc470e2f" tvg-name="廣西電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/广西卫视.png" group-title="香港公益",廣西電視台國際頻道
+http://caonima.898757.xyz/l/H6uDSC_tA2lYpN9h3zhJQfxUf59bMHdpWX9Xg68q4sdXZsiGH8Jv5xejcql4rP1r/index.m3u8
+#EXTINF:-1 tvg-id="stream-f2ce1852-a08c-4550-b936-7d83d114ba60" tvg-name="福建海峽衛視國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/海峡卫视.png" group-title="香港公益",福建海峽衛視國際頻道
+http://caonima.898757.xyz/l/OZoOgmRCLmyjbnwnqUV26ZoI5V6awhsGY8ZJ21h9haaDk6nkM8gHZgeBeUY2jrhY/index.m3u8
+#EXTINF:-1 tvg-id="stream-24425d93-9500-4423-82bb-d212e37a4f39" tvg-name="湖南電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/湖南卫视.png" group-title="香港公益",湖南電視台國際頻道
+http://caonima.898757.xyz/l/q8KTSsxPa3C-ZTXy1yZ6eZ1a7zP81wLAfU-JlFTJ4gUI0Uoo0GZDwhHgQ0G9ug73/index.m3u8
+#EXTINF:-1 tvg-id="stream-92566cda-2559-40bf-b808-f46e37564720" tvg-name="江蘇電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/江苏卫视.png" group-title="香港公益",江蘇電視台國際頻道
+http://caonima.898757.xyz/l/DL23wwOfllPRPFEktrhZwFLfvnhXW7nn-atyPkYLoK6Lx2mtjwJxeIkaapPSMeeA/index.m3u8
+#EXTINF:-1 tvg-id="stream-423f764a-4084-464d-9f8d-87ea42821a9e" tvg-name="廣東廣播電視台大灣區衛視頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/广东卫视.png" group-title="香港公益",廣東廣播電視台大灣區衛視頻道
+http://caonima.898757.xyz/l/KRd3jF_2rlsNlwMEXBi4X3IGpBaHassbocileLGvLc9Dc54ZnYkr7jUS0B6vZonf/index.m3u8
+#EXTINF:-1 tvg-id="stream-4537589b-c4a7-4674-b122-e3f8564089e1" tvg-name="浙江電視台國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/浙江卫视.png" group-title="香港公益",浙江電視台國際頻道
+http://caonima.898757.xyz/l/wWtdLAUoXtlrzELjtiQTlYwYUEy2OTPn30DzrAMts7Hh-4TmBZsZQT0ziM3HTtH8/index.m3u8
+#EXTINF:-1 tvg-id="stream-526c2ad5-a3cf-452b-8b79-30442a67cdab" tvg-name="深圳衛視國際頻道" tvg-logo="https://php.946985.filegear-sg.me/logo/深圳卫视.png" group-title="香港公益",深圳衛視國際頻道
+http://caonima.898757.xyz/l/u-ThghXtcutwXeYdH9oeIh0jTOz1FUWJoNVQb2lVjKeUk5vcCvWiAr9kgPlfvUTh/index.m3u8
+#EXTINF:-1 tvg-id="stream-77ca6a10-95d9-4497-a3c7-ed99aa6ee9db" tvg-name="Action Hollywood Movies" tvg-logo="https://php.946985.filegear-sg.me/logo/ActionHollywoodMovies.png" group-title="香港公益",Action Hollywood Movies
+http://caonima.898757.xyz/l/oa0LSKSMrNhEfSJkKD2ctCtfw6hPqu-O-cL557lXSMHZZpW9fRCyhmVR0kz_hgwO/index.m3u8
+#EXTINF:-1 tvg-id="stream-fb88f849-83e5-43d5-9c76-6d95167770e9" tvg-name="Rialto Classic Movies (RCM)" tvg-logo="https://php.946985.filegear-sg.me/logo/RCM.png" group-title="香港公益",Rialto Classic Movies (RCM)
+http://caonima.898757.xyz/l/CWXLImlgc90r15Xtmgugm-xmWfy1b9ZleFsEfE2JbMO69A3TmBYZpaEygQAHOBrm/index.m3u8
+#EXTINF:-1 tvg-id="stream-4dd91393-9d1c-480d-a1c4-f94cc99c16ae" tvg-name="NewsWorld" tvg-logo="https://php.946985.filegear-sg.me/logo/NewsWorld.png" group-title="香港公益",NewsWorld
+http://caonima.898757.xyz/l/AwAC3faAgTkLOuzEJ-1iRgh_txYqFnpcEg_PFyEaliaQsFqAk7NakuLzmHysh2W2/index.m3u8
+#EXTINF:-1 tvg-id="stream-e35bcc6b-dc9f-467c-ab32-b440330a1857" tvg-name="TRACE Sport Stars" tvg-logo="https://php.946985.filegear-sg.me/logo/TRACE-Sport-Stars.png" group-title="香港公益",TRACE Sport Stars
+http://caonima.898757.xyz/l/pSnCNdGMm-uuoHjudx4-Qzr-RzNmIYe5qY4wIpFAVQkj-YpuOQR7qW0-FEcveo7S/index.m3u8
+#EXTINF:-1 tvg-id="stream-a4638407-a83a-4a58-8fc0-5f4a1ac56dfc" tvg-name="TRACE Urban" tvg-logo="https://php.946985.filegear-sg.me/logo/TRACE-Urban.png" group-title="香港公益",TRACE Urban
+http://caonima.898757.xyz/l/nWqua5V1A8JlAol4LBCRDmQXHCEiHjjvKXTNpac0k6Ws8-Hypg69oShngJxM4bih/index.m3u8
+#EXTINF:-1 tvg-id="stream-6e11cc65-ccae-41ee-ae69-8f5a8fc9bfea" tvg-name="Pet Club TV" tvg-logo="https://php.946985.filegear-sg.me/logo/PetClubTV.png" group-title="香港公益",Pet Club TV
+http://caonima.898757.xyz/l/fU0Vun5SG-N03zGrbvU84LIh4UwSQFmpLZ4zOV31TPbyj0B36Ur0nlaYiTFbt1vk/index.m3u8
+#EXTINF:-1 tvg-id="stream-64ea3ffe-2e6a-4019-a88f-be0fe2ed1241" tvg-name="Globetrotter" tvg-logo="https://php.946985.filegear-sg.me/logo/Globetrotter.png" group-title="香港公益",Globetrotter
+http://caonima.898757.xyz/l/JplX6rB66xd2IEFK_sk0I4wf-4kKC4iXWRNj8D1MXdqkTlZunpGO1wPocV_X1_D8/index.m3u8
+#EXTINF:-1 tvg-id="stream-e7e77966-1a35-44d7-8d60-81eebcef7a9a" tvg-name="Docsville" tvg-logo="https://php.946985.filegear-sg.me/logo/Docsville.png" group-title="香港公益",Docsville
+http://caonima.898757.xyz/l/89BHx4vM41PO0aFdQ6ATa586JRhyysp6QSYEyblVtXbVMG7QXLRpqhL0cuigxpYR/index.m3u8
+#EXTINF:-1 tvg-id="stream-575e3ea3-d71c-47a1-b36c-fbd99c911220" tvg-name="Pulse Documentaries" tvg-logo="https://php.946985.filegear-sg.me/logo/PulseDocumentaries.png" group-title="香港公益",Pulse Documentaries
+http://caonima.898757.xyz/l/HiDL-9WUJ8MTF2uM65Qn81z3Y-IPJFO9La1e57J3bxyjfQi9iUiy-FshgemFxlm1/index.m3u8
+#EXTINF:-1 tvg-id="stream-c0b486c0-d20a-4032-a8fa-3e52ba1966bb" tvg-name="NOW 70s" tvg-logo="https://php.946985.filegear-sg.me/logo/NOW70s.png" group-title="香港公益",NOW 70s
+http://caonima.898757.xyz/l/EaqYZVF7KKWE7t8GEDt59AwZECMFS1qjp79yyPBRBwVD1Hssw67Lnzr-TTAkghgu/index.m3u8
+#EXTINF:-1 tvg-id="stream-ee49d709-0243-4c1f-9725-d6e91a8697db" tvg-name="NOW 80s" tvg-logo="https://php.946985.filegear-sg.me/logo/NOW80s.png" group-title="香港公益",NOW 80s
+http://caonima.898757.xyz/l/o15R9KgGkW0PjE3wjwdtIknDZ_uhtmAaVQlyJ6RtQgRRz1K25v_IDEVl3TYuPwCf/index.m3u8
+#EXTINF:-1 tvg-id="stream-89c54bfc-1b9f-4c66-8ab7-666c70a6183d" tvg-name="NOW 90s00s" tvg-logo="https://php.946985.filegear-sg.me/logo/NOW90s00s.png" group-title="香港公益",NOW 90s00s
+http://caonima.898757.xyz/l/tTpx0mokEGpcQ59Qfl3mzKLQFMpw7draapsT5jVYfdzY9ueiffyMmxDxQEhzEAv9/index.m3u8
+#EXTINF:-1 tvg-id="stream-48b0d8c6-7fe6-4620-b8ed-87990911b6d0" tvg-name="NOW ROCK" tvg-logo="https://php.946985.filegear-sg.me/logo/NOWROCK.png" group-title="香港公益",NOW ROCK
+http://caonima.898757.xyz/l/dn7DncMWIZg33iCc2hu5SxFhU2cq3dvC1dWHyDyYHRd2QTBYMK97X57_nkiozqjk/index.m3u8
+#EXTINF:-1 tvg-id="stream-0fdd1606-4acd-409e-81a7-b1e0f729a9c7" tvg-name="Concerto" tvg-logo="https://php.946985.filegear-sg.me/logo/Concerto.png" group-title="香港公益",Concerto
+http://caonima.898757.xyz/l/MkfgrcixhZqvSvjDJnnhQguNAeYn4Y_I6dVD84Vy-iPUsd6g_3vWWicRVng7MqtW/index.m3u8
+#EXTINF:-1 tvg-id="stream-91b77af5-7d82-4d53-8741-8138979bdeb5" tvg-name="HOY国际财经台" tvg-logo="https://epg.v1.mk/logo/HOY国际财经台.png" group-title="香港公益",HOY国际财经台
+http://caonima.898757.xyz/l/wYQBzMz0C99zfVqKD1hShUcsnqsgl9lQyM4_cneNCUL5XRQLUND3ISdPDYNkkIZG/index.m3u8
+#EXTINF:-1 tvg-id="stream-14fbcb2b-378a-4af4-b0ed-354f80add5d3" tvg-name="ViuTVsix" tvg-logo="https://epg.v1.mk/logo/VIUTVSIX.png" group-title="香港公益",ViuTVsix
+http://caonima.898757.xyz/l/q5jOVZ3qGO_nzwlM0iDqGIJYVT27x1ygjLmtTuY6MTD_m7UTBnuaVvW5mwst8qPr/index.m3u8
+#EXTINF:-1 tvg-id="stream-bd97df65-705b-4df4-b9c3-72c55082844c" tvg-name="RTHK31" tvg-logo="https://epg.v1.mk/logo/rthk31.png" group-title="香港公益",RTHK31
+http://caonima.898757.xyz/l/N9rwpXFvVIx8aOeVjpZCn4H3O4t0BMUAMrurwmCynhTcP0H_tHFpytWfZjAIzv15/index.m3u8
+#EXTINF:-1 tvg-id="stream-622fcc74-9f52-4263-b74d-e5c3229b856c" tvg-name="RTHK32" tvg-logo="https://epg.v1.mk/logo/rthk32.png" group-title="香港公益",RTHK32
+http://caonima.898757.xyz/l/uAA9yTnp7htLZBe7VcrWD9P5LreDSJmfLD0_ZmTlhK2TZI1FlNgQmmPWfAVdBZ2Y/index.m3u8
+#EXTINF:-1 tvg-id="stream-8f21015c-4b0c-4251-84ff-47919f7e7548" tvg-name="SUPER FREE" tvg-logo="https://php.946985.filegear-sg.me/logo/MytvSuper.png" group-title="香港公益",SUPER FREE
+http://caonima.898757.xyz/l/HYKD51D1I8Pkv4HPGLt5vQLOLB2_NKAqh6L3PBZR-UlyUsdVWtdwThp2tPU9q3kI/index.m3u8
+#EXTINF:-1 tvg-id="stream-9a3fad24-2e1a-4326-aa80-d66b56d097fd" tvg-name="鳳凰資訊" group-title="香港公益",鳳凰資訊
+http://caonima.898757.xyz/l/fEdGeZ0D35hLcP6jzL6r63fXxmf0MEL-_2WrR6CrVb9Ud61seODG_bog_k_Cv9iV/index.m3u8
