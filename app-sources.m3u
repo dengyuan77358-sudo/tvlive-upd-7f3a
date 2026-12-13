@@ -97,18 +97,6 @@ https://huashijie.tv/live_resolve.php?src=aHR0cDovLzE5NC4xNDcuMTAwLjE1Mi9qc3kvcD
 https://huashijie.tv/live_resolve.php?src=aHR0cDovLzE5NC4xNDcuMTAwLjE1Mi9qc3kvcDIucGhwP2lkPTVERHRCRmxoUTZzYUduZHBpWVFFV0EmdWM9MQ
 #EXTINF:-1 group-title="华视界",海南卫视
 https://huashijie.tv/live_resolve.php?src=aHR0cDovLzE5NC4xNDcuMTAwLjE1Mi9qc3kvcDIucGhwP2lkPUV5Q3hJUEF0TjZxZVFyeG5lRHJKY0EmdWM9MQ
-#EXTINF:-1 group-title="香港官方",HOY TV
-https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
-#EXTINF:-1 group-title="香港官方",HOY TV
-https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
-#EXTINF:-1 group-title="香港官方",HOY78
-https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
-#EXTINF:-1 group-title="香港官方",HOY78
-https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
-#EXTINF:-1 group-title="香港官方",RTHK31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 group-title="香港官方",RTHK32
-https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 #EXTINF:-1 tvg-id="stream-ee4d3df4-4f77-4afb-a59c-abc7378295a9" tvg-name="HOY76" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/2/2b/HoYIBC_logo.png" group-title="香港公益",HOY76
 http://caonima.898757.xyz/l/CLnhXM9XwNhx9l4VzoVnV12nWL0KdOPlvwQ72K7delu08nRtEXiMLdjcyRiRMJQD/index.m3u8
 #EXTINF:-1 tvg-id="stream-0823bdee-d1c2-4503-a1ea-eaeaaa4b106a" tvg-name="NOW星影粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="香港公益",NOW星影粤
