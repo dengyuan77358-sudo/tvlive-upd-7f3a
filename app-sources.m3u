@@ -489,18 +489,6 @@ https://tvbox.catvod.com/aliiptv/live/cctv17.m3u8?h=404804848b7e5e752c6c206a5051
 https://tvbox.catvod.com/aliiptv/live/tvbjade.m3u8?h=27b1c93c09509f47d21fa422e47cbc47&e=1797996089
 #EXTINF:-1 group-title="超级直播",TVB 星河
 https://tvbox.catvod.com/aliiptv/live/tvbxh.m3u8?h=d29dd36921e949549783c35cfb60afdb&e=1797996089
-#EXTINF:-1 group-title="超级直播",新加坡8频道
-https://tvbox.catvod.com/aliiptv/live/channel8.m3u8?h=1257dee6f26a5c23b2988f2b0bf0eb83&e=1797996089
-#EXTINF:-1 group-title="超级直播",CHANNEL U
-https://tvbox.catvod.com/aliiptv/live/channelu.m3u8?h=0399460bc0dfe63963f3e34f158959a1&e=1797996089
-#EXTINF:-1 group-title="超级直播",新加坡亚洲新闻
-https://tvbox.catvod.com/aliiptv/live/channelnewsasia.m3u8?h=113fe34c1f5345b3b43a9fb198f62ef7&e=1797996089
-#EXTINF:-1 group-title="超级直播",浙江卫视
-https://tvbox.catvod.com/aliiptv/live/zjws.m3u8?h=6833f8734fb0b108b1afbe12bcc8e686&e=1797996089
-#EXTINF:-1 group-title="超级直播",Discovery 探索
-https://tvbox.catvod.com/aliiptv/live/discovery.m3u8?h=16cdc0a4c324b9ce08383a71fa6245b4&e=1797996089
-#EXTINF:-1 group-title="超级直播",湖南卫视
-https://tvbox.catvod.com/aliiptv/live/hunan.m3u8?h=8ae115898aa40c16daadfb62d23d8c02&e=1797996089
 #EXTINF:-1 group-title="超级直播",TVB Plus
 https://tvbox.catvod.com/aliiptv/live/tvbplus.m3u8?h=b4a8872dc8dbda7b8221ab55e657e5d6&e=1797996089
 #EXTINF:-1 group-title="超级直播",TVB明珠台
@@ -515,16 +503,6 @@ https://tvbox.catvod.com/aliiptv/live/viutvsix.m3u8?h=ea916a13e80e85e71756b3aa02
 https://tvbox.catvod.com/aliiptv/live/rthktv31.m3u8?h=ca898e77286059054d6fdd51c950a2b7&e=1797996089
 #EXTINF:-1 group-title="超级直播",港台电视32
 https://tvbox.catvod.com/aliiptv/live/rthktv32.m3u8?h=087b96d11e480c85c295252e647bf093&e=1797996089
-#EXTINF:-1 group-title="超级直播",江苏卫视
-https://tvbox.catvod.com/aliiptv/live/jiangsu.m3u8?h=418053911a81d9f3a6a93c37ce76332b&e=1797996089
-#EXTINF:-1 group-title="超级直播",东方卫视
-https://tvbox.catvod.com/aliiptv/live/dfws.m3u8?h=e6f6164095439cafd5fc6718b8f23adb&e=1797996089
-#EXTINF:-1 group-title="超级直播",CHC影迷电影
-https://tvbox.catvod.com/aliiptv/live/chchd.m3u8?h=059f41cce0166ebdb69f0047aad94032&e=1797996089
-#EXTINF:-1 group-title="超级直播",CHC动作电影
-https://tvbox.catvod.com/aliiptv/live/chcdzdy.m3u8?h=6a76b96f35846088f13645bcdf3dd351&e=1797996089
-#EXTINF:-1 group-title="超级直播",CHC家庭影院
-https://tvbox.catvod.com/aliiptv/live/chcjtyy.m3u8?h=52983561fcb44d6f9578bab09b05b405&e=1797996089
 #EXTINF:-1 group-title="超级直播",凤凰卫视资讯台
 https://tvbox.catvod.com/aliiptv/live/hdphxinfonews.m3u8?h=8eff4d103a9ed79f8aedebe8afba1c4a&e=1797996089
 #EXTINF:-1 group-title="超级直播",凤凰卫视香港台
@@ -533,18 +511,8 @@ https://tvbox.catvod.com/aliiptv/live/fhwsxgt.m3u8?h=1126feff97bca1e29cd93320457
 https://tvbox.catvod.com/aliiptv/live/mydyt.m3u8?h=0858271efc158b705f31ffb2017ea364&e=1797996089
 #EXTINF:-1 group-title="超级直播",天映經典
 https://tvbox.catvod.com/aliiptv/live/tyjd.m3u8?h=e6a9a458e84d89e7c9b72a46996762b9&e=1797996089
-#EXTINF:-1 group-title="超级直播",HBO HD
-https://tvbox.catvod.com/aliiptv/live/hbohd.m3u8?h=4de3146e1acf6bb6199fa7027c2624ce&e=1797996089
-#EXTINF:-1 group-title="超级直播",HBO 家庭影院
-https://tvbox.catvod.com/aliiptv/live/hbojtyy.m3u8?h=1b9395bb8552ddff93058a0c98ad08d9&e=1797996089
-#EXTINF:-1 group-title="超级直播",HBO 强档影院
-https://tvbox.catvod.com/aliiptv/live/hboqdyy.m3u8?h=251f353d7f839846d1e5845bfdf72816&e=1797996089
-#EXTINF:-1 group-title="超级直播",HBO 原创影院
-https://tvbox.catvod.com/aliiptv/live/hbocyyy.m3u8?h=ca3ec2a4d03388d16be2ad4a6616dde9&e=1797996089
 #EXTINF:-1 group-title="超级直播",天映频道
 https://tvbox.catvod.com/aliiptv/live/typd.m3u8?h=5743c4943bbf5c0368e77167dabee66f&e=1797996089
-#EXTINF:-1 group-title="超级直播",私人影院
-https://tvbox.catvod.com/aliiptv/live/sryy.m3u8?h=c3828d7137d168a08497413682edc9bf&e=1797996089
 #EXTINF:-1 group-title="超级直播",東森洋片
 https://tvbox.catvod.com/aliiptv/live/dsyp.m3u8?h=01976da03f7b60032fe4c277c08c3cc5&e=1797996089
 #EXTINF:-1 group-title="超级直播",東森戲劇
@@ -553,28 +521,10 @@ https://tvbox.catvod.com/aliiptv/live/dsxj.m3u8?h=c242c764bed131d5924f8fe2847d09
 https://tvbox.catvod.com/aliiptv/live/dszh.m3u8?h=0eacf050e2fea7a185ce345d0b6c0dab&e=1797996089
 #EXTINF:-1 group-title="超级直播",東森幼幼
 https://tvbox.catvod.com/aliiptv/live/dsyy.m3u8?h=59c9138bd7ff80418b3e42d45d5003ef&e=1797996089
-#EXTINF:-1 group-title="超级直播",HBO
-https://tvbox.catvod.com/aliiptv/live/hbotw.m3u8?h=fa62e3307955ced34df69bf0c11a5e12&e=1797996089
 #EXTINF:-1 group-title="超级直播",纬来体育
 https://tvbox.catvod.com/aliiptv/live/wlty.m3u8?h=0c6322e659cf2c78e6ac1294a48baf6a&e=1797996089
-#EXTINF:-1 group-title="超级直播",動物星球
-https://tvbox.catvod.com/aliiptv/live/dwxq.m3u8?h=94a08249e79441222f827afe409a2589&e=1797996089
-#EXTINF:-1 group-title="超级直播",龍翔時代
-https://tvbox.catvod.com/aliiptv/live/lxsd.m3u8?h=eda7fcc6788e40ab92b98fe97f0caeac&e=1797996089
-#EXTINF:-1 group-title="超级直播",好莱坞电影
-https://tvbox.catvod.com/aliiptv/live/hlwdy.m3u8?h=957902fcf7b3704dc2cf789ed0a1c4bb&e=1797996089
-#EXTINF:-1 group-title="超级直播",CN 卡通
-https://tvbox.catvod.com/aliiptv/live/cnkt.m3u8?h=3d28bd504f295831c28bc42f9c784f34&e=1797996089
-#EXTINF:-1 group-title="超级直播",ROCK 动作电影
-https://tvbox.catvod.com/aliiptv/live/corkaction.m3u8?h=2294f7d7ad579457114555db8eae4316&e=1797996089
-#EXTINF:-1 group-title="超级直播",CINEMAX
-https://tvbox.catvod.com/aliiptv/live/cinemax.m3u8?h=21355d72004a2ec6725a4925c0127cad&e=1797996089
 #EXTINF:-1 group-title="超级直播",緯來電影台
 https://tvbox.catvod.com/aliiptv/live/wldy.m3u8?h=9063552d7277f67506e6c1edee2b7120&e=1797996089
-#EXTINF:-1 group-title="超级直播",BBC Lifestyle
-https://tvbox.catvod.com/aliiptv/live/bbclifestyle.m3u8?h=e69c9f309db7e3fad9118812948c4a17&e=1797996089
-#EXTINF:-1 group-title="超级直播",CatchPlay 电影台
-https://tvbox.catvod.com/aliiptv/live/catchplay.m3u8?h=9ba2e1a87abf8d723258767d9ab53f22&e=1797996089
 #EXTINF:-1 group-title="超级直播",MOMO 亲子台
 https://tvbox.catvod.com/aliiptv/live/momomod.m3u8?h=b2f7707a2f7a7b16d48c451216d1dfd2&e=1797996089
 #EXTINF:-1 group-title="超级直播",澳门澳视
@@ -585,14 +535,6 @@ https://tvbox.catvod.com/aliiptv/live/lotustv.m3u8?h=8c48fb690001f62a81bf17dc007
 https://tvbox.catvod.com/aliiptv/live/ammacau.m3u8?h=5c8032d59101165995dd5b20ce3eb77c&e=1797996089
 #EXTINF:-1 group-title="超级直播",NOW 新闻台
 https://tvbox.catvod.com/aliiptv/live/nownews.m3u8?h=ec0fc9645563bcf10191f03af161c7f5&e=1797996089
-#EXTINF:-1 group-title="超级直播",广东珠江
-https://tvbox.catvod.com/aliiptv/live/gdzj.m3u8?h=9ceeb9ff5b9a329a00cc6f3e254b9da8&e=1797996089
-#EXTINF:-1 group-title="超级直播",广东体育
-https://tvbox.catvod.com/aliiptv/live/gdty.m3u8?h=773a2620c9fe16a7ca2738cb218c2c88&e=1797996089
-#EXTINF:-1 group-title="超级直播",金鹰卡通
-https://tvbox.catvod.com/aliiptv/live/jykt.m3u8?h=66765baf0f2c774defedb4c70731022b&e=1797996089
-#EXTINF:-1 group-title="超级直播",TVN
-https://tvbox.catvod.com/aliiptv/live/tvn.m3u8?h=54948eeb526754000db04546c8cdfe7a&e=1797996089
 #EXTINF:-1 group-title="超级直播",美亚电影HD
 https://tvbox.catvod.com/aliiptv/live/mydyhd.m3u8?h=67b668695099a47fc8c17913036478b1&e=1797996089
 #EXTINF:-1 group-title="超级直播",龍華電影
@@ -603,20 +545,8 @@ https://tvbox.catvod.com/aliiptv/live/hoy77.m3u8?h=2e49b38d29b12c239400b996e099d
 https://tvbox.catvod.com/aliiptv/live/hoy78.m3u8?h=d437df3a4f8d41cab4f192ccdc3ea263&e=1797996089
 #EXTINF:-1 group-title="超级直播",HOY 财经台
 https://tvbox.catvod.com/aliiptv/live/hoy76.m3u8?h=e0739c0f94cc7867d4135fceb3bdc87e&e=1797996089
-#EXTINF:-1 group-title="超级直播",风云音乐
-https://tvbox.catvod.com/aliiptv/live/fyyy.m3u8?h=9189ab4f56055cc7566db6f382acc7ac&e=1797996089
-#EXTINF:-1 group-title="超级直播",风云足球
-https://tvbox.catvod.com/aliiptv/live/fyzq.m3u8?h=473988106ad42138dc7cbc2918b28f74&e=1797996089
 #EXTINF:-1 group-title="超级直播",央视台球
 https://tvbox.catvod.com/aliiptv/live/ystq.m3u8?h=98ba1e527b1b2be9a9cd93379f8c803b&e=1797996089
-#EXTINF:-1 group-title="超级直播",高尔夫网球
-https://tvbox.catvod.com/aliiptv/live/gefwq.m3u8?h=8136be7f4c0f23b04e6e551370840e70&e=1797996089
-#EXTINF:-1 group-title="超级直播",KIX HD
-https://tvbox.catvod.com/aliiptv/live/kix.m3u8?h=6c611cb7c5434d4edf0741af053cfa6c&e=1797996089
-#EXTINF:-1 group-title="超级直播",POPC
-https://tvbox.catvod.com/aliiptv/live/popc.m3u8?h=06f990c16e0dfb0511dcd912e016ed81&e=1797996089
-#EXTINF:-1 group-title="超级直播",Trill 恐怖台
-https://tvbox.catvod.com/aliiptv/live/trill.m3u8?h=bb2ca45d06645823bf1e88877c29dae2&e=1797996089
 #EXTINF:-1 group-title="超级直播",TVB 功夫台
 https://tvbox.catvod.com/aliiptv/live/tvbgft.m3u8?h=9119efe6dd3e5c30ab8eabd7a9d9d1f4&e=1797996089
 #EXTINF:-1 group-title="超级直播",龙华戏剧
@@ -769,3 +699,819 @@ https://tvbox.catvod.com/hsj2/live/hsja17328477b36.m3u8?exp=1797996116&sig=bfea0
 https://tvbox.catvod.com/hsj2/live/hsj471f7b3404a2.m3u8?exp=1797996116&sig=d9cd117cd978ff5bd05ff75618b83be5143ec9679f3efb107ae8e443b80e2c68
 #EXTINF:-1 group-title="华视界港澳",天映經典頻道(多音轨)
 https://tvbox.catvod.com/hsj2/live/hsjef39a9e82b0c.m3u8?exp=1797996116&sig=cc8da47af6fc866c5208100d1a604d4b7163df2ce4114e6f8d6c843c45a90a68
+#EXTINF:-1 tvg-id="hsj902df6e3fd10" tvg-name="CCTV-1 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-1%20HD.png" group-title="华视界大陆",CCTV-1 HD
+https://tvbox.catvod.com/hsj2/live/hsj902df6e3fd10.m3u8?exp=1797996320&sig=db4dd788f2f96bdeeed3cd1c4aecae34fecbb306bfe01b29450ce9cfb2e256d9
+#EXTINF:-1 tvg-id="hsjf641b83ae913" tvg-name="CCTV-2 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-2%20HD.png" group-title="华视界大陆",CCTV-2 HD
+https://tvbox.catvod.com/hsj2/live/hsjf641b83ae913.m3u8?exp=1797996320&sig=7830abd3b5de116678bf13ff706efb04e96ec2dea7e98a2bb40816b6a6d6cccc
+#EXTINF:-1 tvg-id="hsj6f76fcf811de" tvg-name="CCTV-3 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20HD.png" group-title="华视界大陆",CCTV-3 HD
+https://tvbox.catvod.com/hsj2/live/hsj6f76fcf811de.m3u8?exp=1797996320&sig=902be3114cf8d37aa781d18feddd155f740d9ef41bfd28af5cdd266fa191118c
+#EXTINF:-1 tvg-id="hsj825566e3d84a" tvg-name="CCTV-4 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-4%20HD.png" group-title="华视界大陆",CCTV-4 HD
+https://tvbox.catvod.com/hsj2/live/hsj825566e3d84a.m3u8?exp=1797996320&sig=1c309d640f46a4a4d163fa4ee63c531cb81335a93bad005fad65fa5a341ecbdf
+#EXTINF:-1 tvg-id="hsj75bf649ba9f8" tvg-name="CCTV-5 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-5%20HD.png" group-title="华视界大陆",CCTV-5 HD
+https://tvbox.catvod.com/hsj2/live/hsj75bf649ba9f8.m3u8?exp=1797996320&sig=d7d6d96ac84947fcaa87b73da129e2583109126c6a8f32cc985b8c13f73485b8
+#EXTINF:-1 tvg-id="hsj80c9c56e10c7" tvg-name="CCTV-6 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-6%20HD.png" group-title="华视界大陆",CCTV-6 HD
+https://tvbox.catvod.com/hsj2/live/hsj80c9c56e10c7.m3u8?exp=1797996320&sig=45b4c03acd56922309c08486437e0aefb75597202b0055f9849a7733311bec64
+#EXTINF:-1 tvg-id="hsja53e1e12ae7e" tvg-name="CCTV-7 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-7%20HD.png" group-title="华视界大陆",CCTV-7 HD
+https://tvbox.catvod.com/hsj2/live/hsja53e1e12ae7e.m3u8?exp=1797996320&sig=36ff607d0e22a32b2343854fa051c7f19bbdf9652d3401588d67e0415f5c9682
+#EXTINF:-1 tvg-id="hsjc2f3bb19325e" tvg-name="CCTV-8 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-8%20HD.png" group-title="华视界大陆",CCTV-8 HD
+https://tvbox.catvod.com/hsj2/live/hsjc2f3bb19325e.m3u8?exp=1797996320&sig=5526d6fedda75522d427dbfc53e685a7a827cd6b25af51af6694cb26ad7073b5
+#EXTINF:-1 tvg-id="hsjb4d0cf6083d0" tvg-name="CCTV-9 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-9%20HD.png" group-title="华视界大陆",CCTV-9 HD
+https://tvbox.catvod.com/hsj2/live/hsjb4d0cf6083d0.m3u8?exp=1797996320&sig=8d240cf923cd8db2ad81b575eef7fb3770408d1abd9a692d4af4849119aebf19
+#EXTINF:-1 tvg-id="hsj963545b6e04b" tvg-name="CCTV-10 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-10%20HD.png" group-title="华视界大陆",CCTV-10 HD
+https://tvbox.catvod.com/hsj2/live/hsj963545b6e04b.m3u8?exp=1797996320&sig=745d467fd7f94012c89623afc66916f2161a4717456091bffae47421828f4e90
+#EXTINF:-1 tvg-id="hsj624882e83094" tvg-name="CCTV-11 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-11%20HD.png" group-title="华视界大陆",CCTV-11 HD
+https://tvbox.catvod.com/hsj2/live/hsj624882e83094.m3u8?exp=1797996320&sig=7f6a330ff8a29761da67279160bc02abf43641ad747efd681f866cad1f231169
+#EXTINF:-1 tvg-id="hsj7044afbfe7c1" tvg-name="CCTV-12 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-12%20HD.png" group-title="华视界大陆",CCTV-12 HD
+https://tvbox.catvod.com/hsj2/live/hsj7044afbfe7c1.m3u8?exp=1797996320&sig=cfb6441d733b3e8589d98321fca29102a2f5a0bca32d4f98b19317e5907f1327
+#EXTINF:-1 tvg-id="hsjab371bfae748" tvg-name="CCTV-13 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-13%20HD.png" group-title="华视界大陆",CCTV-13 HD
+https://tvbox.catvod.com/hsj2/live/hsjab371bfae748.m3u8?exp=1797996320&sig=ac4abb84c3881d9ddf55f410827fe7e20bbbc425609f53a1a042289cac774a2a
+#EXTINF:-1 tvg-id="hsj217eafb5c3ea" tvg-name="CCTV-14 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-14%20HD.png" group-title="华视界大陆",CCTV-14 HD
+https://tvbox.catvod.com/hsj2/live/hsj217eafb5c3ea.m3u8?exp=1797996320&sig=944997e2b8c402437a4d81269e96c9432fefbfac15ac67b34a11cecd25475d0a
+#EXTINF:-1 tvg-id="hsj27b8652e53aa" tvg-name="CCTV-15 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-15%20HD.png" group-title="华视界大陆",CCTV-15 HD
+https://tvbox.catvod.com/hsj2/live/hsj27b8652e53aa.m3u8?exp=1797996320&sig=db533d8aa851756b2c54aeecd652d21d5ccf24c817d13b75daa8ec194c35b8e4
+#EXTINF:-1 tvg-id="hsjec27b441f292" tvg-name="CCTV-16 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-16%20HD.png" group-title="华视界大陆",CCTV-16 HD
+https://tvbox.catvod.com/hsj2/live/hsjec27b441f292.m3u8?exp=1797996320&sig=2049c18c6b7394bde00518e52ab32a5cdff5fcc31fd6c7a82260787a5e323ead
+#EXTINF:-1 tvg-id="hsjd97ed438adb7" tvg-name="CCTV-17 HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-17%20HD.png" group-title="华视界大陆",CCTV-17 HD
+https://tvbox.catvod.com/hsj2/live/hsjd97ed438adb7.m3u8?exp=1797996320&sig=2f209fb664d3f763f986498f6478b74335e60a356f18c401e96d63babf0a9169
+#EXTINF:-1 tvg-id="hsje5607f7fed6b" tvg-name="CCTV-5+HD" tvg-logo="https://epg.112114.xyz/logo/CCTV-5+HD.png" group-title="华视界大陆",CCTV-5+HD
+https://tvbox.catvod.com/hsj2/live/hsje5607f7fed6b.m3u8?exp=1797996320&sig=574888c21aee2f03129546c4dfbfbca689641e0e9ef165f79bcd6330be732891
+#EXTINF:-1 tvg-id="hsj4a51442eb030" tvg-name="CCTV英語台" tvg-logo="https://epg.112114.xyz/logo/CCTV%E8%8B%B1%E8%AA%9E%E5%8F%B0.png" group-title="华视界大陆",CCTV英語台
+https://tvbox.catvod.com/hsj2/live/hsj4a51442eb030.m3u8?exp=1797996320&sig=781b04226d6ceaa625ee2f66e2ac11ae07427cc4d1999d3cd7e42dd9cb142aa8
+#EXTINF:-1 tvg-id="hsjfac13b1a21ed" tvg-name="CCTV法語台" tvg-logo="https://epg.112114.xyz/logo/CCTV%E6%B3%95%E8%AA%9E%E5%8F%B0.png" group-title="华视界大陆",CCTV法語台
+https://tvbox.catvod.com/hsj2/live/hsjfac13b1a21ed.m3u8?exp=1797996320&sig=81443a83f5f5044070a0028589c437f5bc3bb9162757aea7d670906e0e060a7f
+#EXTINF:-1 tvg-id="hsj990be8785a84" tvg-name="CCTV俄語台" tvg-logo="https://epg.112114.xyz/logo/CCTV%E4%BF%84%E8%AA%9E%E5%8F%B0.png" group-title="华视界大陆",CCTV俄語台
+https://tvbox.catvod.com/hsj2/live/hsj990be8785a84.m3u8?exp=1797996320&sig=21b0d1286b283d4d8e64b9933f241f33c24ab84202e8ad5067548104f96b2e7a
+#EXTINF:-1 tvg-id="hsjca7e13b9169d" tvg-name="CCTV記錄台" tvg-logo="https://epg.112114.xyz/logo/CCTV%E8%A8%98%E9%8C%84%E5%8F%B0.png" group-title="华视界大陆",CCTV記錄台
+https://tvbox.catvod.com/hsj2/live/hsjca7e13b9169d.m3u8?exp=1797996320&sig=bd8bac2454436363d18dc96f9f258626b6ccd15da1d8a6aafebf1eff3d1c5260
+#EXTINF:-1 tvg-id="hsj79028398ede1" tvg-name="CCTV阿拉伯" tvg-logo="https://epg.112114.xyz/logo/CCTV%E9%98%BF%E6%8B%89%E4%BC%AF.png" group-title="华视界大陆",CCTV阿拉伯
+https://tvbox.catvod.com/hsj2/live/hsj79028398ede1.m3u8?exp=1797996320&sig=16b740fbf4bc1596c10dd5d0c49e7cc09a67422fae9230d704d577da86e1c0c0
+#EXTINF:-1 tvg-id="hsjcd92928a5b3f" tvg-name="湖北衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",湖北衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjcd92928a5b3f.m3u8?exp=1797996320&sig=7870a86fc1e52bf05611d68f669ca7d5b632987a4ed4f66799beef5613c32e16
+#EXTINF:-1 tvg-id="hsjdc87d6a59b36" tvg-name="天津衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",天津衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjdc87d6a59b36.m3u8?exp=1797996320&sig=593f925fc3e4e36e59c42006445430d7ca94c330a2741e763f58fcf741f06d7a
+#EXTINF:-1 tvg-id="hsje186c17d62bf" tvg-name="湖南衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",湖南衛視HD
+https://tvbox.catvod.com/hsj2/live/hsje186c17d62bf.m3u8?exp=1797996320&sig=f311d6ea49f8bde16355c9407850d748a4a2acf4b3406249c57cb40b2abf1a68
+#EXTINF:-1 tvg-id="hsj72ab982aa8fe" tvg-name="浙江衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",浙江衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj72ab982aa8fe.m3u8?exp=1797996320&sig=67b50199ebb6e1ded9273ef27784cf20f9cc37d84ae4127012cbe3d30d9c7215
+#EXTINF:-1 tvg-id="hsjed51d08847d1" tvg-name="深圳衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",深圳衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjed51d08847d1.m3u8?exp=1797996320&sig=4c2b800de7a7aa932fb881a48a0ee621f53aede2a39df9ab474620e5bb67ea84
+#EXTINF:-1 tvg-id="hsj887205772baf" tvg-name="東方衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%96%B9%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",東方衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj887205772baf.m3u8?exp=1797996320&sig=5b707f031b07d1de532ca79ac2ad482e2cda4fad414d2bc9838ef4c3d4c05c35
+#EXTINF:-1 tvg-id="hsjc709018903cb" tvg-name="廣東衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E6%9D%B1%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",廣東衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjc709018903cb.m3u8?exp=1797996320&sig=999198561bf894deb46c36a1fca23c5b721cbe819cb1234bc9c2a6a196e0f069
+#EXTINF:-1 tvg-id="hsje4af9833df00" tvg-name="北京衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",北京衛視HD
+https://tvbox.catvod.com/hsj2/live/hsje4af9833df00.m3u8?exp=1797996320&sig=f5d18df5bd14ad28347257bd10dfb255e0e280fa4f888118249961aa94544774
+#EXTINF:-1 tvg-id="hsj3d8f3289dbac" tvg-name="江蘇衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B1%9F%E8%98%87%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",江蘇衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj3d8f3289dbac.m3u8?exp=1797996320&sig=e6a5a478a6b32b3c06e5e05fa5490a8cf5d6f6e2e3beeeaaaef18cffde5d0d47
+#EXTINF:-1 tvg-id="hsj421b5304086c" tvg-name="山東衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E6%9D%B1%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",山東衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj421b5304086c.m3u8?exp=1797996320&sig=e36ef8196befc37cf7160c9ec689ff6a0bd6ec6c7c22485317028c5c27c46315
+#EXTINF:-1 tvg-id="hsj83ab1fbbd28a" tvg-name="廣西衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",廣西衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj83ab1fbbd28a.m3u8?exp=1797996320&sig=8dbed058d6c9bf8034f3a6262d479411fd1c8c4f3fad2f8d817fa8bcbd373b39
+#EXTINF:-1 tvg-id="hsj1050d6e44168" tvg-name="重慶衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E9%87%8D%E6%85%B6%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",重慶衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj1050d6e44168.m3u8?exp=1797996320&sig=e2589a987f371e2f364fd060e9570442b05dad96eec4cab5d77ab677250f525c
+#EXTINF:-1 tvg-id="hsj249bf6e51f10" tvg-name="四川衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",四川衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj249bf6e51f10.m3u8?exp=1797996320&sig=ec4eec9dc8a194bf04fb99cd1043ace7ca6813f24479883ba358aa20b4f2567f
+#EXTINF:-1 tvg-id="hsj19b8ca2e16f0" tvg-name="東南衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",東南衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj19b8ca2e16f0.m3u8?exp=1797996320&sig=940e39bcca879309d0e755fc99ebf7b5b8abbc7b6787366bff0feafb6d0d64cd
+#EXTINF:-1 tvg-id="hsj9e77ffcfbbb7" tvg-name="青海衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",青海衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj9e77ffcfbbb7.m3u8?exp=1797996320&sig=f61dfc5d982557f530d6cf01a298a598c048403f21ebd76c03ea4a5111a4082e
+#EXTINF:-1 tvg-id="hsj7c4a080d55df" tvg-name="雲南衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E9%9B%B2%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",雲南衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj7c4a080d55df.m3u8?exp=1797996320&sig=082447562c414cb8f7d0c2c8580289ae2917880b6f477f453b5b947f49c0c6ae
+#EXTINF:-1 tvg-id="hsj18a1dd895e1e" tvg-name="貴州衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E8%B2%B4%E5%B7%9E%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",貴州衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj18a1dd895e1e.m3u8?exp=1797996320&sig=2a15108ee34db7b269ea525904a3565fbad2007b4ef20d720475921dbd0c9a31
+#EXTINF:-1 tvg-id="hsj697a402a0a6c" tvg-name="寧夏衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%A7%E5%A4%8F%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",寧夏衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj697a402a0a6c.m3u8?exp=1797996320&sig=4d07a8fd75afc4a26c454a290832515f96c66a1476f845ecb522c7c3c6161462
+#EXTINF:-1 tvg-id="hsj2d0a1c14a746" tvg-name="安徽衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",安徽衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj2d0a1c14a746.m3u8?exp=1797996320&sig=9f682e173b4aa607f97338a4e396b901916b2fbf78b1a4c106f21aa5de18ba4a
+#EXTINF:-1 tvg-id="hsjdd331622a002" tvg-name="河南衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",河南衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjdd331622a002.m3u8?exp=1797996320&sig=69671402b6d081c4385f3fe3bf7091799b2aa9a3adb21e83abd2eef15c420c55
+#EXTINF:-1 tvg-id="hsj91816d2c1ad1" tvg-name="陜西衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E9%99%9C%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",陜西衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj91816d2c1ad1.m3u8?exp=1797996320&sig=53c786c3346e816221ef19d41573e38831cad889a83440bfb61ab3f11b667a86
+#EXTINF:-1 tvg-id="hsj04c7562dfdd2" tvg-name="西藏衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E8%A5%BF%E8%97%8F%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",西藏衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj04c7562dfdd2.m3u8?exp=1797996320&sig=f2e29a4546a763c9f18eda53d33909886583f63fb58e7515e5cd10af6b717750
+#EXTINF:-1 tvg-id="hsj860ff3996d8a" tvg-name="山西衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",山西衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj860ff3996d8a.m3u8?exp=1797996320&sig=4b2e76d967a744f937d498efa84e7637173741f83f0453fd767b5963bb76256e
+#EXTINF:-1 tvg-id="hsj354dd9594bef" tvg-name="新疆衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%96%B0%E7%96%86%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",新疆衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj354dd9594bef.m3u8?exp=1797996320&sig=26e93373ebd15b99c506600c1b44d4f1c11423abce4d203c2dd69faef127ff7b
+#EXTINF:-1 tvg-id="hsj5cbf1d4822fe" tvg-name="海南衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",海南衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj5cbf1d4822fe.m3u8?exp=1797996320&sig=39ec544665862f7c90d820d37aab24573e3ddacf0842d4f4ca30e33cce8dc4fe
+#EXTINF:-1 tvg-id="hsjb4c52c4f3f28" tvg-name="江西衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",江西衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjb4c52c4f3f28.m3u8?exp=1797996320&sig=42707d0cf6630a8ac9faf40c8c89b107232d5c23b71dabb010652f83dba4d2d1
+#EXTINF:-1 tvg-id="hsj2e1db4f72c09" tvg-name="甘肅衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E7%94%98%E8%82%85%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",甘肅衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj2e1db4f72c09.m3u8?exp=1797996320&sig=a49e1b18ed1e8728f8c26e4985486e8d58884e6e432e6582ef45d05eb8b62ecd
+#EXTINF:-1 tvg-id="hsjda30f7abda22" tvg-name="河北衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",河北衛視HD
+https://tvbox.catvod.com/hsj2/live/hsjda30f7abda22.m3u8?exp=1797996320&sig=5e7026f68fbd66221fe02ae9d0c64cf56c0f34aa483d1d41a54d73f390026ddd
+#EXTINF:-1 tvg-id="hsja3052a70aa55" tvg-name="遼寧衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E9%81%BC%E5%AF%A7%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",遼寧衛視HD
+https://tvbox.catvod.com/hsj2/live/hsja3052a70aa55.m3u8?exp=1797996320&sig=845686818a7e7d8a7f1615098de9f06ff2f386d0940efd877bb73d6a8781624d
+#EXTINF:-1 tvg-id="hsj99ede592f8db" tvg-name="吉林衛視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E8%A1%9B%E8%A6%96HD.png" group-title="华视界大陆",吉林衛視HD
+https://tvbox.catvod.com/hsj2/live/hsj99ede592f8db.m3u8?exp=1797996320&sig=d0adc027555ebc5fdd4c864334784621ce2014a037f15fcadeb520c26671056c
+#EXTINF:-1 tvg-id="hsj9b78cbe72a92" tvg-name="黑龍江衛視" tvg-logo="https://epg.112114.xyz/logo/%E9%BB%91%E9%BE%8D%E6%B1%9F%E8%A1%9B%E8%A6%96.png" group-title="华视界大陆",黑龍江衛視
+https://tvbox.catvod.com/hsj2/live/hsj9b78cbe72a92.m3u8?exp=1797996320&sig=af6771f71af190e7534baf3e9bea0b4a06ae3205a2471c10d982e630149455df
+#EXTINF:-1 tvg-id="hsj5795363980fa" tvg-name="內蒙古衛視" tvg-logo="https://epg.112114.xyz/logo/%E5%85%A7%E8%92%99%E5%8F%A4%E8%A1%9B%E8%A6%96.png" group-title="华视界大陆",內蒙古衛視
+https://tvbox.catvod.com/hsj2/live/hsj5795363980fa.m3u8?exp=1797996320&sig=d15e05abe183c9371d9b1a6a1e950ed2537dc495c217ecf3b87e57781a2aaf60
+#EXTINF:-1 tvg-id="hsj35dc57e48a32" tvg-name="廣東珠江HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E6%9D%B1%E7%8F%A0%E6%B1%9FHD.png" group-title="华视界大陆",廣東珠江HD
+https://tvbox.catvod.com/hsj2/live/hsj35dc57e48a32.m3u8?exp=1797996320&sig=9710af0de9dd560f50f3756ccb9710dfa2f7c0e1fd4ea47e99b0806589c997bc
+#EXTINF:-1 tvg-id="hsjcae607e5220c" tvg-name="大灣區衛視" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%81%A3%E5%8D%80%E8%A1%9B%E8%A6%96.png" group-title="华视界大陆",大灣區衛視
+https://tvbox.catvod.com/hsj2/live/hsjcae607e5220c.m3u8?exp=1797996320&sig=5b73ae9215427f169024f1bf69144c0b2e2fb395bf1a14e40930976b98c14c4b
+#EXTINF:-1 tvg-id="hsj5d01fd355202" tvg-name="女性時尚HD" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%B3%E6%80%A7%E6%99%82%E5%B0%9AHD.png" group-title="华视界大陆",女性時尚HD
+https://tvbox.catvod.com/hsj2/live/hsj5d01fd355202.m3u8?exp=1797996320&sig=d51f9c3415aca84c37c876325ec967509b6587ea1984fcb70b598527a02ff85e
+#EXTINF:-1 tvg-id="hsj226c299f5543" tvg-name="央視精品HD" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%AE%E8%A6%96%E7%B2%BE%E5%93%81HD.png" group-title="华视界大陆",央視精品HD
+https://tvbox.catvod.com/hsj2/live/hsj226c299f5543.m3u8?exp=1797996320&sig=ca2d9fcab07b7f396421b1fc45ddc5960b7536ac497320827ed42422b56c0f65
+#EXTINF:-1 tvg-id="hsjcb71aa5ba7fb" tvg-name="央視台球HD" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%AE%E8%A6%96%E5%8F%B0%E7%90%83HD.png" group-title="华视界大陆",央視台球HD
+https://tvbox.catvod.com/hsj2/live/hsjcb71aa5ba7fb.m3u8?exp=1797996320&sig=8559262539117221d0aaeb06945f6957b8ba9df417a016b61e48d32fa7491edb
+#EXTINF:-1 tvg-id="hsj973b76be1899" tvg-name="第一劇場HD" tvg-logo="https://epg.112114.xyz/logo/%E7%AC%AC%E4%B8%80%E5%8A%87%E5%A0%B4HD.png" group-title="华视界大陆",第一劇場HD
+https://tvbox.catvod.com/hsj2/live/hsj973b76be1899.m3u8?exp=1797996320&sig=26a22ed9981907e199548973a76922f4a7aac5a2d41ad9104cdd4f38401384f2
+#EXTINF:-1 tvg-id="hsj9c5dc9723899" tvg-name="懷舊劇場HD" tvg-logo="https://epg.112114.xyz/logo/%E6%87%B7%E8%88%8A%E5%8A%87%E5%A0%B4HD.png" group-title="华视界大陆",懷舊劇場HD
+https://tvbox.catvod.com/hsj2/live/hsj9c5dc9723899.m3u8?exp=1797996320&sig=8f0b0c181da9e3e6c56c7767053d5a44d6233f421e5f3ee3b75c6d1314072de6
+#EXTINF:-1 tvg-id="hsjc117dd0dd02f" tvg-name="風雲音樂HD" tvg-logo="https://epg.112114.xyz/logo/%E9%A2%A8%E9%9B%B2%E9%9F%B3%E6%A8%82HD.png" group-title="华视界大陆",風雲音樂HD
+https://tvbox.catvod.com/hsj2/live/hsjc117dd0dd02f.m3u8?exp=1797996320&sig=8f19f15afe0f9102c5a567cc9ccba20d8d232b61924a3347549aa58213488ad2
+#EXTINF:-1 tvg-id="hsj24cff46ce62a" tvg-name="風雲足球HD" tvg-logo="https://epg.112114.xyz/logo/%E9%A2%A8%E9%9B%B2%E8%B6%B3%E7%90%83HD.png" group-title="华视界大陆",風雲足球HD
+https://tvbox.catvod.com/hsj2/live/hsj24cff46ce62a.m3u8?exp=1797996320&sig=5c12b40f5ff76a961dd7163f5e6be62ed18c84ace0168fbf313e6c9c5580e5cb
+#EXTINF:-1 tvg-id="hsj3b42d032cef7" tvg-name="世界地理HD" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86HD.png" group-title="华视界大陆",世界地理HD
+https://tvbox.catvod.com/hsj2/live/hsj3b42d032cef7.m3u8?exp=1797996320&sig=936f25633b83ce3ee2492bda69d46f71f532eae4acfb3f16d68bb0b47b74d032
+#EXTINF:-1 tvg-id="hsja07e949db288" tvg-name="風雲劇場HD" tvg-logo="https://epg.112114.xyz/logo/%E9%A2%A8%E9%9B%B2%E5%8A%87%E5%A0%B4HD.png" group-title="华视界大陆",風雲劇場HD
+https://tvbox.catvod.com/hsj2/live/hsja07e949db288.m3u8?exp=1797996320&sig=b646f8d2fc40d407e3646ca76e96a0da5933504152d885b7e98e048ac80125d1
+#EXTINF:-1 tvg-id="hsj1405c3881b38" tvg-name="廣東體育HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E6%9D%B1%E9%AB%94%E8%82%B2HD.png" group-title="华视界大陆",廣東體育HD
+https://tvbox.catvod.com/hsj2/live/hsj1405c3881b38.m3u8?exp=1797996320&sig=9838415fca50b39c4078c8fa1611463efc47b038c61a315359fabdc09a9d7979
+#EXTINF:-1 tvg-id="hsj086e718553a5" tvg-name="都市劇場HD" tvg-logo="https://epg.112114.xyz/logo/%E9%83%BD%E5%B8%82%E5%8A%87%E5%A0%B4HD.png" group-title="华视界大陆",都市劇場HD
+https://tvbox.catvod.com/hsj2/live/hsj086e718553a5.m3u8?exp=1797996320&sig=9844cfa2a34a804dbb5098f8c1a9aeca4657dbaf4a3a494646b1d2cba9f54e8f
+#EXTINF:-1 tvg-id="hsj6380abe0fd85" tvg-name="五星體育HD" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%94%E6%98%9F%E9%AB%94%E8%82%B2HD.png" group-title="华视界大陆",五星體育HD
+https://tvbox.catvod.com/hsj2/live/hsj6380abe0fd85.m3u8?exp=1797996320&sig=4920b61d7b70506b9400e59f08f595757d6b370abe45c903d03ae2239824cf18
+#EXTINF:-1 tvg-id="hsj2bbaceb98592" tvg-name="北京體育HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E9%AB%94%E8%82%B2HD.png" group-title="华视界大陆",北京體育HD
+https://tvbox.catvod.com/hsj2/live/hsj2bbaceb98592.m3u8?exp=1797996320&sig=0b41516c8ce45027c090ff91389ce8a1a238ee256c36e309edfcfcc055123b88
+#EXTINF:-1 tvg-id="hsj7aa079077135" tvg-name="北京影視HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%BD%B1%E8%A6%96HD.png" group-title="华视界大陆",北京影視HD
+https://tvbox.catvod.com/hsj2/live/hsj7aa079077135.m3u8?exp=1797996320&sig=572802fed16608c23ee1c64b36494d457e81349b577589a621a5fe745f52d092
+#EXTINF:-1 tvg-id="hsje5281bbebfe5" tvg-name="優漫卡通HD" tvg-logo="https://epg.112114.xyz/logo/%E5%84%AA%E6%BC%AB%E5%8D%A1%E9%80%9AHD.png" group-title="华视界大陆",優漫卡通HD
+https://tvbox.catvod.com/hsj2/live/hsje5281bbebfe5.m3u8?exp=1797996320&sig=f113e40d0cf3ba8b2028d68229df0b4675376fb958e6dc427abdb1e8b8c801a9
+#EXTINF:-1 tvg-id="hsj18846d156e81" tvg-name="哈哈炫動HD" tvg-logo="https://epg.112114.xyz/logo/%E5%93%88%E5%93%88%E7%82%AB%E5%8B%95HD.png" group-title="华视界大陆",哈哈炫動HD
+https://tvbox.catvod.com/hsj2/live/hsj18846d156e81.m3u8?exp=1797996320&sig=6e9f063463d50fe3c08142153d565dc5ad56095e48b8fc09629e937ef140a894
+#EXTINF:-1 tvg-id="hsj605a9a14b30e" tvg-name="嘉佳卡通HD" tvg-logo="https://epg.112114.xyz/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9AHD.png" group-title="华视界大陆",嘉佳卡通HD
+https://tvbox.catvod.com/hsj2/live/hsj605a9a14b30e.m3u8?exp=1797996320&sig=1893d006c424949e0a93709e0ee132a63dd0da3705533f45f7aba4931ef1c154
+#EXTINF:-1 tvg-id="hsj90084dd18f8d" tvg-name="金鷹卡通HD" tvg-logo="https://epg.112114.xyz/logo/%E9%87%91%E9%B7%B9%E5%8D%A1%E9%80%9AHD.png" group-title="华视界大陆",金鷹卡通HD
+https://tvbox.catvod.com/hsj2/live/hsj90084dd18f8d.m3u8?exp=1797996320&sig=484c864d0744bcbdb045bf37d0420e482056ab98cc792c0deba2f398771b3b7f
+#EXTINF:-1 tvg-id="hsjcfa203814d82" tvg-name="卡酷少兒HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%85%92HD.png" group-title="华视界大陆",卡酷少兒HD
+https://tvbox.catvod.com/hsj2/live/hsjcfa203814d82.m3u8?exp=1797996320&sig=f347a2790731e3af96e5d6ad6b0e816c863e973786df69e78944bc8d5b1df7a9
+#EXTINF:-1 tvg-id="hsjd350afd6367d" tvg-name="求索紀錄HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B1%82%E7%B4%A2%E7%B4%80%E9%8C%84HD.png" group-title="华视界大陆",求索紀錄HD
+https://tvbox.catvod.com/hsj2/live/hsjd350afd6367d.m3u8?exp=1797996320&sig=1c3bedb6a232716272c0c53bd018cf78172dff0ab804cc575ff254a752191d8c
+#EXTINF:-1 tvg-id="hsjf0243546dc7c" tvg-name="四海釣魚HD" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%9B%E6%B5%B7%E9%87%A3%E9%AD%9AHD.png" group-title="华视界大陆",四海釣魚HD
+https://tvbox.catvod.com/hsj2/live/hsjf0243546dc7c.m3u8?exp=1797996320&sig=5c103255f8f07f740a35b5f60df2fc26e7f091c900cbfcd8980d9969df485744
+#EXTINF:-1 tvg-id="hsj3eac6af0c5e0" tvg-name="廣東新聞HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E6%9D%B1%E6%96%B0%E8%81%9EHD.png" group-title="华视界大陆",廣東新聞HD
+https://tvbox.catvod.com/hsj2/live/hsj3eac6af0c5e0.m3u8?exp=1797996320&sig=5d194bbebe62e94bcdfa7ed9b830a45cf865b1fddf3da26f6f7db1344b5db433
+#EXTINF:-1 tvg-id="hsj3b65cbbd088a" tvg-name="廣州綜合HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E5%B7%9E%E7%B6%9C%E5%90%88HD.png" group-title="华视界大陆",廣州綜合HD
+https://tvbox.catvod.com/hsj2/live/hsj3b65cbbd088a.m3u8?exp=1797996320&sig=f6d2dd45209151e99fe687a9043993b83be9c83fba8553b054116d83eecf657d
+#EXTINF:-1 tvg-id="hsjb9e4b503134d" tvg-name="廣州新聞HD" tvg-logo="https://epg.112114.xyz/logo/%E5%BB%A3%E5%B7%9E%E6%96%B0%E8%81%9EHD.png" group-title="华视界大陆",廣州新聞HD
+https://tvbox.catvod.com/hsj2/live/hsjb9e4b503134d.m3u8?exp=1797996320&sig=caa9a9052b599f1df9be0a97440630adb520e853c743ef5e473d90227baea98f
+#EXTINF:-1 tvg-id="hsj2d3d0d0f1251" tvg-name="南國都市HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%97%E5%9C%8B%E9%83%BD%E5%B8%82HD.png" group-title="华视界大陆",南國都市HD
+https://tvbox.catvod.com/hsj2/live/hsj2d3d0d0f1251.m3u8?exp=1797996320&sig=b63732eb3558de92cfd57b7cf548b759a8eb7872743b6f757c1d88e7547aa387
+#EXTINF:-1 tvg-id="hsj920af0b56ad2" tvg-name="湖南經視HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E7%B6%93%E8%A6%96HD.png" group-title="华视界大陆",湖南經視HD
+https://tvbox.catvod.com/hsj2/live/hsj920af0b56ad2.m3u8?exp=1797996320&sig=1906294eb666a42b466423d2711375c89c73b7ec76d4619744a264274de54b43
+#EXTINF:-1 tvg-id="hsj401c4f826f53" tvg-name="第一財經HD" tvg-logo="https://epg.112114.xyz/logo/%E7%AC%AC%E4%B8%80%E8%B2%A1%E7%B6%93HD.png" group-title="华视界大陆",第一財經HD
+https://tvbox.catvod.com/hsj2/live/hsj401c4f826f53.m3u8?exp=1797996320&sig=41d780e40dd386fc99413ca071bced36f8e5fa1e5bec25a4c48ff83cfabbc436
+#EXTINF:-1 tvg-id="hsj097558f6114b" tvg-name="湖南電影台" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E9%9B%BB%E5%BD%B1%E5%8F%B0.png" group-title="华视界大陆",湖南電影台
+https://tvbox.catvod.com/hsj2/live/hsj097558f6114b.m3u8?exp=1797996320&sig=c67627e97c4d92722a37b7e249b0527f5aa7bc47c38cf8a59c62276d61a983b7
+#EXTINF:-1 tvg-id="hsj05f3dfec5745" tvg-name="金鷹紀實頻道" tvg-logo="https://epg.112114.xyz/logo/%E9%87%91%E9%B7%B9%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png" group-title="华视界大陆",金鷹紀實頻道
+https://tvbox.catvod.com/hsj2/live/hsj05f3dfec5745.m3u8?exp=1797996320&sig=9df93b4a64ccd4970571c952394b596524c050e80c680f8eeca303e5a98ac6db
+#EXTINF:-1 tvg-id="hsjce73d3b7ddea" tvg-name="中國電影頻道" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png" group-title="华视界大陆",中國電影頻道
+https://tvbox.catvod.com/hsj2/live/hsjce73d3b7ddea.m3u8?exp=1797996320&sig=faa8fb228c2c491688f64b87288c62398fe037fa61b17e59f952af2509d7befa
+#EXTINF:-1 tvg-id="hsjdb2a4283a727" tvg-name="CHC影迷電影" tvg-logo="https://epg.112114.xyz/logo/CHC%E5%BD%B1%E8%BF%B7%E9%9B%BB%E5%BD%B1.png" group-title="华视界大陆",CHC影迷電影
+https://tvbox.catvod.com/hsj2/live/hsjdb2a4283a727.m3u8?exp=1797996320&sig=152faa26fc11212d34c63e9ebc6a5cc48558a0b3788175c28a971768db5c823a
+#EXTINF:-1 tvg-id="hsj6c4d00b081c2" tvg-name="CHC家庭影院" tvg-logo="https://epg.112114.xyz/logo/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="华视界大陆",CHC家庭影院
+https://tvbox.catvod.com/hsj2/live/hsj6c4d00b081c2.m3u8?exp=1797996320&sig=37326d30cd3625c4b3c3d341d7b03657b84eed7f880ba2f8e65e7ab93dd5aad2
+#EXTINF:-1 tvg-id="hsj11265173d6fb" tvg-name="CHC動作電影" tvg-logo="https://epg.112114.xyz/logo/CHC%E5%8B%95%E4%BD%9C%E9%9B%BB%E5%BD%B1.png" group-title="华视界大陆",CHC動作電影
+https://tvbox.catvod.com/hsj2/live/hsj11265173d6fb.m3u8?exp=1797996320&sig=21cb63b185bb165336073a303500ce8424e1f1ca8221f8003b8208d3823c955d
+#EXTINF:-1 tvg-id="hsj3d9e9c6547cd" tvg-name="高爾夫網球HD" tvg-logo="https://epg.112114.xyz/logo/%E9%AB%98%E7%88%BE%E5%A4%AB%E7%B6%B2%E7%90%83HD.png" group-title="华视界大陆",高爾夫網球HD
+https://tvbox.catvod.com/hsj2/live/hsj3d9e9c6547cd.m3u8?exp=1797996320&sig=32160c34e13fba354a67be5e0eb26a989cb0c36e941e1e32c05a01544d8acbbf
+#EXTINF:-1 tvg-id="hsj8f566e351ec2" tvg-name="中國教育電視台-1" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%9C%8B%E6%95%99%E8%82%B2%E9%9B%BB%E8%A6%96%E5%8F%B0-1.png" group-title="华视界大陆",中國教育電視台-1
+https://tvbox.catvod.com/hsj2/live/hsj8f566e351ec2.m3u8?exp=1797996320&sig=5adab8ed100946dbcdcd397b1f7d3feffab47a4b8822bcfedcdd8c522d29a981
+#EXTINF:-1 tvg-id="hsjb19109fa2bb4" tvg-name="NHK World Premium" tvg-logo="https://epg.112114.xyz/logo/NHK%20World%20Premium.png" group-title="华视界日本",NHK World Premium
+https://tvbox.catvod.com/hsj1/live/hsjb19109fa2bb4.flv?exp=1797996318&sig=e34318c497d3bf933905eaeb82091b0b9970e6fc6abcee2605d35b085d14fe5d
+#EXTINF:-1 tvg-id="hsje72e116a0a32" tvg-name="NHK総合ロゴ" tvg-logo="https://epg.112114.xyz/logo/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B4.png" group-title="华视界日本",NHK総合ロゴ
+https://tvbox.catvod.com/hsj1/live/hsje72e116a0a32.flv?exp=1797996318&sig=c1cf18a4a247cae69feb82e0c8670300ea98baf8e335e913256e138cfce4f594
+#EXTINF:-1 tvg-id="hsj16f73e1aacf0" tvg-name="NHKEテレロゴ" tvg-logo="https://epg.112114.xyz/logo/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B4.png" group-title="华视界日本",NHKEテレロゴ
+https://tvbox.catvod.com/hsj1/live/hsj16f73e1aacf0.flv?exp=1797996318&sig=fdfdda1adfdd7c9e5e043f980f280af4b0a3d6e44a5f94f7c7d8d9ce176db682
+#EXTINF:-1 tvg-id="hsjfeadce5fa541" tvg-name="日本テレビ" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A5%E6%9C%AC%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",日本テレビ
+https://tvbox.catvod.com/hsj1/live/hsjfeadce5fa541.flv?exp=1797996318&sig=c98ef8e673189bed23adc4e6ce58139ca939534aa8339640070d0476f4fc2848
+#EXTINF:-1 tvg-id="hsjc14d76769665" tvg-name="日テレプラス" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A5%E3%83%86%E3%83%AC%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="华视界日本",日テレプラス
+https://tvbox.catvod.com/hsj1/live/hsjc14d76769665.flv?exp=1797996318&sig=170796bd22837f356820f7ca5bc215784388c6116ae5ec73fc394adf63b726b8
+#EXTINF:-1 tvg-id="hsja34cb5fb262c" tvg-name="日テレ News" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A5%E3%83%86%E3%83%AC%20News.png" group-title="华视界日本",日テレ News
+https://tvbox.catvod.com/hsj1/live/hsja34cb5fb262c.flv?exp=1797996318&sig=f268f9e5e0a389c2e5bddc4aa4b55b69709c2279ce2b2a5a19163bf06d911c84
+#EXTINF:-1 tvg-id="hsjc552a08d1627" tvg-name="TBSテレビ" tvg-logo="https://epg.112114.xyz/logo/TBS%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",TBSテレビ
+https://tvbox.catvod.com/hsj1/live/hsjc552a08d1627.flv?exp=1797996318&sig=7e786264ff2293ea59d1fed1f9024f05e560e04749129008a4807c2fe7ccb6b5
+#EXTINF:-1 tvg-id="hsj16b26e1563d4" tvg-name="ＴＢＳニュースバード" tvg-logo="https://epg.112114.xyz/logo/%EF%BC%B4%EF%BC%A2%EF%BC%B3%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%90%E3%83%BC%E3%83%89.png" group-title="华视界日本",ＴＢＳニュースバード
+https://tvbox.catvod.com/hsj1/live/hsj16b26e1563d4.flv?exp=1797996318&sig=eeaa0df9b9f3c606837207bb31935b54677d25295be029d000ff0fda1a4301e6
+#EXTINF:-1 tvg-id="hsjdfcbae1f0ba4" tvg-name="NHK World Japan" tvg-logo="https://epg.112114.xyz/logo/NHK%20World%20Japan.png" group-title="华视界日本",NHK World Japan
+https://tvbox.catvod.com/hsj1/live/hsjdfcbae1f0ba4.flv?exp=1797996318&sig=d31a05b98bde459c35fc6cfed8932ff0d9cdfbd102223c04100cb18f89d3f894
+#EXTINF:-1 tvg-id="hsj3c270936e8a3" tvg-name="フジテレビ" tvg-logo="https://epg.112114.xyz/logo/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",フジテレビ
+https://tvbox.catvod.com/hsj1/live/hsj3c270936e8a3.flv?exp=1797996318&sig=72d54167daf698bbf02f8fab4effd4b20c2a7e97081267d0bdb0e84e7dee8b6e
+#EXTINF:-1 tvg-id="hsj2d9870013b50" tvg-name="テレビ朝日" tvg-logo="https://epg.112114.xyz/logo/%E3%83%86%E3%83%AC%E3%83%93%E6%9C%9D%E6%97%A5.png" group-title="华视界日本",テレビ朝日
+https://tvbox.catvod.com/hsj1/live/hsj2d9870013b50.flv?exp=1797996318&sig=4112b64654759e6271a11a3f5dba829a9a0371b0797b10a0cbbc61602c237779
+#EXTINF:-1 tvg-id="hsjcf1855d92d19" tvg-name="テレビ東京" tvg-logo="https://epg.112114.xyz/logo/%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC.png" group-title="华视界日本",テレビ東京
+https://tvbox.catvod.com/hsj1/live/hsjcf1855d92d19.flv?exp=1797996318&sig=c8c9bdb8355b0b75a21b56af44a21bab1a2ed8addcc4cc8f9f1148f13bdcf32f
+#EXTINF:-1 tvg-id="hsj4511f13306fa" tvg-name="TOKYOMX1" tvg-logo="https://epg.112114.xyz/logo/TOKYOMX1.png" group-title="华视界日本",TOKYOMX1
+https://tvbox.catvod.com/hsj1/live/hsj4511f13306fa.flv?exp=1797996318&sig=0976bc428c134db680c03502329136e6b048fffc5a75eb32250e0bb75f217b77
+#EXTINF:-1 tvg-id="hsj2448921ec2f0" tvg-name="TOKYOMX2" tvg-logo="https://epg.112114.xyz/logo/TOKYOMX2.png" group-title="华视界日本",TOKYOMX2
+https://tvbox.catvod.com/hsj1/live/hsj2448921ec2f0.flv?exp=1797996318&sig=a620ca41f545972d1c50e5ffd8fcfc4b262d38bf216f2af3e70ecf8aac97b311
+#EXTINF:-1 tvg-id="hsja7ac6b83723a" tvg-name="MBS毎日放送" tvg-logo="https://epg.112114.xyz/logo/MBS%E6%AF%8E%E6%97%A5%E6%94%BE%E9%80%81.png" group-title="华视界日本",MBS毎日放送
+https://tvbox.catvod.com/hsj1/live/hsja7ac6b83723a.flv?exp=1797996318&sig=920335d630989fb54365702a067e80a72caa90c47d6350fb61e3122aa7a66de7
+#EXTINF:-1 tvg-id="hsj6be8ba1f5683" tvg-name="ABCテレビ" tvg-logo="https://epg.112114.xyz/logo/ABC%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",ABCテレビ
+https://tvbox.catvod.com/hsj1/live/hsj6be8ba1f5683.flv?exp=1797996318&sig=1924e3f55da9d45468e34ddf71107f282b5458fcd9a99e5a50763b77bf85ec33
+#EXTINF:-1 tvg-id="hsj1f1fc2bc3e23" tvg-name="関西テレビ" tvg-logo="https://epg.112114.xyz/logo/%E9%96%A2%E8%A5%BF%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",関西テレビ
+https://tvbox.catvod.com/hsj1/live/hsj1f1fc2bc3e23.flv?exp=1797996318&sig=b54ab089dbb01fdb7a6dd39bbc9b7198a312c31688bd8f2395f978eb532be20c
+#EXTINF:-1 tvg-id="hsjd84d97a92384" tvg-name="よみうりテレビ" tvg-logo="https://epg.112114.xyz/logo/%E3%82%88%E3%81%BF%E3%81%86%E3%82%8A%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",よみうりテレビ
+https://tvbox.catvod.com/hsj1/live/hsjd84d97a92384.flv?exp=1797996318&sig=cee38b6ab2c69dc4dba015185f6d164bc807c0fb92f91945bb88593014ab5807
+#EXTINF:-1 tvg-id="hsj41ab5c90ba45" tvg-name="テレビ大阪" tvg-logo="https://epg.112114.xyz/logo/%E3%83%86%E3%83%AC%E3%83%93%E5%A4%A7%E9%98%AA.png" group-title="华视界日本",テレビ大阪
+https://tvbox.catvod.com/hsj1/live/hsj41ab5c90ba45.flv?exp=1797996318&sig=653cde2bc60d0230e24dcdb6c4d570253295803a6347e3908071ebf40c1adb86
+#EXTINF:-1 tvg-id="hsj508a5280a578" tvg-name="サンテレビ" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B5%E3%83%B3%E3%83%86%E3%83%AC%E3%83%93.png" group-title="华视界日本",サンテレビ
+https://tvbox.catvod.com/hsj1/live/hsj508a5280a578.flv?exp=1797996318&sig=dc6edb885cd7b6b8c6d5905f51577c70f90012f473f2e859d2f3c65afff3434e
+#EXTINF:-1 tvg-id="hsjcd66a0da37ea" tvg-name="NHKBS" tvg-logo="https://epg.112114.xyz/logo/NHKBS.png" group-title="华视界日本",NHKBS
+https://tvbox.catvod.com/hsj1/live/hsjcd66a0da37ea.flv?exp=1797996318&sig=fa6e2c6bbf4596ea0816837eaf184fb19b37dc51f924e564c17887898178817b
+#EXTINF:-1 tvg-id="hsj9f7fe72ceebd" tvg-name="KBS京都" tvg-logo="https://epg.112114.xyz/logo/KBS%E4%BA%AC%E9%83%BD.png" group-title="华视界日本",KBS京都
+https://tvbox.catvod.com/hsj1/live/hsj9f7fe72ceebd.flv?exp=1797996318&sig=4dedec210d556ccd13cbaca77afd008d6237192ac4d91bb1c8d105af35fef305
+#EXTINF:-1 tvg-id="hsj7a6531d148f9" tvg-name="BS朝日" tvg-logo="https://epg.112114.xyz/logo/BS%E6%9C%9D%E6%97%A5.png" group-title="华视界日本",BS朝日
+https://tvbox.catvod.com/hsj1/live/hsj7a6531d148f9.flv?exp=1797996318&sig=a49769230c573ea54a2f126dc97ffbc5ce3783669553624328166592fbbd5dd7
+#EXTINF:-1 tvg-id="hsj726421c19b73" tvg-name="BS-TBS" tvg-logo="https://epg.112114.xyz/logo/BS-TBS.png" group-title="华视界日本",BS-TBS
+https://tvbox.catvod.com/hsj1/live/hsj726421c19b73.flv?exp=1797996318&sig=7107e2212da55c47e304f68be7a69f25f7d201ab5aed8aae30f9d096a36c20fa
+#EXTINF:-1 tvg-id="hsjc1a5eeb2c77d" tvg-name="BSテレ東" tvg-logo="https://epg.112114.xyz/logo/BS%E3%83%86%E3%83%AC%E6%9D%B1.png" group-title="华视界日本",BSテレ東
+https://tvbox.catvod.com/hsj1/live/hsjc1a5eeb2c77d.flv?exp=1797996318&sig=ba4913166b47294fd4fd668b4728b41cf884f1bc0bf3dc8f9fe38344fd34b7f9
+#EXTINF:-1 tvg-id="hsjbf1539a6d8a8" tvg-name="BSジャパン" tvg-logo="https://epg.112114.xyz/logo/BS%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3.png" group-title="华视界日本",BSジャパン
+https://tvbox.catvod.com/hsj1/live/hsjbf1539a6d8a8.flv?exp=1797996318&sig=c144a87fc2f5450bfffc231093856bd108c8f9d62937a180fe34cb2581cfcffa
+#EXTINF:-1 tvg-id="hsjafb410d7817c" tvg-name="BSフジ" tvg-logo="https://epg.112114.xyz/logo/BS%E3%83%95%E3%82%B8.png" group-title="华视界日本",BSフジ
+https://tvbox.catvod.com/hsj1/live/hsjafb410d7817c.flv?exp=1797996318&sig=a0da736644b37ff442ea550ef1f0ad48023483a39093ee7e253e9265929e2c0c
+#EXTINF:-1 tvg-id="hsj27e6e3b67f02" tvg-name="BS10" tvg-logo="https://epg.112114.xyz/logo/BS10.png" group-title="华视界日本",BS10
+https://tvbox.catvod.com/hsj1/live/hsj27e6e3b67f02.flv?exp=1797996318&sig=523e41c7c3bc8d862ba058ffab173bcc6b688dd3193e70334540c5932b8b944f
+#EXTINF:-1 tvg-id="hsjf0ff7af85fa9" tvg-name="BS10スターチャンネル" tvg-logo="https://epg.112114.xyz/logo/BS10%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",BS10スターチャンネル
+https://tvbox.catvod.com/hsj1/live/hsjf0ff7af85fa9.flv?exp=1797996318&sig=6dc2a49d6c93e2617e3be9540781b8ddc9ede80b510561810ed78db8356f8d85
+#EXTINF:-1 tvg-id="hsj24aaaa113fe2" tvg-name="BS 11" tvg-logo="https://epg.112114.xyz/logo/BS%2011.png" group-title="华视界日本",BS 11
+https://tvbox.catvod.com/hsj1/live/hsj24aaaa113fe2.flv?exp=1797996318&sig=eed81060f9dc786d705ef4b9cc4f48be20131aca213c1ab325f552adbcb2cd6c
+#EXTINF:-1 tvg-id="hsj0079e9d0358f" tvg-name="BS 12トゥエルビ" tvg-logo="https://epg.112114.xyz/logo/BS%2012%E3%83%88%E3%82%A5%E3%82%A8%E3%83%AB%E3%83%93.png" group-title="华视界日本",BS 12トゥエルビ
+https://tvbox.catvod.com/hsj1/live/hsj0079e9d0358f.flv?exp=1797996318&sig=acef6d3fe872149931c0da9789fd981f51b5eb5d6704d3bd2e0df0ce996fcdf5
+#EXTINF:-1 tvg-id="hsjd896f9781683" tvg-name="WOWOWプライム" tvg-logo="https://epg.112114.xyz/logo/WOWOW%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A0.png" group-title="华视界日本",WOWOWプライム
+https://tvbox.catvod.com/hsj1/live/hsjd896f9781683.flv?exp=1797996318&sig=8c4358b534f4f259ad6e1f0c6d6983e6605c0d2ab3d6c6be611b05047af07bf2
+#EXTINF:-1 tvg-id="hsj7da45ae54fb4" tvg-name="WOWOWライブ" tvg-logo="https://epg.112114.xyz/logo/WOWOW%E3%83%A9%E3%82%A4%E3%83%96.png" group-title="华视界日本",WOWOWライブ
+https://tvbox.catvod.com/hsj1/live/hsj7da45ae54fb4.flv?exp=1797996318&sig=5f82618297fe81c1f95b7a4bbd139705c2c7654f5143cb397f45753677f927d0
+#EXTINF:-1 tvg-id="hsjc38dfe7ba100" tvg-name="WOWOWシネマ" tvg-logo="https://epg.112114.xyz/logo/WOWOW%E3%82%B7%E3%83%8D%E3%83%9E.png" group-title="华视界日本",WOWOWシネマ
+https://tvbox.catvod.com/hsj1/live/hsjc38dfe7ba100.flv?exp=1797996318&sig=987746755b1f657646ec2b0a9844802bc2c60b0077daf5250f06d58c1f65771e
+#EXTINF:-1 tvg-id="hsj318731cea6a6" tvg-name="WOWOWプラス" tvg-logo="https://epg.112114.xyz/logo/WOWOW%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="华视界日本",WOWOWプラス
+https://tvbox.catvod.com/hsj1/live/hsj318731cea6a6.flv?exp=1797996318&sig=d3bae327496f6c61b6268d84771e276d16c6b87f33263e57db3a1778cffcdd0b
+#EXTINF:-1 tvg-id="hsjdd0ec6280733" tvg-name="スターチャンネル1" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB1.png" group-title="华视界日本",スターチャンネル1
+https://tvbox.catvod.com/hsj1/live/hsjdd0ec6280733.flv?exp=1797996318&sig=d897d34584af8841b31f364e0b0787837d3646b880a9533e15237420dbdedf95
+#EXTINF:-1 tvg-id="hsj19024fe04eff" tvg-name="ＴＢＳチャンネル１" tvg-logo="https://epg.112114.xyz/logo/%EF%BC%B4%EF%BC%A2%EF%BC%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%EF%BC%91.png" group-title="华视界日本",ＴＢＳチャンネル１
+https://tvbox.catvod.com/hsj1/live/hsj19024fe04eff.flv?exp=1797996318&sig=0f8a08fa613c30c6978e1f39737e4e17c8ba3f13e792b31ccc9e120ffffca9d5
+#EXTINF:-1 tvg-id="hsj5a50b65fa12d" tvg-name="ＴＢＳチャンネル２" tvg-logo="https://epg.112114.xyz/logo/%EF%BC%B4%EF%BC%A2%EF%BC%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%EF%BC%92.png" group-title="华视界日本",ＴＢＳチャンネル２
+https://tvbox.catvod.com/hsj1/live/hsj5a50b65fa12d.flv?exp=1797996318&sig=3ac13ae5b33e90424079e9267c507cb24dfae317f1e47301e00e91e016d00b95
+#EXTINF:-1 tvg-id="hsjdbe3d083bd8a" tvg-name="テレ朝チャンネル１" tvg-logo="https://epg.112114.xyz/logo/%E3%83%86%E3%83%AC%E6%9C%9D%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%EF%BC%91.png" group-title="华视界日本",テレ朝チャンネル１
+https://tvbox.catvod.com/hsj1/live/hsjdbe3d083bd8a.flv?exp=1797996318&sig=9690b5384ddd3c11a738a399c55d2920783576619320595470acedae5d44551b
+#EXTINF:-1 tvg-id="hsj5554adbf26c5" tvg-name="テレ朝チャンネル２" tvg-logo="https://epg.112114.xyz/logo/%E3%83%86%E3%83%AC%E6%9C%9D%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%EF%BC%92.png" group-title="华视界日本",テレ朝チャンネル２
+https://tvbox.catvod.com/hsj1/live/hsj5554adbf26c5.flv?exp=1797996318&sig=256566bbc319c83edc832a78634482743f8a61406aedbf34bee18a0408ede73f
+#EXTINF:-1 tvg-id="hsja8727f5de49b" tvg-name="フジテレビＯＮＥ" tvg-logo="https://epg.112114.xyz/logo/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%EF%BC%AF%EF%BC%AE%EF%BC%A5.png" group-title="华视界日本",フジテレビＯＮＥ
+https://tvbox.catvod.com/hsj1/live/hsja8727f5de49b.flv?exp=1797996318&sig=0d0039f433f850aa5a250d2ae0fbee47146742f443e41e02c744acc8e2dd307c
+#EXTINF:-1 tvg-id="hsjd5a4775080fd" tvg-name="フジテレビＴＷＯ" tvg-logo="https://epg.112114.xyz/logo/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%EF%BC%B4%EF%BC%B7%EF%BC%AF.png" group-title="华视界日本",フジテレビＴＷＯ
+https://tvbox.catvod.com/hsj1/live/hsjd5a4775080fd.flv?exp=1797996318&sig=d9ab30037a525073058d88e4299a18dba4848a9b34bf68874e084be26cd8587a
+#EXTINF:-1 tvg-id="hsja241d6d4a0a8" tvg-name="フジテレビＮＥＸＴ" tvg-logo="https://epg.112114.xyz/logo/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%EF%BC%AE%EF%BC%A5%EF%BC%B8%EF%BC%B4.png" group-title="华视界日本",フジテレビＮＥＸＴ
+https://tvbox.catvod.com/hsj1/live/hsja241d6d4a0a8.flv?exp=1797996318&sig=9dfbc453f07abf87eef9d6c3421469016d926dd34634bf1d008d4d7407ba6e35
+#EXTINF:-1 tvg-id="hsjb83c0bdeab6a" tvg-name="グリーンチャンネル" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",グリーンチャンネル
+https://tvbox.catvod.com/hsj1/live/hsjb83c0bdeab6a.flv?exp=1797996318&sig=f7659c7461a374eb8a18bdf6cde553336d3711b57b6a6357d2026a29df9bd8a8
+#EXTINF:-1 tvg-id="hsjb954e504ed03" tvg-name="チャンネル銀河" tvg-logo="https://epg.112114.xyz/logo/%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E9%8A%80%E6%B2%B3.png" group-title="华视界日本",チャンネル銀河
+https://tvbox.catvod.com/hsj1/live/hsjb954e504ed03.flv?exp=1797996318&sig=0ab3dae1c946e496f4772d2813d6cbfc876636d8e1b96a23269c96570d037927
+#EXTINF:-1 tvg-id="hsje395931a1b6b" tvg-name="釣りビジョン" tvg-logo="https://epg.112114.xyz/logo/%E9%87%A3%E3%82%8A%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3.png" group-title="华视界日本",釣りビジョン
+https://tvbox.catvod.com/hsj1/live/hsje395931a1b6b.flv?exp=1797996318&sig=2f8ee717695b438168f9994bb0c186df3976e4229aca033ad49ca2949e35b075
+#EXTINF:-1 tvg-id="hsjcc99c2d0ebd2" tvg-name="JSPORTS 1" tvg-logo="https://epg.112114.xyz/logo/JSPORTS%201.png" group-title="华视界日本",JSPORTS 1
+https://tvbox.catvod.com/hsj1/live/hsjcc99c2d0ebd2.flv?exp=1797996318&sig=f4dcb7b4be4774bc1bfcb9e713dd01c5abdf2b81f138db7195ccf51154d23d0b
+#EXTINF:-1 tvg-id="hsj0b76adb409d3" tvg-name="JSPORTS 2" tvg-logo="https://epg.112114.xyz/logo/JSPORTS%202.png" group-title="华视界日本",JSPORTS 2
+https://tvbox.catvod.com/hsj1/live/hsj0b76adb409d3.flv?exp=1797996318&sig=ec1a8068cce348f04d0fc86dea3bdba552d64172678aa95a35f969fc8b8523ff
+#EXTINF:-1 tvg-id="hsj2b921f3dc4a3" tvg-name="JSPORTS 3" tvg-logo="https://epg.112114.xyz/logo/JSPORTS%203.png" group-title="华视界日本",JSPORTS 3
+https://tvbox.catvod.com/hsj1/live/hsj2b921f3dc4a3.flv?exp=1797996318&sig=da884b342f375ced9cf40ca74f41bb14110578c9597082c676308454df979cec
+#EXTINF:-1 tvg-id="hsj627b80d4c198" tvg-name="JSPORTS 4" tvg-logo="https://epg.112114.xyz/logo/JSPORTS%204.png" group-title="华视界日本",JSPORTS 4
+https://tvbox.catvod.com/hsj1/live/hsj627b80d4c198.flv?exp=1797996318&sig=aea6472453d4f47815ebb9050257a53d3dc71d6c62d1576207effa9aae12ce1e
+#EXTINF:-1 tvg-id="hsj072b02d14478" tvg-name="GaoraSports" tvg-logo="https://epg.112114.xyz/logo/GaoraSports.png" group-title="华视界日本",GaoraSports
+https://tvbox.catvod.com/hsj1/live/hsj072b02d14478.flv?exp=1797996318&sig=8fb579dfa54c1c3397f2f1e5035eb9029954b52c284bd8c7c51dbcfc59d86acf
+#EXTINF:-1 tvg-id="hsj4506b13f7c06" tvg-name="GolfNetwork" tvg-logo="https://epg.112114.xyz/logo/GolfNetwork.png" group-title="华视界日本",GolfNetwork
+https://tvbox.catvod.com/hsj1/live/hsj4506b13f7c06.flv?exp=1797996318&sig=e4a6f776ce70b09075b4df1d21b19355484b302d4a0d25ed7d6568b551d9ae15
+#EXTINF:-1 tvg-id="hsj6264278eddf2" tvg-name="スポーツライブ＋" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%A9%E3%82%A4%E3%83%96%EF%BC%8B.png" group-title="华视界日本",スポーツライブ＋
+https://tvbox.catvod.com/hsj1/live/hsj6264278eddf2.flv?exp=1797996318&sig=15435ab11d90f064fb710b4365dcf07ff911cae20027a8f7219c3703237887de
+#EXTINF:-1 tvg-id="hsj0b452e15d06a" tvg-name="日テレジータス" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A5%E3%83%86%E3%83%AC%E3%82%B8%E3%83%BC%E3%82%BF%E3%82%B9.png" group-title="华视界日本",日テレジータス
+https://tvbox.catvod.com/hsj1/live/hsj0b452e15d06a.flv?exp=1797996318&sig=c8e90644abb613640ab3c66cbf5206cf04f0b68a3dd33d78071f06ffbfc3a14a
+#EXTINF:-1 tvg-id="hsjcc17f7f28acc" tvg-name="日本映画専門チャンネル" tvg-logo="https://epg.112114.xyz/logo/%E6%97%A5%E6%9C%AC%E6%98%A0%E7%94%BB%E5%B0%82%E9%96%80%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",日本映画専門チャンネル
+https://tvbox.catvod.com/hsj1/live/hsjcc17f7f28acc.flv?exp=1797996318&sig=473f381e83607f7ce87e607999fe5558a8d3a773321ec48807cfd72cd7f101ce
+#EXTINF:-1 tvg-id="hsj007793e9c37a" tvg-name="旅チャンネル" tvg-logo="https://epg.112114.xyz/logo/%E6%97%85%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",旅チャンネル
+https://tvbox.catvod.com/hsj1/live/hsj007793e9c37a.flv?exp=1797996318&sig=fd1fbdd693e39ec45d17f9b67383b7658749e50019532476284866ea5bd7679f
+#EXTINF:-1 tvg-id="hsj2d13ae504e79" tvg-name="ホームドラマチャンネル" tvg-logo="https://epg.112114.xyz/logo/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%89%E3%83%A9%E3%83%9E%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",ホームドラマチャンネル
+https://tvbox.catvod.com/hsj1/live/hsj2d13ae504e79.flv?exp=1797996318&sig=351ae8d0de04ebd18df9f0936da2cca7625932e601c6083d7fab5aadd7b8fe76
+#EXTINF:-1 tvg-id="hsjbee675b2536f" tvg-name="鉄道チャンネル" tvg-logo="https://epg.112114.xyz/logo/%E9%89%84%E9%81%93%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",鉄道チャンネル
+https://tvbox.catvod.com/hsj1/live/hsjbee675b2536f.flv?exp=1797996318&sig=49d4128587cc8cae38b5c793db4f6d821ecd015f717836e14625e92ddb647e40
+#EXTINF:-1 tvg-id="hsj8dd03506bfb4" tvg-name="東映チャンネル" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%98%A0%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",東映チャンネル
+https://tvbox.catvod.com/hsj1/live/hsj8dd03506bfb4.flv?exp=1797996318&sig=0a6625280223e4d27968ee47b0e245208aad173338305a8b73ac4ff495785d2a
+#EXTINF:-1 tvg-id="hsj5f4ad9221a2c" tvg-name="衛星劇場" tvg-logo="https://epg.112114.xyz/logo/%E8%A1%9B%E6%98%9F%E5%8A%87%E5%A0%B4.png" group-title="华视界日本",衛星劇場
+https://tvbox.catvod.com/hsj1/live/hsj5f4ad9221a2c.flv?exp=1797996318&sig=911c92d25687c9feb3c47693c14ac6e21bd93c5d8e1dc23aa2542f8ed56a66f4
+#EXTINF:-1 tvg-id="hsj1d22a84f06e9" tvg-name="ファミリー劇場" tvg-logo="https://epg.112114.xyz/logo/%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E5%8A%87%E5%A0%B4.png" group-title="华视界日本",ファミリー劇場
+https://tvbox.catvod.com/hsj1/live/hsj1d22a84f06e9.flv?exp=1797996318&sig=a51a927079bc4237f7b2c1179422dff59ce8738938931c6428d6006437cb9460
+#EXTINF:-1 tvg-id="hsjcdd46196e080" tvg-name="時代劇専門チャンネル" tvg-logo="https://epg.112114.xyz/logo/%E6%99%82%E4%BB%A3%E5%8A%87%E5%B0%82%E9%96%80%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",時代劇専門チャンネル
+https://tvbox.catvod.com/hsj1/live/hsjcdd46196e080.flv?exp=1797996318&sig=91e2746fb733a1ed9b7982e6d48f17304143d7945637625a65b9ce99f677c107
+#EXTINF:-1 tvg-id="hsj10abe00d6023" tvg-name="MONDO TV" tvg-logo="https://epg.112114.xyz/logo/MONDO%20TV.png" group-title="华视界日本",MONDO TV
+https://tvbox.catvod.com/hsj1/live/hsj10abe00d6023.flv?exp=1797996318&sig=11603686de78c1a563430bc2e5d1b4299bf4f0aa14e0d2591fa7aa170d9f9c79
+#EXTINF:-1 tvg-id="hsje6550053bb18" tvg-name="スカイA" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%82%AB%E3%82%A4A.png" group-title="华视界日本",スカイA
+https://tvbox.catvod.com/hsj1/live/hsje6550053bb18.flv?exp=1797996318&sig=c747407d2de0bb3dc3fd86fead68aa748e646a0e66c04f3c85c8c199cc21a0d0
+#EXTINF:-1 tvg-id="hsj38179eb4e897" tvg-name="ザシネマ" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B6%E3%82%B7%E3%83%8D%E3%83%9E.png" group-title="华视界日本",ザシネマ
+https://tvbox.catvod.com/hsj1/live/hsj38179eb4e897.flv?exp=1797996318&sig=64ec8ff9370be34c77e7b72429ed3b59855724fd420aeba06bc6985feb6371f6
+#EXTINF:-1 tvg-id="hsja9fc94859d2d" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="华视界日本",NHK
+https://tvbox.catvod.com/hsj1/live/hsja9fc94859d2d.flv?exp=1797996318&sig=1305356e5a6fa87400c34ab90d285265c69ce2afceb4e74d7798d9172f66b368
+#EXTINF:-1 tvg-id="hsjcace6f49e24a" tvg-name="NHK BSP4K" tvg-logo="https://epg.112114.xyz/logo/NHK%20BSP4K.png" group-title="华视界日本",NHK BSP4K
+https://tvbox.catvod.com/hsj1/live/hsjcace6f49e24a.flv?exp=1797996318&sig=732b36b371ce8f388289caad8c46145399b088f4f4332baa52fcf336e4eea54e
+#EXTINF:-1 tvg-id="hsj38b306560f6f" tvg-name="スーパー！ドラマＴＶ" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%EF%BC%81%E3%83%89%E3%83%A9%E3%83%9E%EF%BC%B4%EF%BC%B6.png" group-title="华视界日本",スーパー！ドラマＴＶ
+https://tvbox.catvod.com/hsj1/live/hsj38b306560f6f.flv?exp=1797996318&sig=1c86b8d94a89a8145de533c863385b9cc67526118494e28c9e96a737eb4b25b1
+#EXTINF:-1 tvg-id="hsje53000594158" tvg-name="ムービープラス" tvg-logo="https://epg.112114.xyz/logo/%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="华视界日本",ムービープラス
+https://tvbox.catvod.com/hsj1/live/hsje53000594158.flv?exp=1797996318&sig=c770241906abcdc6747189cf61dc70aa12d7e65ee5ca80c8e20b291635c6d1ca
+#EXTINF:-1 tvg-id="hsjb078f914f69d" tvg-name="映画・チャンネルNECO" tvg-logo="https://epg.112114.xyz/logo/%E6%98%A0%E7%94%BB%E3%83%BB%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%ABNECO.png" group-title="华视界日本",映画・チャンネルNECO
+https://tvbox.catvod.com/hsj1/live/hsjb078f914f69d.flv?exp=1797996318&sig=d9e29ebf4b6293c571488ad786fdc81d7f0902d8c44ce3af21c66c29fedb3f67
+#EXTINF:-1 tvg-id="hsjac0482cef483" tvg-name="ＡＸＮ 海外ドラマ" tvg-logo="https://epg.112114.xyz/logo/%EF%BC%A1%EF%BC%B8%EF%BC%AE%20%E6%B5%B7%E5%A4%96%E3%83%89%E3%83%A9%E3%83%9E.png" group-title="华视界日本",ＡＸＮ 海外ドラマ
+https://tvbox.catvod.com/hsj1/live/hsjac0482cef483.flv?exp=1797996318&sig=b85286f5e79c7bcdd8b93e4f05eb0c13034f0d4c86cb65057507aa02f7e9bf46
+#EXTINF:-1 tvg-id="hsj1b35b8e72a34" tvg-name="AXNミステリー" tvg-logo="https://epg.112114.xyz/logo/AXN%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC.png" group-title="华视界日本",AXNミステリー
+https://tvbox.catvod.com/hsj1/live/hsj1b35b8e72a34.flv?exp=1797996318&sig=0726ee057fb68acfd2b6ce4b615d227705bb75afbc111b8abbc25c8a4be0364f
+#EXTINF:-1 tvg-id="hsj69ee363f7daa" tvg-name="DLife" tvg-logo="https://epg.112114.xyz/logo/DLife.png" group-title="华视界日本",DLife
+https://tvbox.catvod.com/hsj1/live/hsj69ee363f7daa.flv?exp=1797996318&sig=6a05963637877442234d5143476815f871e1aab65e5453865316e93fec8d186e
+#EXTINF:-1 tvg-id="hsjdde46c9ec30e" tvg-name="FightingTV サムライ" tvg-logo="https://epg.112114.xyz/logo/FightingTV%20%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4.png" group-title="华视界日本",FightingTV サムライ
+https://tvbox.catvod.com/hsj1/live/hsjdde46c9ec30e.flv?exp=1797996318&sig=d3cd8dc1464be91e306f58c04e539c49747430973f4efc60274fbf440301419c
+#EXTINF:-1 tvg-id="hsj5d8877a4383a" tvg-name="Ｖ☆パラダイス" tvg-logo="https://epg.112114.xyz/logo/%EF%BC%B6%E2%98%86%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9.png" group-title="华视界日本",Ｖ☆パラダイス
+https://tvbox.catvod.com/hsj1/live/hsj5d8877a4383a.flv?exp=1797996318&sig=dfcceef888303bea5945dc7910454d76c3f024ab6d60d1ba8d3dc2a043cd78af
+#EXTINF:-1 tvg-id="hsj35fe7ff09d12" tvg-name="エンタメ～テレ☆シネドラバラエティ" tvg-logo="https://epg.112114.xyz/logo/%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%EF%BD%9E%E3%83%86%E3%83%AC%E2%98%86%E3%82%B7%E3%83%8D%E3%83%89%E3%83%A9%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3.png" group-title="华视界日本",エンタメ～テレ☆シネドラバラエティ
+https://tvbox.catvod.com/hsj1/live/hsj35fe7ff09d12.flv?exp=1797996318&sig=ad1e1ec18212e2dd76b0e383d316619fe9fe62c104bc8432f8fc883fbb89b433
+#EXTINF:-1 tvg-id="hsj9715b3ef51be" tvg-name="100％ヒッツ！スペースシャワーTV プラス" tvg-logo="https://epg.112114.xyz/logo/100%EF%BC%85%E3%83%92%E3%83%83%E3%83%84%EF%BC%81%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BCTV%20%E3%83%97%E3%83%A9%E3%82%B9.png" group-title="华视界日本",100％ヒッツ！スペースシャワーTV プラス
+https://tvbox.catvod.com/hsj1/live/hsj9715b3ef51be.flv?exp=1797996318&sig=0bb57b65a57a332d333f1f6818dda5608ffe3f1591f9a9e92963240e74f58335
+#EXTINF:-1 tvg-id="hsj5bc4b1c1a7f3" tvg-name="女性チャンネル♪LaLa TV" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%B3%E6%80%A7%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E2%99%AALaLa%20TV.png" group-title="华视界日本",女性チャンネル♪LaLa TV
+https://tvbox.catvod.com/hsj1/live/hsj5bc4b1c1a7f3.flv?exp=1797996318&sig=acad78be2f7c0bdb6dd4cf534db39d326afc6d728ecbc19db17ed705c57591f4
+#EXTINF:-1 tvg-id="hsj7dc1ba73ebb1" tvg-name="スカチャン1" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%82%AB%E3%83%81%E3%83%A3%E3%83%B31.png" group-title="华视界日本",スカチャン1
+https://tvbox.catvod.com/hsj1/live/hsj7dc1ba73ebb1.flv?exp=1797996318&sig=534c62bdec55cf50430e492b4a12bd7e1737c8a87dfc2dd96d770aba87e63e96
+#EXTINF:-1 tvg-id="hsj271ad8c8cbe8" tvg-name="歌謡ポップスチャンネル" tvg-logo="https://epg.112114.xyz/logo/%E6%AD%8C%E8%AC%A1%E3%83%9D%E3%83%83%E3%83%97%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",歌謡ポップスチャンネル
+https://tvbox.catvod.com/hsj1/live/hsj271ad8c8cbe8.flv?exp=1797996318&sig=13578b7c783281903c02355c8d65c51d3988c14b3eefc542ec22768179d06f0d
+#EXTINF:-1 tvg-id="hsj8d69145c845a" tvg-name="MusicJapanTV" tvg-logo="https://epg.112114.xyz/logo/MusicJapanTV.png" group-title="华视界日本",MusicJapanTV
+https://tvbox.catvod.com/hsj1/live/hsj8d69145c845a.flv?exp=1797996318&sig=41eb8eadb869ace2998871da8f73d6ac345f0206b0aa61dc8c9c3c7100df7b3f
+#EXTINF:-1 tvg-id="hsjed4eadd98f51" tvg-name="MUSIC ON! TV（エムオン!）" tvg-logo="https://epg.112114.xyz/logo/MUSIC%20ON%21%20TV%EF%BC%88%E3%82%A8%E3%83%A0%E3%82%AA%E3%83%B3%21%EF%BC%89.png" group-title="华视界日本",MUSIC ON! TV（エムオン!）
+https://tvbox.catvod.com/hsj1/live/hsjed4eadd98f51.flv?exp=1797996318&sig=4f5f6624c71e5ec376303d14729fc60ab3e9e4f9444619fc6886db8c167335c5
+#EXTINF:-1 tvg-id="hsje50f098ebbb0" tvg-name="ミュージック・エア" tvg-logo="https://epg.112114.xyz/logo/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A8%E3%82%A2.png" group-title="华视界日本",ミュージック・エア
+https://tvbox.catvod.com/hsj1/live/hsje50f098ebbb0.flv?exp=1797996318&sig=471d6a427f439e08e25a6cd09f1927765cabb2ac7ef2bb992404dcdee1cdf257
+#EXTINF:-1 tvg-id="hsjf1efe123de48" tvg-name="MTV" tvg-logo="https://epg.112114.xyz/logo/MTV.png" group-title="华视界日本",MTV
+https://tvbox.catvod.com/hsj1/live/hsjf1efe123de48.flv?exp=1797996318&sig=1468fe48cc61148133f49876dee6e3dcde6cf75e55dd8480acc8d2f70b0266f6
+#EXTINF:-1 tvg-id="hsj080c753463d8" tvg-name="スペースシャワーTV" tvg-logo="https://epg.112114.xyz/logo/%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%B7%E3%83%A3%E3%83%AF%E3%83%BCTV.png" group-title="华视界日本",スペースシャワーTV
+https://tvbox.catvod.com/hsj1/live/hsj080c753463d8.flv?exp=1797996318&sig=cdc996828b0eb1863d30e342d6702de617791b4ab46686adc443578bb873a30e
+#EXTINF:-1 tvg-id="hsjfc8c3b86d2dc" tvg-name="BSアニマックス" tvg-logo="https://epg.112114.xyz/logo/BS%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9.png" group-title="华视界日本",BSアニマックス
+https://tvbox.catvod.com/hsj1/live/hsjfc8c3b86d2dc.flv?exp=1797996318&sig=b54e1ec8e7af5131b391a012dcb52194f51fb0a13f40bf05549e79d03de48bdb
+#EXTINF:-1 tvg-id="hsj94bf38102cde" tvg-name="キッズステーション" tvg-logo="https://epg.112114.xyz/logo/%E3%82%AD%E3%83%83%E3%82%BA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.png" group-title="华视界日本",キッズステーション
+https://tvbox.catvod.com/hsj1/live/hsj94bf38102cde.flv?exp=1797996318&sig=f714d2016aec06f9ee5d864faf5f92e0c11191174a0c63a755407f2760c16a54
+#EXTINF:-1 tvg-id="hsj1fa841ca5551" tvg-name="アニメシアターX（AT-X)" tvg-logo="https://epg.112114.xyz/logo/%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BCX%EF%BC%88AT-X%29.png" group-title="华视界日本",アニメシアターX（AT-X)
+https://tvbox.catvod.com/hsj1/live/hsj1fa841ca5551.flv?exp=1797996318&sig=812478f6d1bd6c7fee6c0fcb6616f0e0fa6050a681306d8980da2151d4ddad25
+#EXTINF:-1 tvg-id="hsj77741e1f939e" tvg-name="ディズニージュニア" tvg-logo="https://epg.112114.xyz/logo/%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2.png" group-title="华视界日本",ディズニージュニア
+https://tvbox.catvod.com/hsj1/live/hsj77741e1f939e.flv?exp=1797996318&sig=e1ba3a1935d1c1c989bb50704b21783bbb659e013221f6186f0d9b14d734ca77
+#EXTINF:-1 tvg-id="hsj699cbbdb2e5d" tvg-name="ディズニーチャンネル" tvg-logo="https://epg.112114.xyz/logo/%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",ディズニーチャンネル
+https://tvbox.catvod.com/hsj1/live/hsj699cbbdb2e5d.flv?exp=1797996318&sig=ffd1b5320bd5854516aed213215fb7176e25c3c560dbf7f5e635444a39dc83a5
+#EXTINF:-1 tvg-id="hsjc7bf40a53c1e" tvg-name="ヒストリーチャンネル" tvg-logo="https://epg.112114.xyz/logo/%E3%83%92%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.png" group-title="华视界日本",ヒストリーチャンネル
+https://tvbox.catvod.com/hsj1/live/hsjc7bf40a53c1e.flv?exp=1797996318&sig=5f0a012cbe724883c7dceae65001ba954f314a3f2e12890c7f15e781559b36b9
+#EXTINF:-1 tvg-id="hsj100a9a896e5e" tvg-name="ナショナルジオグラフィック" tvg-logo="https://epg.112114.xyz/logo/%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E3%82%B8%E3%82%AA%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF.png" group-title="华视界日本",ナショナルジオグラフィック
+https://tvbox.catvod.com/hsj1/live/hsj100a9a896e5e.flv?exp=1797996318&sig=8dbdf07933f827fe1f92f66b5878c599a027aa9692bd13e2dcab1b79f66c7e71
+#EXTINF:-1 tvg-id="hsjc124bb6cb42d" tvg-name="TAKARAZUKA SKY STAGE" tvg-logo="https://epg.112114.xyz/logo/TAKARAZUKA%20SKY%20STAGE.png" group-title="华视界日本",TAKARAZUKA SKY STAGE
+https://tvbox.catvod.com/hsj1/live/hsjc124bb6cb42d.flv?exp=1797996318&sig=27b6fd3a4a5459e65472b9632409552fbed95316193a127ffcdd743ebb745157
+#EXTINF:-1 tvg-id="hsje80cca246acb" tvg-name="CNNJ" tvg-logo="https://epg.112114.xyz/logo/CNNJ.png" group-title="华视界日本",CNNJ
+https://tvbox.catvod.com/hsj1/live/hsje80cca246acb.flv?exp=1797996318&sig=ce02312a711070ba37443f9dd721b0ddd6ce2c124745257628318ff18c2b9084
+#EXTINF:-1 tvg-id="hsje1ba79da0819" tvg-name="中视" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86.png" group-title="华视界台湾",中视
+https://tvbox.catvod.com/hsj1/live/hsje1ba79da0819.flv?exp=1797996318&sig=49a9b33367a15c2ae68abf9f099c6d64ebb21597eeea0ff0836e7369f986a175
+#EXTINF:-1 tvg-id="hsj2a5abb718ecb" tvg-name="中视新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",中视新闻
+https://tvbox.catvod.com/hsj1/live/hsj2a5abb718ecb.flv?exp=1797996318&sig=8af744b84466b8840d5f94cd2071d52a25582aa412c5fdff0b3fb65b368caaba
+#EXTINF:-1 tvg-id="hsj1b2adaae6523" tvg-name="中视经典" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="华视界台湾",中视经典
+https://tvbox.catvod.com/hsj1/live/hsj1b2adaae6523.flv?exp=1797996318&sig=17abddb640ec30fd10520e6ca4efc526b0798919fd6d89570467b336ab425377
+#EXTINF:-1 tvg-id="hsj1d4315730f67" tvg-name="中视菁采" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87.png" group-title="华视界台湾",中视菁采
+https://tvbox.catvod.com/hsj1/live/hsj1d4315730f67.flv?exp=1797996318&sig=5453f200502713dc556da7e5235ee3e693f694a71e42b5891b2a973bb0182aeb
+#EXTINF:-1 tvg-id="hsjce6a5f459aa3" tvg-name="公视" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A7%86.png" group-title="华视界台湾",公视
+https://tvbox.catvod.com/hsj1/live/hsjce6a5f459aa3.flv?exp=1797996318&sig=0f873f4cb35fbaebb5890245296f18fbf7fdd76784e575ba256af5534089199e
+#EXTINF:-1 tvg-id="hsj230011af32c1" tvg-name="小公视" tvg-logo="https://epg.112114.xyz/logo/%E5%B0%8F%E5%85%AC%E8%A7%86.png" group-title="华视界台湾",小公视
+https://tvbox.catvod.com/hsj1/live/hsj230011af32c1.flv?exp=1797996318&sig=a02d7f2367f1279393e93344f176918eeef4bc236fdc6687c349b96d74e70f8f
+#EXTINF:-1 tvg-id="hsj8c8447c547a0" tvg-name="公视戏剧" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A7%86%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",公视戏剧
+https://tvbox.catvod.com/hsj1/live/hsj8c8447c547a0.flv?exp=1797996318&sig=ff9fd806e263cdb471fe894b7e09cfbb944469715b27ff03709be39a81016a33
+#EXTINF:-1 tvg-id="hsj4134a0358642" tvg-name="公视台语台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A7%86%E5%8F%B0%E8%AF%AD%E5%8F%B0.png" group-title="华视界台湾",公视台语台
+https://tvbox.catvod.com/hsj1/live/hsj4134a0358642.flv?exp=1797996318&sig=726045dd87cb6138ca7baa100b6be0deb0ca4b71393b5a36922d6cee2e2b1696
+#EXTINF:-1 tvg-id="hsj7126097b5ac8" tvg-name="公视新闻网" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AC%E8%A7%86%E6%96%B0%E9%97%BB%E7%BD%91.png" group-title="华视界台湾",公视新闻网
+https://tvbox.catvod.com/hsj1/live/hsj7126097b5ac8.flv?exp=1797996318&sig=2629ec845eb9f298759b3fbeea853df126865fa0b5664767a326598957c4a9f0
+#EXTINF:-1 tvg-id="hsjdddc3f9dbdc7" tvg-name="民视" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86.png" group-title="华视界台湾",民视
+https://tvbox.catvod.com/hsj1/live/hsjdddc3f9dbdc7.flv?exp=1797996318&sig=601d0d0626e22a44b30de275950f8de2bec5a62ae9912a9e0ee930f1038f352a
+#EXTINF:-1 tvg-id="hsj9222bb97be1f" tvg-name="民视第一台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="华视界台湾",民视第一台
+https://tvbox.catvod.com/hsj1/live/hsj9222bb97be1f.flv?exp=1797996318&sig=5e7a17f0367baa76c0602c9cd8082c041938a5a82cdd39a4a4528807a73137d0
+#EXTINF:-1 tvg-id="hsj119bbbb22ac3" tvg-name="民视台湾台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="华视界台湾",民视台湾台
+https://tvbox.catvod.com/hsj1/live/hsj119bbbb22ac3.flv?exp=1797996318&sig=c006718a5783edb57bfa2a590934d68ca87ef08abcdeff1cf181a57b0382c872
+#EXTINF:-1 tvg-id="hsj8649fa721fa6" tvg-name="民视新闻台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="华视界台湾",民视新闻台
+https://tvbox.catvod.com/hsj1/live/hsj8649fa721fa6.flv?exp=1797996318&sig=4a4d2d3db2bba684fb23437845ebdcf778508a2997e0df8096c90758d49f2ea4
+#EXTINF:-1 tvg-id="hsjcd0241695cff" tvg-name="民视影剧台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E5%BD%B1%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",民视影剧台
+https://tvbox.catvod.com/hsj1/live/hsjcd0241695cff.flv?exp=1797996318&sig=d54d3291d5b4c6c23f75b2fc1fc3db723d52da470a206e9853c8d87af0d48f6d
+#EXTINF:-1 tvg-id="hsje323b6cb7097" tvg-name="民视旅游台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="华视界台湾",民视旅游台
+https://tvbox.catvod.com/hsj1/live/hsje323b6cb7097.flv?exp=1797996318&sig=9e01f12d14801452a21574217ebf63b314d5d8f0d71822a85dbdfe11a3bae644
+#EXTINF:-1 tvg-id="hsj8e31368b6051" tvg-name="民视综艺台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA%E5%8F%B0.png" group-title="华视界台湾",民视综艺台
+https://tvbox.catvod.com/hsj1/live/hsj8e31368b6051.flv?exp=1797996318&sig=688a951f3e2dc937ee7ba0fb3ca34e845979061419c9f18e415b13b54a377482
+#EXTINF:-1 tvg-id="hsj45aecb42638b" tvg-name="台视" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86.png" group-title="华视界台湾",台视
+https://tvbox.catvod.com/hsj1/live/hsj45aecb42638b.flv?exp=1797996318&sig=9d614742d1c5dc7186b9479cacb627c3b5abbabdec1434228fb8ee4813f0bc08
+#EXTINF:-1 tvg-id="hsj22465a528edc" tvg-name="台视新闻HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BBHD.png" group-title="华视界台湾",台视新闻HD
+https://tvbox.catvod.com/hsj1/live/hsj22465a528edc.flv?exp=1797996318&sig=b6aa0442df207d05743681e736194ed50fe4e184b010da0e2afb9c0a2db9db0e
+#EXTINF:-1 tvg-id="hsja8c6307c8f92" tvg-name="台视综合" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86%E7%BB%BC%E5%90%88.png" group-title="华视界台湾",台视综合
+https://tvbox.catvod.com/hsj1/live/hsja8c6307c8f92.flv?exp=1797996318&sig=2b515402a64d8e97e988f7f66afc8d48e12c38a2aabf533ddf30efb53ece8dd3
+#EXTINF:-1 tvg-id="hsj12dfc445ef01" tvg-name="台视财经" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86%E8%B4%A2%E7%BB%8F.png" group-title="华视界台湾",台视财经
+https://tvbox.catvod.com/hsj1/live/hsj12dfc445ef01.flv?exp=1797996318&sig=7b178f11ef84fc50f6b28d05e9858ae4ae89c17cead8e6d3e5d535782e0b4854
+#EXTINF:-1 tvg-id="hsj568a56314b4b" tvg-name="台湾戏剧" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E6%B9%BE%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",台湾戏剧
+https://tvbox.catvod.com/hsj1/live/hsj568a56314b4b.flv?exp=1797996318&sig=a2d4f4f99e10c2d432d6712d5c47d15ba0f1407f34719b285c92f113b29307db
+#EXTINF:-1 tvg-id="hsjde02eb91d0a8" tvg-name="华视" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E8%A7%86.png" group-title="华视界台湾",华视
+https://tvbox.catvod.com/hsj1/live/hsjde02eb91d0a8.flv?exp=1797996318&sig=f4c68d18a1ef35ef1cee98d14ef2f60f0582865f0007daf9e2195e53c998c090
+#EXTINF:-1 tvg-id="hsj389e59213a68" tvg-name="CTS华视新闻资讯" tvg-logo="https://epg.112114.xyz/logo/CTS%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="华视界台湾",CTS华视新闻资讯
+https://tvbox.catvod.com/hsj1/live/hsj389e59213a68.flv?exp=1797996318&sig=e8caa4bb88c631694fd864b1e05026c2032ac95adabcda6a47be67a8d8b97616
+#EXTINF:-1 tvg-id="hsj656aceabbc2f" tvg-name="霹雳台湾台" tvg-logo="https://epg.112114.xyz/logo/%E9%9C%B9%E9%9B%B3%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="华视界台湾",霹雳台湾台
+https://tvbox.catvod.com/hsj1/live/hsj656aceabbc2f.flv?exp=1797996318&sig=f755ad3f7efe4c4e1f36d2b99a3c7d5f36b960dc5b3955f7344a718674680ca0
+#EXTINF:-1 tvg-id="hsj134df949d69a" tvg-name="壹新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",壹新闻
+https://tvbox.catvod.com/hsj1/live/hsj134df949d69a.flv?exp=1797996318&sig=1855b6c7f3fb23f28315d8b96eb8dcfa4d58c2bd35fa56e8d4b906d90ec3ca62
+#EXTINF:-1 tvg-id="hsj56c6ff4bf0d5" tvg-name="壹电影" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B9%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",壹电影
+https://tvbox.catvod.com/hsj1/live/hsj56c6ff4bf0d5.flv?exp=1797996318&sig=5e1b5abe104d97ec43ca9bfc744540b7ce8498d39588d51df7432f680880eaad
+#EXTINF:-1 tvg-id="hsj5b0b1252c014" tvg-name="JET综合台" tvg-logo="https://epg.112114.xyz/logo/JET%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",JET综合台
+https://tvbox.catvod.com/hsj1/live/hsj5b0b1252c014.flv?exp=1797996318&sig=0e4ad9f8414234a07547fd64a1c66e6d3407dc2be4e142452de365bf0b84f5b4
+#EXTINF:-1 tvg-id="hsj06a060b04a01" tvg-name="年代新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",年代新闻
+https://tvbox.catvod.com/hsj1/live/hsj06a060b04a01.flv?exp=1797996318&sig=6482d44d67cc2ef2af020db831df89a13b3cacb60a906a3d213ff033c2c09be5
+#EXTINF:-1 tvg-id="hsj1ce18ab987e5" tvg-name="年代Much" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3Much.png" group-title="华视界台湾",年代Much
+https://tvbox.catvod.com/hsj1/live/hsj1ce18ab987e5.flv?exp=1797996318&sig=8b98c6aaf36ede9d3e979993ff9b7393306ce0b11d86813faf032269c31ff7aa
+#EXTINF:-1 tvg-id="hsj64d7d6112386" tvg-name="非凡新闻" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",非凡新闻
+https://tvbox.catvod.com/hsj1/live/hsj64d7d6112386.flv?exp=1797996318&sig=e1926c30db56330bd29e426f81e0c31587f47960d673b10ec01c203fcf7c8f72
+#EXTINF:-1 tvg-id="hsjfa50c76674a1" tvg-name="非凡商业" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E5%95%86%E4%B8%9A.png" group-title="华视界台湾",非凡商业
+https://tvbox.catvod.com/hsj1/live/hsjfa50c76674a1.flv?exp=1797996318&sig=cc44111e3fa4022b7f3daa92f52b83415b3316d2e47e2932232b9849573342af
+#EXTINF:-1 tvg-id="hsj6f4f0748c2ec" tvg-name="寰宇新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",寰宇新闻
+https://tvbox.catvod.com/hsj1/live/hsj6f4f0748c2ec.flv?exp=1797996318&sig=08272a5b715496eb682164719f6e6d10298223e71fd72ba802bd415a78996f01
+#EXTINF:-1 tvg-id="hsjc1a4bb834fac" tvg-name="寰宇新闻台湾" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB%E5%8F%B0%E6%B9%BE.png" group-title="华视界台湾",寰宇新闻台湾
+https://tvbox.catvod.com/hsj1/live/hsjc1a4bb834fac.flv?exp=1797996318&sig=b6187558c89efabb593398a9ac29f413441beded0a343d64f42a09a2ca9bf60a
+#EXTINF:-1 tvg-id="hsj37ca1a69bedf" tvg-name="寰宇财经" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E8%B4%A2%E7%BB%8F.png" group-title="华视界台湾",寰宇财经
+https://tvbox.catvod.com/hsj1/live/hsj37ca1a69bedf.flv?exp=1797996318&sig=2a59809ca3dca4d6006433ea44cd5b1e5136d63ad0df97614ff32c69c54e1ed6
+#EXTINF:-1 tvg-id="hsjf808bec7b087" tvg-name="鏡新闻" tvg-logo="https://epg.112114.xyz/logo/%E9%8F%A1%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",鏡新闻
+https://tvbox.catvod.com/hsj1/live/hsjf808bec7b087.flv?exp=1797996318&sig=1aa85194b3a2e3320812054b48971fdf7ac101300d94a1640c0ba07795b05cb9
+#EXTINF:-1 tvg-id="hsj71ed839e9849" tvg-name="东森超视美洲" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E8%B6%85%E8%A7%86%E7%BE%8E%E6%B4%B2.png" group-title="华视界台湾",东森超视美洲
+https://tvbox.catvod.com/hsj1/live/hsj71ed839e9849.flv?exp=1797996318&sig=e7ec2448683a091d8114756178d52ac995ec537a9c16187b546ddfa29955040e
+#EXTINF:-1 tvg-id="hsjf640a28e7e07" tvg-name="东森美洲" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E7%BE%8E%E6%B4%B2.png" group-title="华视界台湾",东森美洲
+https://tvbox.catvod.com/hsj1/live/hsjf640a28e7e07.flv?exp=1797996318&sig=006e46f23541f6600e9cbda366a83837b41b3329be3149abf34535ca084b0c35
+#EXTINF:-1 tvg-id="hsj64dfafc8b762" tvg-name="东森美洲卫视" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E7%BE%8E%E6%B4%B2%E5%8D%AB%E8%A7%86.png" group-title="华视界台湾",东森美洲卫视
+https://tvbox.catvod.com/hsj1/live/hsj64dfafc8b762.flv?exp=1797996318&sig=c71bf9fda93bbbbfb8287ef13d70d459d3a68ce881b1c3eae9b647c81d642b8a
+#EXTINF:-1 tvg-id="hsjfed446c18d73" tvg-name="东森中国台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E4%B8%AD%E5%9B%BD%E5%8F%B0.png" group-title="华视界台湾",东森中国台
+https://tvbox.catvod.com/hsj1/live/hsjfed446c18d73.flv?exp=1797996318&sig=321dc4c86e01fe8b00f6bc54904f85c17dc00c6882367c562026e8d05a0de10a
+#EXTINF:-1 tvg-id="hsj0bebbf9c25e3" tvg-name="东森超视" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E8%B6%85%E8%A7%86.png" group-title="华视界台湾",东森超视
+https://tvbox.catvod.com/hsj1/live/hsj0bebbf9c25e3.flv?exp=1797996318&sig=7ca257277fd44f5f8d71e1b926b09082cadcd6e4281131b9ad89a0de055cfaa5
+#EXTINF:-1 tvg-id="hsjd06d5b02ab58" tvg-name="东森亚洲" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E4%BA%9A%E6%B4%B2.png" group-title="华视界台湾",东森亚洲
+https://tvbox.catvod.com/hsj1/live/hsjd06d5b02ab58.flv?exp=1797996318&sig=947bcac91671d24c539c807749ba505326cbff84160583b2241d7f484468fe54
+#EXTINF:-1 tvg-id="hsjf62473ac03a4" tvg-name="东森综合" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E7%BB%BC%E5%90%88.png" group-title="华视界台湾",东森综合
+https://tvbox.catvod.com/hsj1/live/hsjf62473ac03a4.flv?exp=1797996318&sig=ad09fdb34a426ab8c667c17af300fb1861b3cdbe0c6902beec1c88f8f4cf80c6
+#EXTINF:-1 tvg-id="hsj0286aacb38e5" tvg-name="东森新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",东森新闻
+https://tvbox.catvod.com/hsj1/live/hsj0286aacb38e5.flv?exp=1797996318&sig=6feb4e24edf6ad905bb815f63616beb6ee15c71d126569479d4e1c56eface296
+#EXTINF:-1 tvg-id="hsj5695b5aae7d4" tvg-name="东森财经" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E8%B4%A2%E7%BB%8F.png" group-title="华视界台湾",东森财经
+https://tvbox.catvod.com/hsj1/live/hsj5695b5aae7d4.flv?exp=1797996318&sig=e7388f84582fcabe5a7e9d670b1717cf6aaae4f05b515392d66bc702df220f57
+#EXTINF:-1 tvg-id="hsjd8632003f5bd" tvg-name="东森LIVE" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AELIVE.png" group-title="华视界台湾",东森LIVE
+https://tvbox.catvod.com/hsj1/live/hsjd8632003f5bd.flv?exp=1797996318&sig=9541cf6d67430dba8e346b9eb71276ae6fd8d88e73cc253151f78a5c817a8d6b
+#EXTINF:-1 tvg-id="hsj080e57f92aa7" tvg-name="东森电影" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",东森电影
+https://tvbox.catvod.com/hsj1/live/hsj080e57f92aa7.flv?exp=1797996318&sig=5bc77f1c75acc502064a4b93b489e4821917a09ef41dca393435146389da96b0
+#EXTINF:-1 tvg-id="hsj7dec825ed3d7" tvg-name="东森洋片" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87.png" group-title="华视界台湾",东森洋片
+https://tvbox.catvod.com/hsj1/live/hsj7dec825ed3d7.flv?exp=1797996318&sig=e1e42d52bbef1d960319cc470e2fd2808c7d3143968c232c23f49d928d37328b
+#EXTINF:-1 tvg-id="hsj16201d48c225" tvg-name="东森戏剧" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",东森戏剧
+https://tvbox.catvod.com/hsj1/live/hsj16201d48c225.flv?exp=1797996318&sig=c2574f828d774611935eb7f07a8b2804c4727a72d35234d4c69743d9a95220f6
+#EXTINF:-1 tvg-id="hsj3ebf56195da0" tvg-name="东森幼幼" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E5%B9%BC%E5%B9%BC.png" group-title="华视界台湾",东森幼幼
+https://tvbox.catvod.com/hsj1/live/hsj3ebf56195da0.flv?exp=1797996318&sig=dc0c49877cb26dc167fe1e0732ca8ada503b036c521ed514a1778d218be703fb
+#EXTINF:-1 tvg-id="hsj00ea5f5e182a" tvg-name="东森亚洲幼幼" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E4%BA%9A%E6%B4%B2%E5%B9%BC%E5%B9%BC.png" group-title="华视界台湾",东森亚洲幼幼
+https://tvbox.catvod.com/hsj1/live/hsj00ea5f5e182a.flv?exp=1797996318&sig=61dc3cb0b5843b4b7921488dc9a4ca34639dac8a226bfd051f532b891abf80b0
+#EXTINF:-1 tvg-id="hsjba10e3a7b880" tvg-name="MOMO綜合台" tvg-logo="https://epg.112114.xyz/logo/MOMO%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",MOMO綜合台
+https://tvbox.catvod.com/hsj1/live/hsjba10e3a7b880.flv?exp=1797996318&sig=4b2de29ab7341a3b80d18a4f5e9c1792cba1a941c109b472ae207f89a7f86a16
+#EXTINF:-1 tvg-id="hsj7d70f20f96f9" tvg-name="MOMO亲子台" tvg-logo="https://epg.112114.xyz/logo/MOMO%E4%BA%B2%E5%AD%90%E5%8F%B0.png" group-title="华视界台湾",MOMO亲子台
+https://tvbox.catvod.com/hsj1/live/hsj7d70f20f96f9.flv?exp=1797996318&sig=bb6669e3e08e0f02f18fb11d38766a608c85e90b6387b298633c4f526094f884
+#EXTINF:-1 tvg-id="hsj1b35d0662ce8" tvg-name="MOMO台" tvg-logo="https://epg.112114.xyz/logo/MOMO%E5%8F%B0.png" group-title="华视界台湾",MOMO台
+https://tvbox.catvod.com/hsj1/live/hsj1b35d0662ce8.flv?exp=1797996318&sig=5a43bb8aa052100eda659473614fe3e7bbe8d7332ed14fcef98db342e6d85e6d
+#EXTINF:-1 tvg-id="hsj4bea741e3ef1" tvg-name="国兴卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%BD%E5%85%B4%E5%8D%AB%E8%A7%86.png" group-title="华视界台湾",国兴卫视
+https://tvbox.catvod.com/hsj1/live/hsj4bea741e3ef1.flv?exp=1797996318&sig=5a4aa93d8bccb901447cf56a2f9d57a76d9725347680a1e27e55b0a64218c4d3
+#EXTINF:-1 tvg-id="hsj107f69684567" tvg-name="龙祥时代" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E7%A5%A5%E6%97%B6%E4%BB%A3.png" group-title="华视界台湾",龙祥时代
+https://tvbox.catvod.com/hsj1/live/hsj107f69684567.flv?exp=1797996318&sig=2480729b9e6385d94a952682dff9f6c0bcd0574bc415ad4505f43058e3dd7b60
+#EXTINF:-1 tvg-id="hsjc1a3240a31f5" tvg-name="龙华偶像" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E5%81%B6%E5%83%8F.png" group-title="华视界台湾",龙华偶像
+https://tvbox.catvod.com/hsj1/live/hsjc1a3240a31f5.flv?exp=1797996318&sig=2c4e8875e134a9bc0d09c6e16074f1bf612f24f51fc8ed42fb8dd38aac709cb5
+#EXTINF:-1 tvg-id="hsj5087239b8873" tvg-name="龙华电视" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E8%A7%86.png" group-title="华视界台湾",龙华电视
+https://tvbox.catvod.com/hsj1/live/hsj5087239b8873.flv?exp=1797996318&sig=d59ad9119e45b630d44ac2ebbe333e4a9f5cf2a55616274bd922434cd3db5e4f
+#EXTINF:-1 tvg-id="hsj9c1a2fd51f66" tvg-name="龙华戏剧" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",龙华戏剧
+https://tvbox.catvod.com/hsj1/live/hsj9c1a2fd51f66.flv?exp=1797996318&sig=2f711703cbca2df87a32a06b96d9060763fcd64638ca308b1e6953287c2eb65e
+#EXTINF:-1 tvg-id="hsj11ab53d5e184" tvg-name="龙华日韩" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E6%97%A5%E9%9F%A9.png" group-title="华视界台湾",龙华日韩
+https://tvbox.catvod.com/hsj1/live/hsj11ab53d5e184.flv?exp=1797996318&sig=58085b8eb412bf27c1b7b512acb72abb8672142440bde843ff6ca8c11d9a5ef1
+#EXTINF:-1 tvg-id="hsjb4a0ea253016" tvg-name="龙华电影" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",龙华电影
+https://tvbox.catvod.com/hsj1/live/hsjb4a0ea253016.flv?exp=1797996318&sig=65955aaadb7989db2b7a0aaff696b9ff0d3a0d9b64a62b2984c2550e46931be1
+#EXTINF:-1 tvg-id="hsj59b138ccf7ef" tvg-name="龙华影剧" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E5%BD%B1%E5%89%A7.png" group-title="华视界台湾",龙华影剧
+https://tvbox.catvod.com/hsj1/live/hsj59b138ccf7ef.flv?exp=1797996318&sig=6a9879cb86c246f9a8bae27e3d84750e0da9eb32263d3fa113d1469a10c2a525
+#EXTINF:-1 tvg-id="hsjfa34e67bcf71" tvg-name="龙华洋片" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png" group-title="华视界台湾",龙华洋片
+https://tvbox.catvod.com/hsj1/live/hsjfa34e67bcf71.flv?exp=1797996318&sig=1e1cdcfa68f9b21b3a1845172d1a90795362a2af1788193d37d8ad9a47198ed6
+#EXTINF:-1 tvg-id="hsj50806cfc7fbd" tvg-name="龙华卡通" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png" group-title="华视界台湾",龙华卡通
+https://tvbox.catvod.com/hsj1/live/hsj50806cfc7fbd.flv?exp=1797996318&sig=50bc84964fd05aec20c39295fd1e4934a1675c00365bea94bec9f66c2df69c39
+#EXTINF:-1 tvg-id="hsj712c8d10e333" tvg-name="龙华经典" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png" group-title="华视界台湾",龙华经典
+https://tvbox.catvod.com/hsj1/live/hsj712c8d10e333.flv?exp=1797996318&sig=86c9828a84ad44bfb617b2c72f22041ad1b1cae1c17f821d2526f9b3e0ee42e7
+#EXTINF:-1 tvg-id="hsjbb164898d3c7" tvg-name="三立都会台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png" group-title="华视界台湾",三立都会台
+https://tvbox.catvod.com/hsj1/live/hsjbb164898d3c7.flv?exp=1797996318&sig=dd5e4210c76b2cd13d0aa748affbcabbf757cfd9d6f9e45dc18da5c4ed6c69b3
+#EXTINF:-1 tvg-id="hsja3a030564f98" tvg-name="三立综合台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",三立综合台
+https://tvbox.catvod.com/hsj1/live/hsja3a030564f98.flv?exp=1797996318&sig=22a9a222870232eb643287cda95d38d81948518779d02a1b02382c4b0628b575
+#EXTINF:-1 tvg-id="hsjdfa6f1f18be5" tvg-name="三立台湾台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="华视界台湾",三立台湾台
+https://tvbox.catvod.com/hsj1/live/hsjdfa6f1f18be5.flv?exp=1797996318&sig=2083f1d7fce30b7003226822cfc88a109e95af6c3a048c169ab9f5cfe3d7cf90
+#EXTINF:-1 tvg-id="hsj41794f652548" tvg-name="三立戏剧台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",三立戏剧台
+https://tvbox.catvod.com/hsj1/live/hsj41794f652548.flv?exp=1797996318&sig=398454a334aa47ce5f8e45db25e3e44a7b8dec2798fca4aeadb4addaae5d4745
+#EXTINF:-1 tvg-id="hsjecd5525606fd" tvg-name="三立新闻台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="华视界台湾",三立新闻台
+https://tvbox.catvod.com/hsj1/live/hsjecd5525606fd.flv?exp=1797996318&sig=2eef08cdff51c0c38a0f19b8d694dcf01a95ca8948d57307ea37794cc8c90783
+#EXTINF:-1 tvg-id="hsj4b77d2ca72e6" tvg-name="三立iNEWS" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8BiNEWS.png" group-title="华视界台湾",三立iNEWS
+https://tvbox.catvod.com/hsj1/live/hsj4b77d2ca72e6.flv?exp=1797996318&sig=f26347c084f4a861d6fa028f029e967e96b858e4051cb0f266c2a926687654d4
+#EXTINF:-1 tvg-id="hsj33047952f67b" tvg-name="三立国际台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="华视界台湾",三立国际台
+https://tvbox.catvod.com/hsj1/live/hsj33047952f67b.flv?exp=1797996318&sig=fd3665b710a8ba3461bd459b31dc8f80b0294103b4fd1abc979e79a4b4b2f883
+#EXTINF:-1 tvg-id="hsj923eea7720b8" tvg-name="LIVE三立" tvg-logo="https://epg.112114.xyz/logo/LIVE%E4%B8%89%E7%AB%8B.png" group-title="华视界台湾",LIVE三立
+https://tvbox.catvod.com/hsj1/live/hsj923eea7720b8.flv?exp=1797996318&sig=27cbd602263004c757755ddcc2be1fa8223c151fe4e4f87dff45d69e14b3e46e
+#EXTINF:-1 tvg-id="hsjfe9a3c59a797" tvg-name="中天新闻" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="华视界台湾",中天新闻
+https://tvbox.catvod.com/hsj1/live/hsjfe9a3c59a797.flv?exp=1797996318&sig=48ab4bba6122b50e1d002aa882dcdf217e4ab2475f184ae8c80b34de05b4813a
+#EXTINF:-1 tvg-id="hsjd56574d24d49" tvg-name="中天综合" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="华视界台湾",中天综合
+https://tvbox.catvod.com/hsj1/live/hsjd56574d24d49.flv?exp=1797996318&sig=2be687d25b513c91d8864ac05a527af4bffd74007d2b366cdbcf5febbb8e0b1b
+#EXTINF:-1 tvg-id="hsje24301436ddd" tvg-name="中天娱乐" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90.png" group-title="华视界台湾",中天娱乐
+https://tvbox.catvod.com/hsj1/live/hsje24301436ddd.flv?exp=1797996318&sig=77f69dd62cd462fb914e894f2c49c48b71a4d720479ac6a8ac62ebde13529200
+#EXTINF:-1 tvg-id="hsj173116eb98d3" tvg-name="纬来综合" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%BB%BC%E5%90%88.png" group-title="华视界台湾",纬来综合
+https://tvbox.catvod.com/hsj1/live/hsj173116eb98d3.flv?exp=1797996318&sig=49994a02bbebfeb6767d6112771ccb3b2b6d71931b97a13e4947976cb6b2874c
+#EXTINF:-1 tvg-id="hsj68191f886ad1" tvg-name="纬来精彩" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%B2%BE%E5%BD%A9.png" group-title="华视界台湾",纬来精彩
+https://tvbox.catvod.com/hsj1/live/hsj68191f886ad1.flv?exp=1797996318&sig=93aefc5ddb6e2038a422d84672e4214963ef7ad3f21f44eee4b29261a7fa1170
+#EXTINF:-1 tvg-id="hsj053c15535177" tvg-name="纬来戏剧" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",纬来戏剧
+https://tvbox.catvod.com/hsj1/live/hsj053c15535177.flv?exp=1797996318&sig=1af5614d82bc7a47dbe8ee0032ca4b06126d58d9284e4ddb143be36f23360a53
+#EXTINF:-1 tvg-id="hsj4a0003ebe389" tvg-name="纬来日本" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E6%97%A5%E6%9C%AC.png" group-title="华视界台湾",纬来日本
+https://tvbox.catvod.com/hsj1/live/hsj4a0003ebe389.flv?exp=1797996318&sig=ef5bd6b37ad3c28ccfc121c8c5e1832574d56588569ab1b4b6220edaef2d2cf6
+#EXTINF:-1 tvg-id="hsj1a7fabd8e3be" tvg-name="纬来育乐" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E8%82%B2%E4%B9%90.png" group-title="华视界台湾",纬来育乐
+https://tvbox.catvod.com/hsj1/live/hsj1a7fabd8e3be.flv?exp=1797996318&sig=24cb5878c835b5d8380fe815036e6456df2ee7e112e08828904c533b26b5144e
+#EXTINF:-1 tvg-id="hsj13c5a90500f5" tvg-name="纬来电影" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",纬来电影
+https://tvbox.catvod.com/hsj1/live/hsj13c5a90500f5.flv?exp=1797996318&sig=2fa2c4e783c7c4326a0503acef831882ad4d9d68d6db55ab904a306222648705
+#EXTINF:-1 tvg-id="hsja3326b71975f" tvg-name="纬来体育" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2.png" group-title="华视界台湾",纬来体育
+https://tvbox.catvod.com/hsj1/live/hsja3326b71975f.flv?exp=1797996318&sig=6ce9dd2632fd552b2676e734e7ca44b33f26f1b422bf3ab0639314f8f7ccf68b
+#EXTINF:-1 tvg-id="hsj9178d575fd9b" tvg-name="八大第一台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="华视界台湾",八大第一台
+https://tvbox.catvod.com/hsj1/live/hsj9178d575fd9b.flv?exp=1797996318&sig=fd5982df21aad7757125e913474900e1e2569529b64ee6473f364beb21f637b0
+#EXTINF:-1 tvg-id="hsjfca4abf3e9b1" tvg-name="八大戏剧台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",八大戏剧台
+https://tvbox.catvod.com/hsj1/live/hsjfca4abf3e9b1.flv?exp=1797996318&sig=8a3c9b7cea630fb71172b3ebfed0cf5791fcea3f334587cbab4c71ffd3872bbe
+#EXTINF:-1 tvg-id="hsj90d6cfff0d34" tvg-name="八大综合台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",八大综合台
+https://tvbox.catvod.com/hsj1/live/hsj90d6cfff0d34.flv?exp=1797996318&sig=2a104fd3320122db03e763d472fb0e692cfc65021a2dbb41e9fb76ac4e1872ec
+#EXTINF:-1 tvg-id="hsjfe92a278b112" tvg-name="八大综艺台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E8%89%BA%E5%8F%B0.png" group-title="华视界台湾",八大综艺台
+https://tvbox.catvod.com/hsj1/live/hsjfe92a278b112.flv?exp=1797996318&sig=512aa081569a72940f80396ccfeb1d65f1b494857ab8a90ccd407d14482bb841
+#EXTINF:-1 tvg-id="hsje85ccf3f52b2" tvg-name="八大精彩台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png" group-title="华视界台湾",八大精彩台
+https://tvbox.catvod.com/hsj1/live/hsje85ccf3f52b2.flv?exp=1797996318&sig=7f95753170f22e2834d44840f36316327ce3f225cbcb98d617721eb34c06d6e1
+#EXTINF:-1 tvg-id="hsj2e9b653c8baa" tvg-name="八大娱乐台" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png" group-title="华视界台湾",八大娱乐台
+https://tvbox.catvod.com/hsj1/live/hsj2e9b653c8baa.flv?exp=1797996318&sig=ace5f948aaf8fc1457bf1f8e75bce0f220acc94980e617b7ac607826c5806ca0
+#EXTINF:-1 tvg-id="hsje7639a0d08bb" tvg-name="TVBS新闻台" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="华视界台湾",TVBS新闻台
+https://tvbox.catvod.com/hsj1/live/hsje7639a0d08bb.flv?exp=1797996318&sig=e0e138f4ddf9a8d297cd7e18979fd6aa1d9c8eeef4a1aded91c3f2b68b9f8684
+#EXTINF:-1 tvg-id="hsjb068a84553ec" tvg-name="TVBS精采台" tvg-logo="https://epg.112114.xyz/logo/TVBS%E7%B2%BE%E9%87%87%E5%8F%B0.png" group-title="华视界台湾",TVBS精采台
+https://tvbox.catvod.com/hsj1/live/hsjb068a84553ec.flv?exp=1797996318&sig=f2434499f4f92905e058c72a3518962fe4d90bd7806ab557d5a48db0b0b25d46
+#EXTINF:-1 tvg-id="hsj30de19ac44f8" tvg-name="TVBS欢乐台" tvg-logo="https://epg.112114.xyz/logo/TVBS%E6%AC%A2%E4%B9%90%E5%8F%B0.png" group-title="华视界台湾",TVBS欢乐台
+https://tvbox.catvod.com/hsj1/live/hsj30de19ac44f8.flv?exp=1797996318&sig=42a621919f4a0d979ba492def4082fd98f50ba8359bb5b7a6242a3a29c955f8a
+#EXTINF:-1 tvg-id="hsjd6fc32354f6e" tvg-name="TVBSHD" tvg-logo="https://epg.112114.xyz/logo/TVBSHD.png" group-title="华视界台湾",TVBSHD
+https://tvbox.catvod.com/hsj1/live/hsjd6fc32354f6e.flv?exp=1797996318&sig=b052fcb759411ee69518f2b495a42e0d4523be09d2cfb35cee32cbf795274a84
+#EXTINF:-1 tvg-id="hsjf6ddefe022e6" tvg-name="TVBS NEWS" tvg-logo="https://epg.112114.xyz/logo/TVBS%20NEWS.png" group-title="华视界台湾",TVBS NEWS
+https://tvbox.catvod.com/hsj1/live/hsjf6ddefe022e6.flv?exp=1797996318&sig=1d40ce9b4f1c63925de8e7035faba39411487cc0ffcfe9a1d6b858b3604ec516
+#EXTINF:-1 tvg-id="hsjc4d0d8a1ceca" tvg-name="靖天综合台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",靖天综合台
+https://tvbox.catvod.com/hsj1/live/hsjc4d0d8a1ceca.flv?exp=1797996318&sig=33f7aeea02477aad4d85f8ded49a956845b25d1d9e5a20730f9311b6e7053b42
+#EXTINF:-1 tvg-id="hsj369d31f319e7" tvg-name="靖天日本台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png" group-title="华视界台湾",靖天日本台
+https://tvbox.catvod.com/hsj1/live/hsj369d31f319e7.flv?exp=1797996318&sig=a8f575ef4ae6c14a6f14a0251488fb884c208b4a9510cf3e85dd1f96561119e4
+#EXTINF:-1 tvg-id="hsj7f92d2bb5204" tvg-name="靖天卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="华视界台湾",靖天卡通台
+https://tvbox.catvod.com/hsj1/live/hsj7f92d2bb5204.flv?exp=1797996318&sig=d1be6805319e201bdd67fee3db5f14087d211ef64d75258306986c548c16e968
+#EXTINF:-1 tvg-id="hsj0e345ce10b84" tvg-name="靖洋卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E6%B4%8B%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="华视界台湾",靖洋卡通台
+https://tvbox.catvod.com/hsj1/live/hsj0e345ce10b84.flv?exp=1797996318&sig=d0b0bc70f08a1990a51fc074f0676874f325f5a0bef5d1cf0144067bed75c69a
+#EXTINF:-1 tvg-id="hsj95a4ad409217" tvg-name="靖天电影台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="华视界台湾",靖天电影台
+https://tvbox.catvod.com/hsj1/live/hsj95a4ad409217.flv?exp=1797996318&sig=7af99f977bf3707b8768fbc3b6885fc16994216734b417008538905f03880389
+#EXTINF:-1 tvg-id="hsj7a030c09ebe2" tvg-name="靖天资讯台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="华视界台湾",靖天资讯台
+https://tvbox.catvod.com/hsj1/live/hsj7a030c09ebe2.flv?exp=1797996318&sig=2899c9ad5ca658d9ba15a0a687af91eea21502ad34fa0efd0413b5fd4722d70f
+#EXTINF:-1 tvg-id="hsj88776b3fdcbe" tvg-name="靖天国际台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="华视界台湾",靖天国际台
+https://tvbox.catvod.com/hsj1/live/hsj88776b3fdcbe.flv?exp=1797996318&sig=7677947e0434b8090d3779aa3f3f1e19813033767e2d10960c8f6003be20aa1e
+#EXTINF:-1 tvg-id="hsj361f25ee830a" tvg-name="靖天戏剧台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",靖天戏剧台
+https://tvbox.catvod.com/hsj1/live/hsj361f25ee830a.flv?exp=1797996318&sig=09a4c4c075b0cd27caa0e6b07ba4c643f918d396ad7bbc0d7c2afcf8ec83ddee
+#EXTINF:-1 tvg-id="hsjcf1e4e4ab0c5" tvg-name="靖洋戏剧台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",靖洋戏剧台
+https://tvbox.catvod.com/hsj1/live/hsjcf1e4e4ab0c5.flv?exp=1797996318&sig=8dbb3df90e9e42a58591ea2f35157f8a168484db22e412bf2c8b55639f436321
+#EXTINF:-1 tvg-id="hsj02c2d0efa174" tvg-name="靖天育乐台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E8%82%B2%E4%B9%90%E5%8F%B0.png" group-title="华视界台湾",靖天育乐台
+https://tvbox.catvod.com/hsj1/live/hsj02c2d0efa174.flv?exp=1797996318&sig=2c2ad314a4a16a5711a951f6558caa167b86c697ebe52a51494d7a92269a7ebb
+#EXTINF:-1 tvg-id="hsjba730a0b6b45" tvg-name="靖天映画台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%94%BB%E5%8F%B0.png" group-title="华视界台湾",靖天映画台
+https://tvbox.catvod.com/hsj1/live/hsjba730a0b6b45.flv?exp=1797996318&sig=40dce3c0e4aaf2d73f21a19f8d21d7c614548e867e4146d43a975a7bc555927e
+#EXTINF:-1 tvg-id="hsj4b6a58b6076d" tvg-name="靖天欢乐台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E6%AC%A2%E4%B9%90%E5%8F%B0.png" group-title="华视界台湾",靖天欢乐台
+https://tvbox.catvod.com/hsj1/live/hsj4b6a58b6076d.flv?exp=1797996318&sig=6653118e6c6343edfb3ab721711870e0364ed88d14629895579834c327ad21d0
+#EXTINF:-1 tvg-id="hsjb49b66b93be1" tvg-name="華藝MBC綜合台" tvg-logo="https://epg.112114.xyz/logo/%E8%8F%AF%E8%97%9DMBC%E7%B6%9C%E5%90%88%E5%8F%B0.png" group-title="华视界台湾",華藝MBC綜合台
+https://tvbox.catvod.com/hsj1/live/hsjb49b66b93be1.flv?exp=1797996318&sig=aa183639fcd85283cd86736059fbbe200678a2f55ede506bd351e6c52069a8fb
+#EXTINF:-1 tvg-id="hsj6e3fb6e855d1" tvg-name="LUXE TV" tvg-logo="https://epg.112114.xyz/logo/LUXE%20TV.png" group-title="华视界台湾",LUXE TV
+https://tvbox.catvod.com/hsj1/live/hsj6e3fb6e855d1.flv?exp=1797996318&sig=a2774582f12437111870163e36b8f77c656ea5c9455a87c30345f67b7d80cd93
+#EXTINF:-1 tvg-id="hsj13714ee89008" tvg-name="Trvl旅游台" tvg-logo="https://epg.112114.xyz/logo/Trvl%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="华视界台湾",Trvl旅游台
+https://tvbox.catvod.com/hsj1/live/hsj13714ee89008.flv?exp=1797996318&sig=c072ecb2a9ac4dcbc5f6c49a7c789148249c2d779798e1f2cf268e6865fd1b3d
+#EXTINF:-1 tvg-id="hsj432a6351c4ce" tvg-name="美食星球" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="华视界台湾",美食星球
+https://tvbox.catvod.com/hsj1/live/hsj432a6351c4ce.flv?exp=1797996318&sig=b4b58cb66faf64e648577abfac681cd9f1c3ff8bcb679328f93c40941d0098c5
+#EXTINF:-1 tvg-id="hsj2a1f5d2972e5" tvg-name="亚洲旅游台" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="华视界台湾",亚洲旅游台
+https://tvbox.catvod.com/hsj1/live/hsj2a1f5d2972e5.flv?exp=1797996318&sig=28ccc5a6fe5ddeab2ce164859f893471086bc42b0c63e6665a36fcfc9bd51b19
+#EXTINF:-1 tvg-id="hsj8e1d13550e24" tvg-name="台湾Plus" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E6%B9%BEPlus.png" group-title="华视界台湾",台湾Plus
+https://tvbox.catvod.com/hsj1/live/hsj8e1d13550e24.flv?exp=1797996318&sig=f2aaff0331fa5a5c8886a3db6345aabf197bfbfbd20536b46b72e85dcc848a1d
+#EXTINF:-1 tvg-id="hsjd7e08630514b" tvg-name="EYETV旅游" tvg-logo="https://epg.112114.xyz/logo/EYETV%E6%97%85%E6%B8%B8.png" group-title="华视界台湾",EYETV旅游
+https://tvbox.catvod.com/hsj1/live/hsjd7e08630514b.flv?exp=1797996318&sig=666bd17f4cf6e62ee40c170eb25ccca1a295e0fa88c31d61859e5396c861c8c5
+#EXTINF:-1 tvg-id="hsj128e130cd42e" tvg-name="EYETV戏剧" tvg-logo="https://epg.112114.xyz/logo/EYETV%E6%88%8F%E5%89%A7.png" group-title="华视界台湾",EYETV戏剧
+https://tvbox.catvod.com/hsj1/live/hsj128e130cd42e.flv?exp=1797996318&sig=ce5929acc62050889442f3df7dbae2ba95383b0df8d4977925d9f369ab46b150
+#EXTINF:-1 tvg-id="hsj2e187694defc" tvg-name="DAZN1" tvg-logo="https://epg.112114.xyz/logo/DAZN1.png" group-title="华视界台湾",DAZN1
+https://tvbox.catvod.com/hsj1/live/hsj2e187694defc.flv?exp=1797996318&sig=070c905317edb6bd9300c959a2eff5e9e9678f0341b09839c786b4e24d0f690f
+#EXTINF:-1 tvg-id="hsjc8d8aa8dbdaf" tvg-name="DAZN2" tvg-logo="https://epg.112114.xyz/logo/DAZN2.png" group-title="华视界台湾",DAZN2
+https://tvbox.catvod.com/hsj1/live/hsjc8d8aa8dbdaf.flv?exp=1797996318&sig=d81f2bf5dc6b1feefe72aaaa69e0f7c5943522db3ee83d9dc9843675cd514342
+#EXTINF:-1 tvg-id="hsj8ecf98a37050" tvg-name="ELTA日韩" tvg-logo="https://epg.112114.xyz/logo/ELTA%E6%97%A5%E9%9F%A9.png" group-title="华视界台湾",ELTA日韩
+https://tvbox.catvod.com/hsj1/live/hsj8ecf98a37050.flv?exp=1797996318&sig=f010ea5b6594ad7efd3b8573314c4bddfc43e561f65b27091220e5c24d32e4d5
+#EXTINF:-1 tvg-id="hsj4badcd9029ac" tvg-name="ELTA影剧" tvg-logo="https://epg.112114.xyz/logo/ELTA%E5%BD%B1%E5%89%A7.png" group-title="华视界台湾",ELTA影剧
+https://tvbox.catvod.com/hsj1/live/hsj4badcd9029ac.flv?exp=1797996318&sig=27997c9ad286154d0191c86f53430ec380716fc1281d26b6d5dc711f48fb65d7
+#EXTINF:-1 tvg-id="hsj2a2585a3c9a2" tvg-name="ELTA综合" tvg-logo="https://epg.112114.xyz/logo/ELTA%E7%BB%BC%E5%90%88.png" group-title="华视界台湾",ELTA综合
+https://tvbox.catvod.com/hsj1/live/hsj2a2585a3c9a2.flv?exp=1797996318&sig=aa4386b89b4caf9d8dba5a0db22d794439b6eebc4945daa0ea6de875f325bd33
+#EXTINF:-1 tvg-id="hsje18ac9200ed0" tvg-name="ELTA娱乐" tvg-logo="https://epg.112114.xyz/logo/ELTA%E5%A8%B1%E4%B9%90.png" group-title="华视界台湾",ELTA娱乐
+https://tvbox.catvod.com/hsj1/live/hsje18ac9200ed0.flv?exp=1797996318&sig=11b00e7e7a7f29ad680c46f320c4c9ba4f3342e24eb25c010f47476ddb1fd66a
+#EXTINF:-1 tvg-id="hsj5482c15df996" tvg-name="ELTA生活旅游" tvg-logo="https://epg.112114.xyz/logo/ELTA%E7%94%9F%E6%B4%BB%E6%97%85%E6%B8%B8.png" group-title="华视界台湾",ELTA生活旅游
+https://tvbox.catvod.com/hsj1/live/hsj5482c15df996.flv?exp=1797996318&sig=d7dd2be96df0b79fb654bff12d861cdf6225130ae0fe0e436fa08b9d7a9af864
+#EXTINF:-1 tvg-id="hsj70dac2235f62" tvg-name="ELTA体育1" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B21.png" group-title="华视界台湾",ELTA体育1
+https://tvbox.catvod.com/hsj1/live/hsj70dac2235f62.flv?exp=1797996318&sig=eb01dccb5b9de7f9dcdccdd85641d840f672663c73ada8e75a8ef4fc8c6ab927
+#EXTINF:-1 tvg-id="hsj1a59e216df03" tvg-name="ELTA体育2" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B22.png" group-title="华视界台湾",ELTA体育2
+https://tvbox.catvod.com/hsj1/live/hsj1a59e216df03.flv?exp=1797996318&sig=fd37392e4faad68d1f290e373c7b19f02cd9f65fba00a8236d3ba13a83fbc474
+#EXTINF:-1 tvg-id="hsj834118eb8727" tvg-name="ELTA体育3" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B23.png" group-title="华视界台湾",ELTA体育3
+https://tvbox.catvod.com/hsj1/live/hsj834118eb8727.flv?exp=1797996318&sig=228627d6c30fbddbe6daa20c837a383b1515e1ff03a60426254b7002470d6af2
+#EXTINF:-1 tvg-id="hsj892acc6f219d" tvg-name="ELTA体育4" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B24.png" group-title="华视界台湾",ELTA体育4
+https://tvbox.catvod.com/hsj1/live/hsj892acc6f219d.flv?exp=1797996318&sig=9acfeca560392679a254aecbee99a7052c40779c1fa5c3c4acdd88540b6ce0bd
+#EXTINF:-1 tvg-id="hsj046f3fda5606" tvg-name="ELTA体育MAX1" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX1.png" group-title="华视界台湾",ELTA体育MAX1
+https://tvbox.catvod.com/hsj1/live/hsj046f3fda5606.flv?exp=1797996318&sig=cdc9d3596b8f373d881fe949bc92dbb1ec27352fa0aa791632340b7ce15a6cb9
+#EXTINF:-1 tvg-id="hsjac5f64b9f68c" tvg-name="ELTA体育MAX2" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX2.png" group-title="华视界台湾",ELTA体育MAX2
+https://tvbox.catvod.com/hsj1/live/hsjac5f64b9f68c.flv?exp=1797996318&sig=3696239c8d9ee6b981c8bed6bcbe1f3cecb1aea2445c4290d16f7df218a6afb5
+#EXTINF:-1 tvg-id="hsj90edea727662" tvg-name="ELTA体育MAX3" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX3.png" group-title="华视界台湾",ELTA体育MAX3
+https://tvbox.catvod.com/hsj1/live/hsj90edea727662.flv?exp=1797996318&sig=90bd458cf74ae70977b0bf658bdab0c7c4a3f21e75627bfd63952136055af678
+#EXTINF:-1 tvg-id="hsj58f7eef455e2" tvg-name="ELTA体育MAX4" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX4.png" group-title="华视界台湾",ELTA体育MAX4
+https://tvbox.catvod.com/hsj1/live/hsj58f7eef455e2.flv?exp=1797996318&sig=beeab26c67acea19c42d2db25ffad5abfbe05c0ad5f66a30099f8a6af483eedd
+#EXTINF:-1 tvg-id="hsjf34261733c20" tvg-name="ELTA体育MAX5" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX5.png" group-title="华视界台湾",ELTA体育MAX5
+https://tvbox.catvod.com/hsj1/live/hsjf34261733c20.flv?exp=1797996318&sig=86ad5b6213075971c5829f42dfdc22effe698f72696846e71abaa6587c111c84
+#EXTINF:-1 tvg-id="hsjafe5691e9031" tvg-name="ELTA体育MAX6" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX6.png" group-title="华视界台湾",ELTA体育MAX6
+https://tvbox.catvod.com/hsj1/live/hsjafe5691e9031.flv?exp=1797996318&sig=c73759e92cb3ba376cf6da224a9c6a1821ba92a07cb239b7ae26b928985c370f
+#EXTINF:-1 tvg-id="hsj2d558e174633" tvg-name="ELTA体育MAX7" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX7.png" group-title="华视界台湾",ELTA体育MAX7
+https://tvbox.catvod.com/hsj1/live/hsj2d558e174633.flv?exp=1797996318&sig=dae08f7354acc0b1ab2f1149d1824b63df8a1f3c94140956b8e1ec594bfb1403
+#EXTINF:-1 tvg-id="hsje0b87f023459" tvg-name="ELTA体育MAX8" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX8.png" group-title="华视界台湾",ELTA体育MAX8
+https://tvbox.catvod.com/hsj1/live/hsje0b87f023459.flv?exp=1797996318&sig=ab75600a8d1e5bc422ea886a6e4832e0adc2438199669a7cef03471bcd095141
+#EXTINF:-1 tvg-id="hsj6810d2356517" tvg-name="ELTA体育MAX9" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX9.png" group-title="华视界台湾",ELTA体育MAX9
+https://tvbox.catvod.com/hsj1/live/hsj6810d2356517.flv?exp=1797996318&sig=8fe2271a9ec8c6934a375be8e3f65aa86c487364ff4110e541b36d0a13d34c5d
+#EXTINF:-1 tvg-id="hsj0522a67506a4" tvg-name="ELTA体育MAX10" tvg-logo="https://epg.112114.xyz/logo/ELTA%E4%BD%93%E8%82%B2MAX10.png" group-title="华视界台湾",ELTA体育MAX10
+https://tvbox.catvod.com/hsj1/live/hsj0522a67506a4.flv?exp=1797996318&sig=ce1a304c30e6a6b0410bedaf859eac14d046b5533b9626e162ae773efd011862
+#EXTINF:-1 tvg-id="hsjb9f39214b442" tvg-name="Hami足球1" tvg-logo="https://epg.112114.xyz/logo/Hami%E8%B6%B3%E7%90%831.png" group-title="华视界台湾",Hami足球1
+https://tvbox.catvod.com/hsj1/live/hsjb9f39214b442.flv?exp=1797996318&sig=26666b44beb63a224d6679dab6cc3581e15f0bdc39a0d7e9e6d881c662e31d4f
+#EXTINF:-1 tvg-id="hsj7e85ee8c13e0" tvg-name="GinxTV电竞频道" tvg-logo="https://epg.112114.xyz/logo/GinxTV%E7%94%B5%E7%AB%9E%E9%A2%91%E9%81%93.png" group-title="华视界台湾",GinxTV电竞频道
+https://tvbox.catvod.com/hsj1/live/hsj7e85ee8c13e0.flv?exp=1797996318&sig=b235f53ae15f89ad76e6a3661837ef17d659d1ff3e8b3942b1f2ed982cb6e0bd
+#EXTINF:-1 tvg-id="hsja0e3528d477f" tvg-name="博斯运动1" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E8%BF%90%E5%8A%A81.png" group-title="华视界台湾",博斯运动1
+https://tvbox.catvod.com/hsj1/live/hsja0e3528d477f.flv?exp=1797996318&sig=02c74cbb593007bba63ba9017cf792359d6306c14e36086b46341db6d42894c5
+#EXTINF:-1 tvg-id="hsj885126f72822" tvg-name="博斯运动2" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E8%BF%90%E5%8A%A82.png" group-title="华视界台湾",博斯运动2
+https://tvbox.catvod.com/hsj1/live/hsj885126f72822.flv?exp=1797996318&sig=f97a352efa7f6fc9d17eae96e9ed0b5b2000b0b641541386859e6ff9db7b83f3
+#EXTINF:-1 tvg-id="hsj53da0dc8ccab" tvg-name="博斯高球1" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%831.png" group-title="华视界台湾",博斯高球1
+https://tvbox.catvod.com/hsj1/live/hsj53da0dc8ccab.flv?exp=1797996318&sig=225f3c3b70661d69afb50526e5ca26a4669e62405206207266af87b530ebbfc3
+#EXTINF:-1 tvg-id="hsj883d56c28d30" tvg-name="博斯高球2" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%832.png" group-title="华视界台湾",博斯高球2
+https://tvbox.catvod.com/hsj1/live/hsj883d56c28d30.flv?exp=1797996318&sig=bcf5b6211f7afac6a0033796949fd5fd000e20f96bedfebcad2f620f5df3d6bb
+#EXTINF:-1 tvg-id="hsj4e28a6d8f5d3" tvg-name="博斯网球" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E7%BD%91%E7%90%83.png" group-title="华视界台湾",博斯网球
+https://tvbox.catvod.com/hsj1/live/hsj4e28a6d8f5d3.flv?exp=1797996318&sig=b8cc8d5a90eae77878c0e0df23691d83d9e997c34c3a6f4fc99473e8d85ea68e
+#EXTINF:-1 tvg-id="hsjb3998329c705" tvg-name="博斯无限" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E6%97%A0%E9%99%90.png" group-title="华视界台湾",博斯无限
+https://tvbox.catvod.com/hsj1/live/hsjb3998329c705.flv?exp=1797996318&sig=71a835ec7a86e4257d2870c0410f85476b83beb1a844a8c6f551149201d4e8c1
+#EXTINF:-1 tvg-id="hsj8dba23b82f62" tvg-name="博斯无限2" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E6%97%A0%E9%99%902.png" group-title="华视界台湾",博斯无限2
+https://tvbox.catvod.com/hsj1/live/hsj8dba23b82f62.flv?exp=1797996318&sig=c78fc7cab0a25048e9ea488c0b3ebaf7ccf237eb1188425c7ae33b9be40ca38d
+#EXTINF:-1 tvg-id="hsj68a949153a9b" tvg-name="博斯魅力" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AD%85%E5%8A%9B.png" group-title="华视界台湾",博斯魅力
+https://tvbox.catvod.com/hsj1/live/hsj68a949153a9b.flv?exp=1797996318&sig=1220677116dd5e00bceb6fd716eb57ec0d3fb381affe6e6be6699651ae246919
+#EXTINF:-1 tvg-id="hsja4fd851ecceb" tvg-name="智林体育台" tvg-logo="https://epg.112114.xyz/logo/%E6%99%BA%E6%9E%97%E4%BD%93%E8%82%B2%E5%8F%B0.png" group-title="华视界台湾",智林体育台
+https://tvbox.catvod.com/hsj1/live/hsja4fd851ecceb.flv?exp=1797996318&sig=f2554e752fc6664ce0acf9ef31b920c1eeb910affbcc2b8179dea4a3bd6772be
+#EXTINF:-1 tvg-id="hsjb7d1edd63ca8" tvg-name="TRACE SportStars" tvg-logo="https://epg.112114.xyz/logo/TRACE%20SportStars.png" group-title="华视界台湾",TRACE SportStars
+https://tvbox.catvod.com/hsj1/live/hsjb7d1edd63ca8.flv?exp=1797996318&sig=315ee8b27991951cf854d2f61272e66cc1e99d1df36781e1d13d23bd982c6978
+#EXTINF:-1 tvg-id="hsjda1ccd12bd50" tvg-name="Z频道" tvg-logo="https://epg.112114.xyz/logo/Z%E9%A2%91%E9%81%93.png" group-title="华视界台湾",Z频道
+https://tvbox.catvod.com/hsj1/live/hsjda1ccd12bd50.flv?exp=1797996318&sig=4a4ce9e845c1891dfcb97f4235bd77797c1b691695d8765f504e0bc21a23e212
+#EXTINF:-1 tvg-id="hsj5f86de7aa357" tvg-name="Cartoonito" tvg-logo="https://epg.112114.xyz/logo/Cartoonito.png" group-title="华视界台湾",Cartoonito
+https://tvbox.catvod.com/hsj1/live/hsj5f86de7aa357.flv?exp=1797996318&sig=d0e679c1c7585d78b726c92525afa554fcf13a59f826cf93c0e7fa0f1c012add
+#EXTINF:-1 tvg-id="hsjb1fcb56f56f8" tvg-name="CN卡通频道" tvg-logo="https://epg.112114.xyz/logo/CN%E5%8D%A1%E9%80%9A%E9%A2%91%E9%81%93.png" group-title="华视界台湾",CN卡通频道
+https://tvbox.catvod.com/hsj1/live/hsjb1fcb56f56f8.flv?exp=1797996318&sig=8b5c59a9e1d9855c646583d85b6c93db04fb9e69319f16e79bf93f24edf30a8d
+#EXTINF:-1 tvg-id="hsjd105a81cb3c1" tvg-name="尼克儿童频道" tvg-logo="https://epg.112114.xyz/logo/%E5%B0%BC%E5%85%8B%E5%84%BF%E7%AB%A5%E9%A2%91%E9%81%93.png" group-title="华视界台湾",尼克儿童频道
+https://tvbox.catvod.com/hsj1/live/hsjd105a81cb3c1.flv?exp=1797996318&sig=9ef570e8de6dae05981b6c3d92b4e750369505918349454eacc0d22360f80b3d
+#EXTINF:-1 tvg-id="hsj33ef45d259a8" tvg-name="Boomerang" tvg-logo="https://epg.112114.xyz/logo/Boomerang.png" group-title="华视界台湾",Boomerang
+https://tvbox.catvod.com/hsj1/live/hsj33ef45d259a8.flv?exp=1797996318&sig=92b6b2c7d73beb9b734e8a2e499140cbafcc61664e9dd64cd99f41bc95cd5918
+#EXTINF:-1 tvg-id="hsjdade4ea21686" tvg-name="BBC Cbeebies" tvg-logo="https://epg.112114.xyz/logo/BBC%20Cbeebies.png" group-title="华视界台湾",BBC Cbeebies
+https://tvbox.catvod.com/hsj1/live/hsjdade4ea21686.flv?exp=1797996318&sig=03466b288fda5e8c7b1db195e0d588c8b190f824f35e2b8eebf79bb91d56a8b1
+#EXTINF:-1 tvg-id="hsjf49e4aa8c159" tvg-name="梦工厂动画" tvg-logo="https://epg.112114.xyz/logo/%E6%A2%A6%E5%B7%A5%E5%8E%82%E5%8A%A8%E7%94%BB.png" group-title="华视界台湾",梦工厂动画
+https://tvbox.catvod.com/hsj1/live/hsjf49e4aa8c159.flv?exp=1797996318&sig=1ddb2116033a4fe75bbf9374fd510d233a05d66e2c73820adb75ee2d92e119de
+#EXTINF:-1 tvg-id="hsjd39126c8751d" tvg-name="精选动漫台" tvg-logo="https://epg.112114.xyz/logo/%E7%B2%BE%E9%80%89%E5%8A%A8%E6%BC%AB%E5%8F%B0.png" group-title="华视界台湾",精选动漫台
+https://tvbox.catvod.com/hsj1/live/hsjd39126c8751d.flv?exp=1797996318&sig=de6792b4f89cb1bd3777b3948baaf6350ba59d46c61f5b47b45bbaef6d684743
+#EXTINF:-1 tvg-id="hsj6ab4d8fdb177" tvg-name="经典卡通台" tvg-logo="https://epg.112114.xyz/logo/%E7%BB%8F%E5%85%B8%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="华视界台湾",经典卡通台
+https://tvbox.catvod.com/hsj1/live/hsj6ab4d8fdb177.flv?exp=1797996318&sig=291d234e30b3e5bdb23c6e5aa154de2e4ea79e927add298d75e5c528d9b676e1
+#EXTINF:-1 tvg-id="hsjb51ec54e95c0" tvg-name="美亚电影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="华视界台湾",美亚电影台
+https://tvbox.catvod.com/hsj1/live/hsjb51ec54e95c0.flv?exp=1797996318&sig=63477ffc5893ff7f69f1a8e76956c5e5e443db6e7ddb6bd0af2ae22b3eda18be
+#EXTINF:-1 tvg-id="hsj86a20f312e74" tvg-name="Thrill惊悚" tvg-logo="https://epg.112114.xyz/logo/Thrill%E6%83%8A%E6%82%9A.png" group-title="华视界台湾",Thrill惊悚
+https://tvbox.catvod.com/hsj1/live/hsj86a20f312e74.flv?exp=1797996318&sig=337e5f0dfb2204329ff9123c00e8ad20ea69184c1bc8fbeee487a85cb5910988
+#EXTINF:-1 tvg-id="hsj9fe3c64a19a5" tvg-name="AXN頻道" tvg-logo="https://epg.112114.xyz/logo/AXN%E9%A0%BB%E9%81%93.png" group-title="华视界台湾",AXN頻道
+https://tvbox.catvod.com/hsj1/live/hsj9fe3c64a19a5.flv?exp=1797996318&sig=8ab4e1c5d38b2195f854200283bb119967aaccda205c08b4489df942df876e4c
+#EXTINF:-1 tvg-id="hsj4b322327bb6a" tvg-name="华纳电影" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E7%BA%B3%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",华纳电影
+https://tvbox.catvod.com/hsj1/live/hsj4b322327bb6a.flv?exp=1797996318&sig=e194c45704628910f55c78a229094aa9ab9bcf502c50faf6635183726589711f
+#EXTINF:-1 tvg-id="hsja6e2344a47dd" tvg-name="StarMovies" tvg-logo="https://epg.112114.xyz/logo/StarMovies.png" group-title="华视界台湾",StarMovies
+https://tvbox.catvod.com/hsj1/live/hsja6e2344a47dd.flv?exp=1797996318&sig=f46350068eb5e8084e29d96ce52ca939a50aad91741cefbfad8c521669ea12cc
+#EXTINF:-1 tvg-id="hsjbb475ff6746b" tvg-name="CinemaWorld" tvg-logo="https://epg.112114.xyz/logo/CinemaWorld.png" group-title="华视界台湾",CinemaWorld
+https://tvbox.catvod.com/hsj1/live/hsjbb475ff6746b.flv?exp=1797996318&sig=8dd63dc8c28679e1f39dbbdacaedac7469e54624f9857befa33aba244cb83c0f
+#EXTINF:-1 tvg-id="hsj4ccfa36e2741" tvg-name="HBO HD" tvg-logo="https://epg.112114.xyz/logo/HBO%20HD.png" group-title="华视界台湾",HBO HD
+https://tvbox.catvod.com/hsj1/live/hsj4ccfa36e2741.flv?exp=1797996318&sig=45c5ef21ff965c99ea6205212c5a173b7ec3630b7003b6a1d00b02832a9656d9
+#EXTINF:-1 tvg-id="hsj3bd56b434670" tvg-name="HBO原创" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%8E%9F%E5%88%9B.png" group-title="华视界台湾",HBO原创
+https://tvbox.catvod.com/hsj1/live/hsj3bd56b434670.flv?exp=1797996318&sig=48e97d2c25cd4f597a669a8eef2c58a44e2ea796eca766f90fac9634f08b1d67
+#EXTINF:-1 tvg-id="hsjdd7bda668023" tvg-name="HBO强档" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%BC%BA%E6%A1%A3.png" group-title="华视界台湾",HBO强档
+https://tvbox.catvod.com/hsj1/live/hsjdd7bda668023.flv?exp=1797996318&sig=b4520d5539ef853380e4c2f1e617d012b592874fc8169bc5e266f02aa298dafa
+#EXTINF:-1 tvg-id="hsjca3788d57f01" tvg-name="HBO家庭" tvg-logo="https://epg.112114.xyz/logo/HBO%E5%AE%B6%E5%BA%AD.png" group-title="华视界台湾",HBO家庭
+https://tvbox.catvod.com/hsj1/live/hsjca3788d57f01.flv?exp=1797996318&sig=40778eaeb7598d7ed6deb5da89e5926af02856b3beed90f94e324e5f97ec60ac
+#EXTINF:-1 tvg-id="hsj9b8e9bd813d0" tvg-name="好莱坞电影" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E8%8E%B1%E5%9D%9E%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",好莱坞电影
+https://tvbox.catvod.com/hsj1/live/hsj9b8e9bd813d0.flv?exp=1797996318&sig=463aa5e9fa7a0593e41c26c88b18d7ce0da502d7637c595fd4b07d38994464a7
+#EXTINF:-1 tvg-id="hsj0dd50cbc6f73" tvg-name="amc最爱电影" tvg-logo="https://epg.112114.xyz/logo/amc%E6%9C%80%E7%88%B1%E7%94%B5%E5%BD%B1.png" group-title="华视界台湾",amc最爱电影
+https://tvbox.catvod.com/hsj1/live/hsj0dd50cbc6f73.flv?exp=1797996318&sig=d7db0e369eabf25c895929749d420c108b9aa54445072a335291626a847bdf22
+#EXTINF:-1 tvg-id="hsj554540011f75" tvg-name="CatchPlay电影台" tvg-logo="https://epg.112114.xyz/logo/CatchPlay%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="华视界台湾",CatchPlay电影台
+https://tvbox.catvod.com/hsj1/live/hsj554540011f75.flv?exp=1797996318&sig=a64818ca34202a2c46abcd3164342fb190a5eda67bb92090addb70210c47d264
+#EXTINF:-1 tvg-id="hsjc9b52564cb77" tvg-name="RockEntertainment" tvg-logo="https://epg.112114.xyz/logo/RockEntertainment.png" group-title="华视界台湾",RockEntertainment
+https://tvbox.catvod.com/hsj1/live/hsjc9b52564cb77.flv?exp=1797996318&sig=aaafd8209bb34273a530686dc7f576dcb9d10b7122b41bfa3a0a3bc31dfa0832
+#EXTINF:-1 tvg-id="hsje69cc764600e" tvg-name="RockAction" tvg-logo="https://epg.112114.xyz/logo/RockAction.png" group-title="华视界台湾",RockAction
+https://tvbox.catvod.com/hsj1/live/hsje69cc764600e.flv?exp=1797996318&sig=278650df59df17431e245428dded84cd7621245f053571148ff768178017038a
+#EXTINF:-1 tvg-id="hsj379d9fcc0bde" tvg-name="RockExtreme" tvg-logo="https://epg.112114.xyz/logo/RockExtreme.png" group-title="华视界台湾",RockExtreme
+https://tvbox.catvod.com/hsj1/live/hsj379d9fcc0bde.flv?exp=1797996318&sig=6b22d78b98e620e0e638fe3cec897983bf8727dd662148f2e755d6526a5170df
+#EXTINF:-1 tvg-id="hsj05c368c23e36" tvg-name="经典电影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="华视界台湾",经典电影台
+https://tvbox.catvod.com/hsj1/live/hsj05c368c23e36.flv?exp=1797996318&sig=598d0efbfd0f3455a4a99ed7fea48f3d001009b8933a256157337959bd189478
+#EXTINF:-1 tvg-id="hsj84d8a9451cbc" tvg-name="采昌影剧台" tvg-logo="https://epg.112114.xyz/logo/%E9%87%87%E6%98%8C%E5%BD%B1%E5%89%A7%E5%8F%B0.png" group-title="华视界台湾",采昌影剧台
+https://tvbox.catvod.com/hsj1/live/hsj84d8a9451cbc.flv?exp=1797996318&sig=6666dd64c2cab8d12e161923c11b0234e2f534ac49aef58cf9b73f5af8a6d1cf
+#EXTINF:-1 tvg-id="hsjc65e6471a9bd" tvg-name="红豆电视" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%A2%E8%B1%86%E7%94%B5%E8%A7%86.png" group-title="华视界台湾",红豆电视
+https://tvbox.catvod.com/hsj1/live/hsjc65e6471a9bd.flv?exp=1797996318&sig=11faaaa9128112e0ea4076efcb6ee4aef5ee5f1152f674dbc196afc66d22f0b2
+#EXTINF:-1 tvg-id="hsja036145711f3" tvg-name="信吉" tvg-logo="https://epg.112114.xyz/logo/%E4%BF%A1%E5%90%89.png" group-title="华视界台湾",信吉
+https://tvbox.catvod.com/hsj1/live/hsja036145711f3.flv?exp=1797996318&sig=f54cb068a531c8c845b9a3371fff7084e671a07e4751089d8cb0f37ee1c87d53
+#EXTINF:-1 tvg-id="hsjac99b271f754" tvg-name="信大" tvg-logo="https://epg.112114.xyz/logo/%E4%BF%A1%E5%A4%A7.png" group-title="华视界台湾",信大
+https://tvbox.catvod.com/hsj1/live/hsjac99b271f754.flv?exp=1797996318&sig=3024e53779ccbe8c7792288f4c3220f7194f66d0f4e179ed3795115e5221b5bd
+#EXTINF:-1 tvg-id="hsj846ab0aad649" tvg-name="大立" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%AB%8B.png" group-title="华视界台湾",大立
+https://tvbox.catvod.com/hsj1/live/hsj846ab0aad649.flv?exp=1797996318&sig=60026ffb931f64ef0912a56fa899824fce9d7e9842f2915e37980909430f93ec
+#EXTINF:-1 tvg-id="hsj4d3595fd0c1a" tvg-name="达文西频道" tvg-logo="https://epg.112114.xyz/logo/%E8%BE%BE%E6%96%87%E8%A5%BF%E9%A2%91%E9%81%93.png" group-title="华视界台湾",达文西频道
+https://tvbox.catvod.com/hsj1/live/hsj4d3595fd0c1a.flv?exp=1797996318&sig=048d18f045aea0e372fa0c05d18a0f7cff77b2c78ba86a6e31aa84c0cd8bb7f1
+#EXTINF:-1 tvg-id="hsj514e60dbc4c1" tvg-name="Smart知识台" tvg-logo="https://epg.112114.xyz/logo/Smart%E7%9F%A5%E8%AF%86%E5%8F%B0.png" group-title="华视界台湾",Smart知识台
+https://tvbox.catvod.com/hsj1/live/hsj514e60dbc4c1.flv?exp=1797996318&sig=0fa51a89bcf2e8b8ba8a2063c1f941bf728f91e884127aa4287a6cdc739ea21a
+#EXTINF:-1 tvg-id="hsj3124aa752210" tvg-name="电影原聲台" tvg-logo="https://epg.112114.xyz/logo/%E7%94%B5%E5%BD%B1%E5%8E%9F%E8%81%B2%E5%8F%B0.png" group-title="华视界台湾",电影原聲台
+https://tvbox.catvod.com/hsj1/live/hsj3124aa752210.flv?exp=1797996318&sig=727a9893cc2ab93153799ab2d86efe2678eb5429fd11624f9b13494b963a9781
+#EXTINF:-1 tvg-id="hsje7e7ee4ff45e" tvg-name="客家电视台" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%A2%E5%AE%B6%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="华视界台湾",客家电视台
+https://tvbox.catvod.com/hsj1/live/hsje7e7ee4ff45e.flv?exp=1797996318&sig=d280108fc81b0a4719964379de766c9bd1910dc594490ea025dbffff3d6835c2
+#EXTINF:-1 tvg-id="hsj8bcc7b1b1b8e" tvg-name="原住民频道" tvg-logo="https://epg.112114.xyz/logo/%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%A2%91%E9%81%93.png" group-title="华视界台湾",原住民频道
+https://tvbox.catvod.com/hsj1/live/hsj8bcc7b1b1b8e.flv?exp=1797996318&sig=5334a75b80126697a363bda7615353de3ba319719d4f89f7a494d5164abcc9cf
+#EXTINF:-1 tvg-id="hsjce3dc6748eec" tvg-name="新唐人亞太台" tvg-logo="https://epg.112114.xyz/logo/%E6%96%B0%E5%94%90%E4%BA%BA%E4%BA%9E%E5%A4%AA%E5%8F%B0.png" group-title="华视界台湾",新唐人亞太台
+https://tvbox.catvod.com/hsj1/live/hsjce3dc6748eec.flv?exp=1797996318&sig=529bc9fcc66497a86f1060454cc8d21fe9f738dd036fd438df09abafc5e9ed3f
+#EXTINF:-1 tvg-id="hsjb0a45469595e" tvg-name="韩国娱乐台" tvg-logo="https://epg.112114.xyz/logo/%E9%9F%A9%E5%9B%BD%E5%A8%B1%E4%B9%90%E5%8F%B0.png" group-title="华视界台湾",韩国娱乐台
+https://tvbox.catvod.com/hsj1/live/hsjb0a45469595e.flv?exp=1797996318&sig=b79ef168e8220c548641b85c064e13ecb0f316431eb2dba5ec4d444f9b730439
+#EXTINF:-1 tvg-id="hsj2229347122a7" tvg-name="Channel [V]" tvg-logo="https://epg.112114.xyz/logo/Channel%20%5BV%5D.png" group-title="华视界台湾",Channel [V]
+https://tvbox.catvod.com/hsj1/live/hsj2229347122a7.flv?exp=1797996318&sig=10d79c5b6c232c8d4e0efc9f6290f15c7ac3e4892098f2ee2455528f55b4aa59
+#EXTINF:-1 tvg-id="hsje298676af2ce" tvg-name="古典音樂台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%A4%E5%85%B8%E9%9F%B3%E6%A8%82%E5%8F%B0.png" group-title="华视界台湾",古典音樂台
+https://tvbox.catvod.com/hsj1/live/hsje298676af2ce.flv?exp=1797996318&sig=b9a175699d252a1e1d52b1ada5dd996eddd39cbfcf5e0b3467e78f9740786ac9
+#EXTINF:-1 tvg-id="hsj3ef32ab7f1c2" tvg-name="MezzoLive" tvg-logo="https://epg.112114.xyz/logo/MezzoLive.png" group-title="华视界台湾",MezzoLive
+https://tvbox.catvod.com/hsj1/live/hsj3ef32ab7f1c2.flv?exp=1797996318&sig=18b974f81d54a41b2eab6da86a828684aed00d389e1f21aa7c6c6a304089d7b0
+#EXTINF:-1 tvg-id="hsj65e5319229be" tvg-name="猪哥亮歌厅秀" tvg-logo="https://epg.112114.xyz/logo/%E7%8C%AA%E5%93%A5%E4%BA%AE%E6%AD%8C%E5%8E%85%E7%A7%80.png" group-title="华视界台湾",猪哥亮歌厅秀
+https://tvbox.catvod.com/hsj1/live/hsj65e5319229be.flv?exp=1797996318&sig=f1968c828ed71ab0c5611eef5776959e34d3e4ff470126ca41d11c9154179841
+#EXTINF:-1 tvg-id="hsje332bc70646d" tvg-name="麥哲倫頻道" tvg-logo="https://epg.112114.xyz/logo/%E9%BA%A5%E5%93%B2%E5%80%AB%E9%A0%BB%E9%81%93.png" group-title="华视界台湾",麥哲倫頻道
+https://tvbox.catvod.com/hsj1/live/hsje332bc70646d.flv?exp=1797996318&sig=7c4653450ab9ebb92af302f8178c6fdd400ed371ce59e22ead9f672a82a42994
+#EXTINF:-1 tvg-id="hsj02f9e3d8f65d" tvg-name="幸福空间居家台" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B8%E7%A6%8F%E7%A9%BA%E9%97%B4%E5%B1%85%E5%AE%B6%E5%8F%B0.png" group-title="华视界台湾",幸福空间居家台
+https://tvbox.catvod.com/hsj1/live/hsj02f9e3d8f65d.flv?exp=1797996318&sig=2a2f638426760456037f7cba2025ce8a0bdadc375ce75f4e62013a41e72241d8
+#EXTINF:-1 tvg-id="hsj6d8a43b1beeb" tvg-name="空中英语教室" tvg-logo="https://epg.112114.xyz/logo/%E7%A9%BA%E4%B8%AD%E8%8B%B1%E8%AF%AD%E6%95%99%E5%AE%A4.png" group-title="华视界台湾",空中英语教室
+https://tvbox.catvod.com/hsj1/live/hsj6d8a43b1beeb.flv?exp=1797996318&sig=cc7bfbeba092db8800a48b7ae3224405755bd34f969a452100ca4ca8dd70a624
+#EXTINF:-1 tvg-id="hsj46809d9dd7a4" tvg-name="ELTV生活英语台" tvg-logo="https://epg.112114.xyz/logo/ELTV%E7%94%9F%E6%B4%BB%E8%8B%B1%E8%AF%AD%E5%8F%B0.png" group-title="华视界台湾",ELTV生活英语台
+https://tvbox.catvod.com/hsj1/live/hsj46809d9dd7a4.flv?exp=1797996318&sig=0a6e38da774815eead6abb93e4745319e9e8d03d5ba06edeca64aa539e958b89
+#EXTINF:-1 tvg-id="hsj3047aa9086fe" tvg-name="互动英语频道" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%92%E5%8A%A8%E8%8B%B1%E8%AF%AD%E9%A2%91%E9%81%93.png" group-title="华视界台湾",互动英语频道
+https://tvbox.catvod.com/hsj1/live/hsj3047aa9086fe.flv?exp=1797996318&sig=ed9863fb258bafe25b6e430a707cd61eb8eafde7513d7884537018fcb4f968c9
+#EXTINF:-1 tvg-id="hsj748c021e80da" tvg-name="BBC Earth" tvg-logo="https://epg.112114.xyz/logo/BBC%20Earth.png" group-title="华视界台湾",BBC Earth
+https://tvbox.catvod.com/hsj1/live/hsj748c021e80da.flv?exp=1797996318&sig=9d2c27e4713d547a846db9e81ee00ebd03c96f69fc6c61517c180f8f5851effc
+#EXTINF:-1 tvg-id="hsjd92025a4ab7f" tvg-name="BBC Lifestyle" tvg-logo="https://epg.112114.xyz/logo/BBC%20Lifestyle.png" group-title="华视界台湾",BBC Lifestyle
+https://tvbox.catvod.com/hsj1/live/hsjd92025a4ab7f.flv?exp=1797996318&sig=b2347852e11b4e40452521f7a98bdf3c3f7aab97b5f54fbb01c1afd0073e5fa0
+#EXTINF:-1 tvg-id="hsjcdba314e7c57" tvg-name="BBC News" tvg-logo="https://epg.112114.xyz/logo/BBC%20News.png" group-title="华视界台湾",BBC News
+https://tvbox.catvod.com/hsj1/live/hsjcdba314e7c57.flv?exp=1797996318&sig=4054bcb77d834c9b278328f1b2e6d777611b0afcda4113b9ae9af3fbf115e704
+#EXTINF:-1 tvg-id="hsj2a9da7e08de3" tvg-name="历史频道" tvg-logo="https://epg.112114.xyz/logo/%E5%8E%86%E5%8F%B2%E9%A2%91%E9%81%93.png" group-title="华视界台湾",历史频道
+https://tvbox.catvod.com/hsj1/live/hsj2a9da7e08de3.flv?exp=1797996318&sig=8f19f3515c0a2bd92811857c434f1f00aeab93605e2baed3325c6d3640f965ad
+#EXTINF:-1 tvg-id="hsj49fd29d581bf" tvg-name="HISTORY2" tvg-logo="https://epg.112114.xyz/logo/HISTORY2.png" group-title="华视界台湾",HISTORY2
+https://tvbox.catvod.com/hsj1/live/hsj49fd29d581bf.flv?exp=1797996318&sig=5ca3c393ec9d67a54e07600fbab830ff4667b2c836593fa2cff9c6eb74f0bdbb
+#EXTINF:-1 tvg-id="hsja3605436f91a" tvg-name="INULTRA" tvg-logo="https://epg.112114.xyz/logo/INULTRA.png" group-title="华视界台湾",INULTRA
+https://tvbox.catvod.com/hsj1/live/hsja3605436f91a.flv?exp=1797996318&sig=de9429123f59e45cbaa832c154dc762da0cdbbfb878a34a9290f9674e4744a6c
+#EXTINF:-1 tvg-id="hsj57dadc13c5f3" tvg-name="半島國際新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8A%E5%B3%B6%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="华视界台湾",半島國際新聞台
+https://tvbox.catvod.com/hsj1/live/hsj57dadc13c5f3.flv?exp=1797996318&sig=4c998d66d894931dfcf1e1937f37fa41084bf86d81f1590346799bfae0e907f4
+#EXTINF:-1 tvg-id="hsj5d5463b9db63" tvg-name="国家地理野生海外版" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E9%87%8E%E7%94%9F%E6%B5%B7%E5%A4%96%E7%89%88.png" group-title="华视界台湾",国家地理野生海外版
+https://tvbox.catvod.com/hsj1/live/hsj5d5463b9db63.flv?exp=1797996318&sig=1c6cf58728471e99fffb7da446dc985b06038e37c23a0f2fe3e1a3f1cc7bb13b
+#EXTINF:-1 tvg-id="hsjae61f2a428e0" tvg-name="动物星球" tvg-logo="https://epg.112114.xyz/logo/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="华视界台湾",动物星球
+https://tvbox.catvod.com/hsj1/live/hsjae61f2a428e0.flv?exp=1797996318&sig=5fe7b208d7648ed681b8f65277a5acfcbb2f82e06c5f7424674f0df64bb736b2
+#EXTINF:-1 tvg-id="hsj9ea12853e7de" tvg-name="探索频道" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E9%A2%91%E9%81%93.png" group-title="华视界台湾",探索频道
+https://tvbox.catvod.com/hsj1/live/hsj9ea12853e7de.flv?exp=1797996318&sig=be9b58e9a0a09060f9a14b95c122ba00fc6355c04b3dd73c0f854cc5a6c91126
+#EXTINF:-1 tvg-id="hsj574a4f63e3c1" tvg-name="探索动力" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E5%8A%A8%E5%8A%9B.png" group-title="华视界台湾",探索动力
+https://tvbox.catvod.com/hsj1/live/hsj574a4f63e3c1.flv?exp=1797996318&sig=b48dc18bd4b2822885aa8c69616d297703fbf39f1d643657591307bc257417cf
+#EXTINF:-1 tvg-id="hsje973e398dc47" tvg-name="探索科学" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="华视界台湾",探索科学
+https://tvbox.catvod.com/hsj1/live/hsje973e398dc47.flv?exp=1797996318&sig=15ef3f49ef0fa9d734d954fb0450e3f65cc7306ade8de647a21b0c37c2348c4d
+#EXTINF:-1 tvg-id="hsj763ecb91f9fc" tvg-name="探索亚洲" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2%E4%BA%9A%E6%B4%B2.png" group-title="华视界台湾",探索亚洲
+https://tvbox.catvod.com/hsj1/live/hsj763ecb91f9fc.flv?exp=1797996318&sig=0277d0c281514d691e4b655b808ffa994f4798b1c8325e15150610aa50bcc760
+#EXTINF:-1 tvg-id="hsj28e928440e9b" tvg-name="探索EVE" tvg-logo="https://epg.112114.xyz/logo/%E6%8E%A2%E7%B4%A2EVE.png" group-title="华视界台湾",探索EVE
+https://tvbox.catvod.com/hsj1/live/hsj28e928440e9b.flv?exp=1797996318&sig=4deec34a61c3110c16d7f165d0cd7a01c9ca8d3382dd0966ed81e4adeb84b580
+#EXTINF:-1 tvg-id="hsj2a1076f20d31" tvg-name="居家乐活频道" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%85%E5%AE%B6%E4%B9%90%E6%B4%BB%E9%A2%91%E9%81%93.png" group-title="华视界台湾",居家乐活频道
+https://tvbox.catvod.com/hsj1/live/hsj2a1076f20d31.flv?exp=1797996318&sig=da6517cee97a05a17a1f8a80a8d7771a0dae1e2c25609ff1c14aa44e2ab9f5ab
+#EXTINF:-1 tvg-id="hsj9dff0ab20d81" tvg-name="CI罪案偵查頻道" tvg-logo="https://epg.112114.xyz/logo/CI%E7%BD%AA%E6%A1%88%E5%81%B5%E6%9F%A5%E9%A0%BB%E9%81%93.png" group-title="华视界台湾",CI罪案偵查頻道
+https://tvbox.catvod.com/hsj1/live/hsj9dff0ab20d81.flv?exp=1797996318&sig=8f7cf3a26bb6f8c9b0d9968ed9532ace00dd1f667d4488c6878c9aaf730d5c06
+#EXTINF:-1 tvg-id="hsj87142d303ba0" tvg-name="亚洲美食频道" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E7%BE%8E%E9%A3%9F%E9%A2%91%E9%81%93.png" group-title="华视界台湾",亚洲美食频道
+https://tvbox.catvod.com/hsj1/live/hsj87142d303ba0.flv?exp=1797996318&sig=ef9b55a3e4f783e9b7340912f709ce4c152fb0a5f1985cef91911cb6d7d56710
+#EXTINF:-1 tvg-id="hsjd6c893dac961" tvg-name="CNEX频道" tvg-logo="https://epg.112114.xyz/logo/CNEX%E9%A2%91%E9%81%93.png" group-title="华视界台湾",CNEX频道
+https://tvbox.catvod.com/hsj1/live/hsjd6c893dac961.flv?exp=1797996318&sig=75e077f5ede3d4aa2610209ffe39b35756174de524f39cb2ac1bb38056e0a43d
+#EXTINF:-1 tvg-id="hsjef37b8a8cf47" tvg-name="人间卫视" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%BA%E9%97%B4%E5%8D%AB%E8%A7%86.png" group-title="华视界台湾",人间卫视
+https://tvbox.catvod.com/hsj1/live/hsjef37b8a8cf47.flv?exp=1797996318&sig=e23787c3561ff5b963470e50643adaa7050f5ced8796f1acc01ea7d71b5a685d
+#EXTINF:-1 tvg-id="hsj006d6557c82b" tvg-name="华藏卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%8E%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="华视界台湾",华藏卫视
+https://tvbox.catvod.com/hsj1/live/hsj006d6557c82b.flv?exp=1797996318&sig=3162972c56263e79fc1c37682378cec45471a292a4f1af30c64aa36310a2df32
+#EXTINF:-1 tvg-id="hsjb23c94f0384f" tvg-name="大爱一台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%88%B1%E4%B8%80%E5%8F%B0.png" group-title="华视界台湾",大爱一台
+https://tvbox.catvod.com/hsj1/live/hsjb23c94f0384f.flv?exp=1797996318&sig=b095a76723a8da2b43119edab81a3742f5be6df62be449704b2149705aeb97f8
+#EXTINF:-1 tvg-id="hsj4e9ab5fa439b" tvg-name="大爱二台" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A7%E7%88%B1%E4%BA%8C%E5%8F%B0.png" group-title="华视界台湾",大爱二台
+https://tvbox.catvod.com/hsj1/live/hsj4e9ab5fa439b.flv?exp=1797996318&sig=b310f5e6345e6498c8aaa2226e4d656f5a05b228c9f011cecb039ba8074dd9cd
+#EXTINF:-1 tvg-id="hsj71c4635bf903" tvg-name="生命电视台" tvg-logo="https://epg.112114.xyz/logo/%E7%94%9F%E5%91%BD%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="华视界台湾",生命电视台
+https://tvbox.catvod.com/hsj1/live/hsj71c4635bf903.flv?exp=1797996318&sig=a983c0ee88f17556536193704078a51df1a85357d0c9a92f8d05d70bf7c40310
+#EXTINF:-1 tvg-id="hsj0e3f53fc178c" tvg-name="唯心电视" tvg-logo="https://epg.112114.xyz/logo/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86.png" group-title="华视界台湾",唯心电视
+https://tvbox.catvod.com/hsj1/live/hsj0e3f53fc178c.flv?exp=1797996318&sig=6a3ef7d1a2e46cab0a76eab54706c7d3f0f17798d83e8c2fe593bfe6ad71fe72
+#EXTINF:-1 tvg-id="hsj2e231d0863e2" tvg-name="创世电视" tvg-logo="https://epg.112114.xyz/logo/%E5%88%9B%E4%B8%96%E7%94%B5%E8%A7%86.png" group-title="华视界台湾",创世电视
+https://tvbox.catvod.com/hsj1/live/hsj2e231d0863e2.flv?exp=1797996318&sig=52e9f18f1383a9ccf12341d650926725721d819bdc8dd1f1ac261276cbcbb532
+#EXTINF:-1 tvg-id="hsj42a476dfb8d9" tvg-name="好消息" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E6%B6%88%E6%81%AF.png" group-title="华视界台湾",好消息
+https://tvbox.catvod.com/hsj1/live/hsj42a476dfb8d9.flv?exp=1797996318&sig=21b8d3f43d5b820dcb343d7821796554781af903583b9344d956155bbedfe0d1
+#EXTINF:-1 tvg-id="hsj12d66afe23d8" tvg-name="好消息2" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E6%B6%88%E6%81%AF2.png" group-title="华视界台湾",好消息2
+https://tvbox.catvod.com/hsj1/live/hsj12d66afe23d8.flv?exp=1797996318&sig=94c31673e5cfa068ff3bef20d22ed0d41c9a851d5107100082d11edd4308bdaa
+#EXTINF:-1 tvg-id="hsjdcca150eb526" tvg-name="国会频道1" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%BD%E4%BC%9A%E9%A2%91%E9%81%931.png" group-title="华视界台湾",国会频道1
+https://tvbox.catvod.com/hsj1/live/hsjdcca150eb526.flv?exp=1797996318&sig=5ae7bc61254b59f61c348c43e73b777e78c9706fc84ddf41f9d48f2a07267f8d
+#EXTINF:-1 tvg-id="hsj7c844a8b4bb5" tvg-name="国会频道2" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%BD%E4%BC%9A%E9%A2%91%E9%81%932.png" group-title="华视界台湾",国会频道2
+https://tvbox.catvod.com/hsj1/live/hsj7c844a8b4bb5.flv?exp=1797996318&sig=f451c8f6d0c27d1c24537e6911aa3c4a9b6016124a9753cc42ab7c832544b4f0
