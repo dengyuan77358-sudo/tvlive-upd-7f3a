@@ -451,3 +451,321 @@ http://120.198.84.146:9901/tsfile/live/1061_1.m3u8
 http://120.198.84.146:9901/tsfile/live/1052_1.m3u8
 #EXTINF:-1 group-title="广东IPTV",四川卫视
 http://120.198.84.146:9901/tsfile/live/1049_1.m3u8
+#EXTINF:-1 group-title="超级直播",CCTV-1 综合
+https://tvbox.catvod.com/aliiptv/live/cctv1.m3u8?h=953e2fa164eb6ca12d8684c74902e80c&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-2 财经
+https://tvbox.catvod.com/aliiptv/live/cctv2.m3u8?h=22a99d810d80c2ed06bd490bbb717570&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-3 综艺
+https://tvbox.catvod.com/aliiptv/live/cctv3.m3u8?h=74784917aae3cd477e42475b1211c860&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-4 中文国际
+https://tvbox.catvod.com/aliiptv/live/cctv4.m3u8?h=90c92ac66d6ca3e642e5377d8c51ef6b&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-5 体育
+https://tvbox.catvod.com/aliiptv/live/cctv5.m3u8?h=1f17a8cbb06fbf371b0107a10ef47beb&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-6 电影
+https://tvbox.catvod.com/aliiptv/live/cctv6.m3u8?h=29700062fb53162f7632beba7cd3670b&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-7 国防军事
+https://tvbox.catvod.com/aliiptv/live/cctv7.m3u8?h=b25b6f8dc1eceafdfbebb3f0798805c9&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-8 电视剧
+https://tvbox.catvod.com/aliiptv/live/cctv8.m3u8?h=1e0e6c28ae54c62d025e7945f95c8989&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-9 纪录
+https://tvbox.catvod.com/aliiptv/live/cctv9.m3u8?h=a942edba84cd0af94a1a206837f89abb&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-10 科教
+https://tvbox.catvod.com/aliiptv/live/cctv10.m3u8?h=cd22cdda44ea7aa7d4b0fe0c1ccc5f76&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-11 戏曲
+https://tvbox.catvod.com/aliiptv/live/cctv11.m3u8?h=cc8bf5281cd3a79b35183cf25bf422f0&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-12 社会与法
+https://tvbox.catvod.com/aliiptv/live/cctv12.m3u8?h=b6bd1075de514045a9d86d9cfc5d67ec&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-13 新闻
+https://tvbox.catvod.com/aliiptv/live/cctv13.m3u8?h=f8bcadbdcb5291ef5ca8dfaa7b539ff6&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-14 少儿
+https://tvbox.catvod.com/aliiptv/live/cctv14.m3u8?h=eccc19da12887ee3c52c5bae582a45ed&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-15 音乐
+https://tvbox.catvod.com/aliiptv/live/cctv15.m3u8?h=17589196fa7c85c0dabf86929344bce7&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-16 奥林匹克
+https://tvbox.catvod.com/aliiptv/live/cctv16.m3u8?h=32f414fce453b68c5d2354e819bf422a&e=1797996089
+#EXTINF:-1 group-title="超级直播",CCTV-17 农业
+https://tvbox.catvod.com/aliiptv/live/cctv17.m3u8?h=404804848b7e5e752c6c206a5051bc04&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB 翡翠台
+https://tvbox.catvod.com/aliiptv/live/tvbjade.m3u8?h=27b1c93c09509f47d21fa422e47cbc47&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB 星河
+https://tvbox.catvod.com/aliiptv/live/tvbxh.m3u8?h=d29dd36921e949549783c35cfb60afdb&e=1797996089
+#EXTINF:-1 group-title="超级直播",新加坡8频道
+https://tvbox.catvod.com/aliiptv/live/channel8.m3u8?h=1257dee6f26a5c23b2988f2b0bf0eb83&e=1797996089
+#EXTINF:-1 group-title="超级直播",CHANNEL U
+https://tvbox.catvod.com/aliiptv/live/channelu.m3u8?h=0399460bc0dfe63963f3e34f158959a1&e=1797996089
+#EXTINF:-1 group-title="超级直播",新加坡亚洲新闻
+https://tvbox.catvod.com/aliiptv/live/channelnewsasia.m3u8?h=113fe34c1f5345b3b43a9fb198f62ef7&e=1797996089
+#EXTINF:-1 group-title="超级直播",浙江卫视
+https://tvbox.catvod.com/aliiptv/live/zjws.m3u8?h=6833f8734fb0b108b1afbe12bcc8e686&e=1797996089
+#EXTINF:-1 group-title="超级直播",Discovery 探索
+https://tvbox.catvod.com/aliiptv/live/discovery.m3u8?h=16cdc0a4c324b9ce08383a71fa6245b4&e=1797996089
+#EXTINF:-1 group-title="超级直播",湖南卫视
+https://tvbox.catvod.com/aliiptv/live/hunan.m3u8?h=8ae115898aa40c16daadfb62d23d8c02&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB Plus
+https://tvbox.catvod.com/aliiptv/live/tvbplus.m3u8?h=b4a8872dc8dbda7b8221ab55e657e5d6&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB明珠台
+https://tvbox.catvod.com/aliiptv/live/tvbpearl.m3u8?h=b73017692e23e1b18f0fcb35b2d2f66c&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB无线新闻
+https://tvbox.catvod.com/aliiptv/live/tvbnews.m3u8?h=66c877ceab33376c5544a6566a28c996&e=1797996089
+#EXTINF:-1 group-title="超级直播",Viu TV
+https://tvbox.catvod.com/aliiptv/live/viutv.m3u8?h=85d9055e4f329235f05eba4ea678c7c1&e=1797996089
+#EXTINF:-1 group-title="超级直播",ViuTV six
+https://tvbox.catvod.com/aliiptv/live/viutvsix.m3u8?h=ea916a13e80e85e71756b3aa025c9ca7&e=1797996089
+#EXTINF:-1 group-title="超级直播",港台电视31
+https://tvbox.catvod.com/aliiptv/live/rthktv31.m3u8?h=ca898e77286059054d6fdd51c950a2b7&e=1797996089
+#EXTINF:-1 group-title="超级直播",港台电视32
+https://tvbox.catvod.com/aliiptv/live/rthktv32.m3u8?h=087b96d11e480c85c295252e647bf093&e=1797996089
+#EXTINF:-1 group-title="超级直播",江苏卫视
+https://tvbox.catvod.com/aliiptv/live/jiangsu.m3u8?h=418053911a81d9f3a6a93c37ce76332b&e=1797996089
+#EXTINF:-1 group-title="超级直播",东方卫视
+https://tvbox.catvod.com/aliiptv/live/dfws.m3u8?h=e6f6164095439cafd5fc6718b8f23adb&e=1797996089
+#EXTINF:-1 group-title="超级直播",CHC影迷电影
+https://tvbox.catvod.com/aliiptv/live/chchd.m3u8?h=059f41cce0166ebdb69f0047aad94032&e=1797996089
+#EXTINF:-1 group-title="超级直播",CHC动作电影
+https://tvbox.catvod.com/aliiptv/live/chcdzdy.m3u8?h=6a76b96f35846088f13645bcdf3dd351&e=1797996089
+#EXTINF:-1 group-title="超级直播",CHC家庭影院
+https://tvbox.catvod.com/aliiptv/live/chcjtyy.m3u8?h=52983561fcb44d6f9578bab09b05b405&e=1797996089
+#EXTINF:-1 group-title="超级直播",凤凰卫视资讯台
+https://tvbox.catvod.com/aliiptv/live/hdphxinfonews.m3u8?h=8eff4d103a9ed79f8aedebe8afba1c4a&e=1797996089
+#EXTINF:-1 group-title="超级直播",凤凰卫视香港台
+https://tvbox.catvod.com/aliiptv/live/fhwsxgt.m3u8?h=1126feff97bca1e29cd93320457cfcfa&e=1797996089
+#EXTINF:-1 group-title="超级直播",美亞電影台
+https://tvbox.catvod.com/aliiptv/live/mydyt.m3u8?h=0858271efc158b705f31ffb2017ea364&e=1797996089
+#EXTINF:-1 group-title="超级直播",天映經典
+https://tvbox.catvod.com/aliiptv/live/tyjd.m3u8?h=e6a9a458e84d89e7c9b72a46996762b9&e=1797996089
+#EXTINF:-1 group-title="超级直播",HBO HD
+https://tvbox.catvod.com/aliiptv/live/hbohd.m3u8?h=4de3146e1acf6bb6199fa7027c2624ce&e=1797996089
+#EXTINF:-1 group-title="超级直播",HBO 家庭影院
+https://tvbox.catvod.com/aliiptv/live/hbojtyy.m3u8?h=1b9395bb8552ddff93058a0c98ad08d9&e=1797996089
+#EXTINF:-1 group-title="超级直播",HBO 强档影院
+https://tvbox.catvod.com/aliiptv/live/hboqdyy.m3u8?h=251f353d7f839846d1e5845bfdf72816&e=1797996089
+#EXTINF:-1 group-title="超级直播",HBO 原创影院
+https://tvbox.catvod.com/aliiptv/live/hbocyyy.m3u8?h=ca3ec2a4d03388d16be2ad4a6616dde9&e=1797996089
+#EXTINF:-1 group-title="超级直播",天映频道
+https://tvbox.catvod.com/aliiptv/live/typd.m3u8?h=5743c4943bbf5c0368e77167dabee66f&e=1797996089
+#EXTINF:-1 group-title="超级直播",私人影院
+https://tvbox.catvod.com/aliiptv/live/sryy.m3u8?h=c3828d7137d168a08497413682edc9bf&e=1797996089
+#EXTINF:-1 group-title="超级直播",東森洋片
+https://tvbox.catvod.com/aliiptv/live/dsyp.m3u8?h=01976da03f7b60032fe4c277c08c3cc5&e=1797996089
+#EXTINF:-1 group-title="超级直播",東森戲劇
+https://tvbox.catvod.com/aliiptv/live/dsxj.m3u8?h=c242c764bed131d5924f8fe2847d0948&e=1797996089
+#EXTINF:-1 group-title="超级直播",東森综合
+https://tvbox.catvod.com/aliiptv/live/dszh.m3u8?h=0eacf050e2fea7a185ce345d0b6c0dab&e=1797996089
+#EXTINF:-1 group-title="超级直播",東森幼幼
+https://tvbox.catvod.com/aliiptv/live/dsyy.m3u8?h=59c9138bd7ff80418b3e42d45d5003ef&e=1797996089
+#EXTINF:-1 group-title="超级直播",HBO
+https://tvbox.catvod.com/aliiptv/live/hbotw.m3u8?h=fa62e3307955ced34df69bf0c11a5e12&e=1797996089
+#EXTINF:-1 group-title="超级直播",纬来体育
+https://tvbox.catvod.com/aliiptv/live/wlty.m3u8?h=0c6322e659cf2c78e6ac1294a48baf6a&e=1797996089
+#EXTINF:-1 group-title="超级直播",動物星球
+https://tvbox.catvod.com/aliiptv/live/dwxq.m3u8?h=94a08249e79441222f827afe409a2589&e=1797996089
+#EXTINF:-1 group-title="超级直播",龍翔時代
+https://tvbox.catvod.com/aliiptv/live/lxsd.m3u8?h=eda7fcc6788e40ab92b98fe97f0caeac&e=1797996089
+#EXTINF:-1 group-title="超级直播",好莱坞电影
+https://tvbox.catvod.com/aliiptv/live/hlwdy.m3u8?h=957902fcf7b3704dc2cf789ed0a1c4bb&e=1797996089
+#EXTINF:-1 group-title="超级直播",CN 卡通
+https://tvbox.catvod.com/aliiptv/live/cnkt.m3u8?h=3d28bd504f295831c28bc42f9c784f34&e=1797996089
+#EXTINF:-1 group-title="超级直播",ROCK 动作电影
+https://tvbox.catvod.com/aliiptv/live/corkaction.m3u8?h=2294f7d7ad579457114555db8eae4316&e=1797996089
+#EXTINF:-1 group-title="超级直播",CINEMAX
+https://tvbox.catvod.com/aliiptv/live/cinemax.m3u8?h=21355d72004a2ec6725a4925c0127cad&e=1797996089
+#EXTINF:-1 group-title="超级直播",緯來電影台
+https://tvbox.catvod.com/aliiptv/live/wldy.m3u8?h=9063552d7277f67506e6c1edee2b7120&e=1797996089
+#EXTINF:-1 group-title="超级直播",BBC Lifestyle
+https://tvbox.catvod.com/aliiptv/live/bbclifestyle.m3u8?h=e69c9f309db7e3fad9118812948c4a17&e=1797996089
+#EXTINF:-1 group-title="超级直播",CatchPlay 电影台
+https://tvbox.catvod.com/aliiptv/live/catchplay.m3u8?h=9ba2e1a87abf8d723258767d9ab53f22&e=1797996089
+#EXTINF:-1 group-title="超级直播",MOMO 亲子台
+https://tvbox.catvod.com/aliiptv/live/momomod.m3u8?h=b2f7707a2f7a7b16d48c451216d1dfd2&e=1797996089
+#EXTINF:-1 group-title="超级直播",澳门澳视
+https://tvbox.catvod.com/aliiptv/live/amas.m3u8?h=47076748aabf4082ac38a857064bdeab&e=1797996089
+#EXTINF:-1 group-title="超级直播",莲花卫视
+https://tvbox.catvod.com/aliiptv/live/lotustv.m3u8?h=8c48fb690001f62a81bf17dc007078da&e=1797996089
+#EXTINF:-1 group-title="超级直播",澳门 Macau
+https://tvbox.catvod.com/aliiptv/live/ammacau.m3u8?h=5c8032d59101165995dd5b20ce3eb77c&e=1797996089
+#EXTINF:-1 group-title="超级直播",NOW 新闻台
+https://tvbox.catvod.com/aliiptv/live/nownews.m3u8?h=ec0fc9645563bcf10191f03af161c7f5&e=1797996089
+#EXTINF:-1 group-title="超级直播",广东珠江
+https://tvbox.catvod.com/aliiptv/live/gdzj.m3u8?h=9ceeb9ff5b9a329a00cc6f3e254b9da8&e=1797996089
+#EXTINF:-1 group-title="超级直播",广东体育
+https://tvbox.catvod.com/aliiptv/live/gdty.m3u8?h=773a2620c9fe16a7ca2738cb218c2c88&e=1797996089
+#EXTINF:-1 group-title="超级直播",金鹰卡通
+https://tvbox.catvod.com/aliiptv/live/jykt.m3u8?h=66765baf0f2c774defedb4c70731022b&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVN
+https://tvbox.catvod.com/aliiptv/live/tvn.m3u8?h=54948eeb526754000db04546c8cdfe7a&e=1797996089
+#EXTINF:-1 group-title="超级直播",美亚电影HD
+https://tvbox.catvod.com/aliiptv/live/mydyhd.m3u8?h=67b668695099a47fc8c17913036478b1&e=1797996089
+#EXTINF:-1 group-title="超级直播",龍華電影
+https://tvbox.catvod.com/aliiptv/live/lhdy.m3u8?h=04c0afc98c7413b264345270452b3b10&e=1797996089
+#EXTINF:-1 group-title="超级直播",HOY TV
+https://tvbox.catvod.com/aliiptv/live/hoy77.m3u8?h=2e49b38d29b12c239400b996e099d25a&e=1797996089
+#EXTINF:-1 group-title="超级直播",HOY 资讯台
+https://tvbox.catvod.com/aliiptv/live/hoy78.m3u8?h=d437df3a4f8d41cab4f192ccdc3ea263&e=1797996089
+#EXTINF:-1 group-title="超级直播",HOY 财经台
+https://tvbox.catvod.com/aliiptv/live/hoy76.m3u8?h=e0739c0f94cc7867d4135fceb3bdc87e&e=1797996089
+#EXTINF:-1 group-title="超级直播",风云音乐
+https://tvbox.catvod.com/aliiptv/live/fyyy.m3u8?h=9189ab4f56055cc7566db6f382acc7ac&e=1797996089
+#EXTINF:-1 group-title="超级直播",风云足球
+https://tvbox.catvod.com/aliiptv/live/fyzq.m3u8?h=473988106ad42138dc7cbc2918b28f74&e=1797996089
+#EXTINF:-1 group-title="超级直播",央视台球
+https://tvbox.catvod.com/aliiptv/live/ystq.m3u8?h=98ba1e527b1b2be9a9cd93379f8c803b&e=1797996089
+#EXTINF:-1 group-title="超级直播",高尔夫网球
+https://tvbox.catvod.com/aliiptv/live/gefwq.m3u8?h=8136be7f4c0f23b04e6e551370840e70&e=1797996089
+#EXTINF:-1 group-title="超级直播",KIX HD
+https://tvbox.catvod.com/aliiptv/live/kix.m3u8?h=6c611cb7c5434d4edf0741af053cfa6c&e=1797996089
+#EXTINF:-1 group-title="超级直播",POPC
+https://tvbox.catvod.com/aliiptv/live/popc.m3u8?h=06f990c16e0dfb0511dcd912e016ed81&e=1797996089
+#EXTINF:-1 group-title="超级直播",Trill 恐怖台
+https://tvbox.catvod.com/aliiptv/live/trill.m3u8?h=bb2ca45d06645823bf1e88877c29dae2&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB 功夫台
+https://tvbox.catvod.com/aliiptv/live/tvbgft.m3u8?h=9119efe6dd3e5c30ab8eabd7a9d9d1f4&e=1797996089
+#EXTINF:-1 group-title="超级直播",龙华戏剧
+https://tvbox.catvod.com/aliiptv/live/lhxj.m3u8?h=59efd8373593dd43f71d4d698c73478c&e=1797996089
+#EXTINF:-1 group-title="超级直播",龙华卡通
+https://tvbox.catvod.com/aliiptv/live/lhkt.m3u8?h=51fca585830b2a0cacffb3b5cbfa7884&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB 18台
+https://tvbox.catvod.com/aliiptv/live/tvb18.m3u8?h=0c00cbe2b8131a85b4808991234a6197&e=1797996089
+#EXTINF:-1 group-title="超级直播",TVB黄金台
+https://tvbox.catvod.com/aliiptv/live/tvbsuper.m3u8?h=221e06a1c7b3935acd58408e6ea4e295&e=1797996089
+#EXTINF:-1 group-title="超级直播",卫视电影台
+https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=1f563162c1fcb5bbd187196fad59a893&e=1797996089
+#EXTINF:-1 group-title="华视界港澳",翡翠台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj04a5f177080d.m3u8?exp=1797996116&sig=e243f59716f94683b0e6ba1dc22fa70e056c76ba4d0f6a82a288b5bcb1a3f24f
+#EXTINF:-1 group-title="华视界港澳",明珠台
+https://tvbox.catvod.com/hsj2/live/hsj272321205f40.m3u8?exp=1797996116&sig=04bdf96d5ace713bc0f94d95e696f39d603828f8e1162ef96a934b3798218609
+#EXTINF:-1 group-title="华视界港澳",VIU TV(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjbfd98ef0c719.m3u8?exp=1797996116&sig=3a855cef6d0e436913c2dff5c6baaa1b30efdaa853c0635a4402ac8ac33b34f1
+#EXTINF:-1 group-title="华视界港澳",RHK 31
+https://tvbox.catvod.com/hsj2/live/hsjabb1e469a7f3.m3u8?exp=1797996116&sig=0a05c2808a6176a8b5c0e6b6dafaba37be9269861c3c89cb76b4085e35102f60
+#EXTINF:-1 group-title="华视界港澳",RHK 32
+https://tvbox.catvod.com/hsj2/live/hsj17b9a5e3a13b.m3u8?exp=1797996116&sig=a0843086828fd2b42cb36347f7e3abd826da3a763b916e9a4c8b2e9731fa5687
+#EXTINF:-1 group-title="华视界港澳",ViuTV six(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj83baecce419b.m3u8?exp=1797996116&sig=90b3a5767bf1fd4d9e631a390596029cb46e05b995cc83dca4b54063f6c418a4
+#EXTINF:-1 group-title="华视界港澳",TVB PLUS(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsja0f23670c8a4.m3u8?exp=1797996116&sig=d3e6f43f2f5c8e780fd55eea44b84dc55756d3664e54c3b94385e39dd8062f06
+#EXTINF:-1 group-title="华视界港澳",HOY TV76
+https://tvbox.catvod.com/hsj2/live/hsjbd360b32b4ab.m3u8?exp=1797996116&sig=00ac214f1a6ef90f09ef1063bae3ecad59f48635ad61b6248034e9512f36496e
+#EXTINF:-1 group-title="华视界港澳",HOY TV77(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj5aa3997ad699.m3u8?exp=1797996116&sig=a3f55039621150ac9036b8b2711dca8f433c3c9e90a74348e81dab97cb59bc6f
+#EXTINF:-1 group-title="华视界港澳",HOY TV78(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjc30a31816a58.m3u8?exp=1797996116&sig=1c00cc058b1fee16b27e7febed9150343fa315cc915a3f29e22a3798255fe80a
+#EXTINF:-1 group-title="华视界港澳",澳門蓮花HD
+https://tvbox.catvod.com/hsj2/live/hsj43eb76d60297.m3u8?exp=1797996116&sig=d3f99e486e499a38b3decc4d841db44bd7052a040360bd6bdd34d50d542cc9dd
+#EXTINF:-1 group-title="华视界港澳",澳視澳門HD
+https://tvbox.catvod.com/hsj2/live/hsj3ec437ca722b.m3u8?exp=1797996116&sig=94c12de011cbb10b9479da79b1653f9723389a1c8a3aa9167b6e1ae1d3b2048d
+#EXTINF:-1 group-title="华视界港澳",澳視葡文HD
+https://tvbox.catvod.com/hsj2/live/hsj55351782b279.m3u8?exp=1797996116&sig=7fc61344227babc9243d23e075ab93312b409d5eaa8e4c75da56ee78dce6b02e
+#EXTINF:-1 group-title="华视界港澳",澳門體育HD
+https://tvbox.catvod.com/hsj2/live/hsj3388cdce540d.m3u8?exp=1797996116&sig=cc1edbe96726ffcccb30e0a5c2a8d6b3133ca8aa06a7bbd72fcf27e51f4a2cb6
+#EXTINF:-1 group-title="华视界港澳",澳門資訊HD
+https://tvbox.catvod.com/hsj2/live/hsj960e75c5480e.m3u8?exp=1797996116&sig=7d42f4db4871101f61487135f1fce0b40572b9635cf1a920a0b1122d245a8281
+#EXTINF:-1 group-title="华视界港澳",澳門綜藝HD
+https://tvbox.catvod.com/hsj2/live/hsj1e69207b388c.m3u8?exp=1797996116&sig=849e209c100b2f4e2ec9aa067a666d32cb8b3ef3c00e686aaef44d3fa68c924c
+#EXTINF:-1 group-title="华视界港澳",澳門-Macau
+https://tvbox.catvod.com/hsj2/live/hsje83eb9eab56a.m3u8?exp=1797996116&sig=0b2b1d86d25efc69ad717fc80abc4ff221bcc224412afaae5b25b7fdcede731d
+#EXTINF:-1 group-title="华视界港澳",翡翠台(澳洲時區)
+https://tvbox.catvod.com/hsj2/live/hsjec54082c43db.m3u8?exp=1797996116&sig=d61b0a178c97c0aa31166c8d4cc7b015ca4eb79d1d3b375fe07cf065aa9e54d9
+#EXTINF:-1 group-title="华视界港澳",翡翠台(英國時區)
+https://tvbox.catvod.com/hsj2/live/hsjc33f519c21b3.m3u8?exp=1797996116&sig=bd333f8e23a54fb3a4c7d971410cdc73bd61d1ff0e5840fbbb4c6f2100784434
+#EXTINF:-1 group-title="华视界港澳",TVB 生活台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj905b3a5902e3.m3u8?exp=1797996116&sig=ac7fb2de2739b66dd29397e1c23044b4b919dd8f623221fdc198b463dff38c80
+#EXTINF:-1 group-title="华视界港澳",TVB 功夫台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjd0d0c705c9f5.m3u8?exp=1797996116&sig=5782727c2d7076eed6b0d60ed5f27df382f375dfa192cd25e2b5b68dcfdbfd8c
+#EXTINF:-1 group-title="华视界港澳",TVB 星河台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjfaf47f204664.m3u8?exp=1797996116&sig=dc3dae2335dc6cd0aeafc986d8476b64b945e39992fc93ec9e81b8a211cbbcce
+#EXTINF:-1 group-title="华视界港澳",TVB 18 台
+https://tvbox.catvod.com/hsj2/live/hsj48d596bb253f.m3u8?exp=1797996116&sig=156153adae070d4ce25c377a22f4722d29b930d614225ed83fa092f99e967c8e
+#EXTINF:-1 group-title="华视界港澳",有線 18 台
+https://tvbox.catvod.com/hsj2/live/hsj1e2994823367.m3u8?exp=1797996116&sig=aa8e2035195fdc8c2f494c4c4a508fb144d17ca1a3b02142135716a88d753c94
+#EXTINF:-1 group-title="华视界港澳",TVB 88 台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj4fcdd4f7c697.m3u8?exp=1797996116&sig=2d7da344f26cc45641e6a3a39351f49b101cfeae1d0ebe952d97aec0da22886f
+#EXTINF:-1 group-title="华视界港澳",Popc
+https://tvbox.catvod.com/hsj2/live/hsj1f974b7764c0.m3u8?exp=1797996116&sig=baf3de34df9c1f0c74a2900a6e7e1a52fe8ea58c2d27466f14ea764e2b7d456f
+#EXTINF:-1 group-title="华视界港澳",無線新聞台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj1a668a390299.m3u8?exp=1797996116&sig=a0fabf383be17eb24d7f30a51640eda9be7a8089914092c1b16b63c0734f1bb7
+#EXTINF:-1 group-title="华视界港澳",NOW 新聞台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjd675b9a1cf2d.m3u8?exp=1797996116&sig=f356f68176de35c2fef8f8c7090f4f8bf732634e087335d8583676e06432f15b
+#EXTINF:-1 group-title="华视界港澳",NOW 直播台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsja53f3e163b08.m3u8?exp=1797996116&sig=15d45f893d48e88144dbb47fbafc4239452390e0e6abacf9eb67f060d548f459
+#EXTINF:-1 group-title="华视界港澳",NOW 財經台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjdc4452294381.m3u8?exp=1797996116&sig=bd001b60c9517ad915deee9901ea59a2e4de30cba1ae2cc3eb6cf7deed80a035
+#EXTINF:-1 group-title="华视界港澳",Now 爆谷台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsja169f9272fc7.m3u8?exp=1797996116&sig=cd385b22cd1a28d4bb906f7adde3cfd0b5ba132d6fe244d1e24f769e709b3d47
+#EXTINF:-1 group-title="华视界港澳",Now 星影台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjf93e595b4e6a.m3u8?exp=1797996116&sig=3a910fb5edf159aba266662629d231d489e4931aaad7ebe4cfefeba36daabf7f
+#EXTINF:-1 group-title="华视界港澳",Now 華劇台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj259b86683bcc.m3u8?exp=1797996116&sig=ed569a9ea6e081170b9146dbe69ceadda8ee3749ac2903cd70b41e8de44ce84b
+#EXTINF:-1 group-title="华视界港澳",MOVIE MOVIE(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj35e677850bac.m3u8?exp=1797996116&sig=b01a5301a078b9bebbeca4303eeb2517cea6f14fbed1aaf96d8857a0e7175567
+#EXTINF:-1 group-title="华视界港澳",Now Golf 2(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj495f44e6de4b.m3u8?exp=1797996116&sig=f07672d3f48ca5a9291e5b1e3996ac2ce73efe5604989d49723c248f1c413212
+#EXTINF:-1 group-title="华视界港澳",Now Golf 3(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj0308f8d2d5f9.m3u8?exp=1797996116&sig=04637e071f8bc0abe3326b078051ae18f279d403e784f302971994cb47e4d0c4
+#EXTINF:-1 group-title="华视界港澳",NOW  Prime(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj93872c5b000d.m3u8?exp=1797996116&sig=38de726030e52457a16f3548722ea260689ee2ce53d608bac887b7f288ad2042
+#EXTINF:-1 group-title="华视界港澳",NOW 英超 621(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj95d2b654b56f.m3u8?exp=1797996116&sig=4d17d70d824214da61b3d2bdcea6d7da97dcfa7e9314340b7cd9734ef9c26f44
+#EXTINF:-1 group-title="华视界港澳",NOW sports 1(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjeb5d1ce0052c.m3u8?exp=1797996116&sig=44cf2a624882d8b891b027ef2e282e2f06f08152cd1444552f0c2701ba5f294e
+#EXTINF:-1 group-title="华视界港澳",NOW sports 2(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj916d232f8bd1.m3u8?exp=1797996116&sig=f5c952ecd7bac5fd2b1f410f0f39a3c7dfa7a073791ccef01100a38754f90287
+#EXTINF:-1 group-title="华视界港澳",NOW sports 3(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj5d527cd7bd3d.m3u8?exp=1797996116&sig=8eaa6b8a8d8c051cb363601e029909f8bec73a4eabcab4580afc2657d925e339
+#EXTINF:-1 group-title="华视界港澳",NOW sports 4(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj3d08aa4dcf82.m3u8?exp=1797996116&sig=23e105380bc99cebef7e6a7b6f7841708c2b2ca7b1a5ba4a7925096832fde732
+#EXTINF:-1 group-title="华视界港澳",NOW sports 5(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj35417805dc75.m3u8?exp=1797996116&sig=ea9b887a435a01bf74d6fb8d8197974832d72f86442352fd49eb11ca9f38a998
+#EXTINF:-1 group-title="华视界港澳",NOW sports 6(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj581039d3e45e.m3u8?exp=1797996116&sig=fd0ea7675e2c7df5b94a3ede22b13965d428d5f768b9fd840a0c32fbb9c9cc7f
+#EXTINF:-1 group-title="华视界港澳",NOW sports 7(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjdf21c0f1510d.m3u8?exp=1797996116&sig=09ba7154fa353270bfdb70419d429e6d1e350646adea523700a4da476f0c6aa2
+#EXTINF:-1 group-title="华视界港澳",Now Sports Plus(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj222e9f977f34.m3u8?exp=1797996116&sig=08f55277284b44e908101c1f5318d221ab8844e3a895ebe9d14c77244852cd4f
+#EXTINF:-1 group-title="华视界港澳",千禧經典台
+https://tvbox.catvod.com/hsj2/live/hsjeb86cb709453.m3u8?exp=1797996116&sig=f92e88251b613faa9a35233709ba8ffdffff1f1db7c96ca2411f5f63248b2b70
+#EXTINF:-1 group-title="华视界港澳",TVB 兒童台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj7ff326f8ab75.m3u8?exp=1797996116&sig=44b4c695bc237b3e80cf2a600d61711123adeaacfcd1558b05cbca8cb7694b2a
+#EXTINF:-1 group-title="华视界港澳",黃金華語劇(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjdb856fc2dd62.m3u8?exp=1797996116&sig=5a79352fe6f250cbee8fd201e1ebf8194aad3eef925a2468959f88a78d8d3194
+#EXTINF:-1 group-title="华视界港澳",TVB 華語劇(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj65633a88424b.m3u8?exp=1797996116&sig=a730711ea0dc210cc7e1bfff38d2522a673460708541090a7d8a0140714277cb
+#EXTINF:-1 group-title="华视界港澳",TVB 戲曲台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjb5b5ade3a19c.m3u8?exp=1797996116&sig=e60ef4f73723ddb9598d09958e9c52ddbfbc03c473fc06c550b3b2d9ee5be7b6
+#EXTINF:-1 group-title="华视界港澳",TVB 亞洲劇(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj357efef9553e.m3u8?exp=1797996116&sig=cb1255863403097d69115bdb0853dc721d80d3ab117daa6cd317de936af99219
+#EXTINF:-1 group-title="华视界港澳",TVB 粵語台
+https://tvbox.catvod.com/hsj2/live/hsj595ae23e4998.m3u8?exp=1797996116&sig=8bea6094230001e2b62a9a3c26c7c6842f63bab52b367c63412a0803c2331b0f
+#EXTINF:-1 group-title="华视界港澳",TVB    EYT
+https://tvbox.catvod.com/hsj2/live/hsja20fc131f6a6.m3u8?exp=1797996116&sig=bc3e089a66b7abb9f7cc437c9cd41239afe9329c2a5995294222e00a96a25399
+#EXTINF:-1 group-title="华视界港澳",TVB 獎門人
+https://tvbox.catvod.com/hsj2/live/hsjb39fb3843ac9.m3u8?exp=1797996116&sig=20eb955da55ae8c2fb00e1cc3a60a7abae19d05f5a55745717ef17256ccc171e
+#EXTINF:-1 group-title="华视界港澳",TVB 識食台
+https://tvbox.catvod.com/hsj2/live/hsjacf45b891f40.m3u8?exp=1797996116&sig=c1981dac3cb956d29ca1b3d3692c92ac80206a9cbc132adf4625ac5f835df6b5
+#EXTINF:-1 group-title="华视界港澳",TVB 識嘆台
+https://tvbox.catvod.com/hsj2/live/hsj767b6d401e12.m3u8?exp=1797996116&sig=942e8e9353b10dba3e066aa95e0ddbbadccbf29f526356202fbfb5925331af36
+#EXTINF:-1 group-title="华视界港澳",TVB 音樂台
+https://tvbox.catvod.com/hsj2/live/hsj6e7c9ca21ba4.m3u8?exp=1797996116&sig=dd663e4505525702b1e057dbcd770944962c6c9d233ac55c3287efd53d95be75
+#EXTINF:-1 group-title="华视界港澳",TVB 金曲台
+https://tvbox.catvod.com/hsj2/live/hsj8d07b3764574.m3u8?exp=1797996116&sig=3c213a00e73ea741eb4a8ba5896048bf0eae4af0616eabecb65a7ef1c31e3dda
+#EXTINF:-1 group-title="华视界港澳",TVB 煲劇台
+https://tvbox.catvod.com/hsj2/live/hsja0aeaf05cf21.m3u8?exp=1797996116&sig=599e005a664516b776003e1e6592e01502ff16df183b97ae5c4184f694658211
+#EXTINF:-1 group-title="华视界港澳",TVB 劇場台
+https://tvbox.catvod.com/hsj2/live/hsjf39b79669886.m3u8?exp=1797996116&sig=65d5174b459235500925ebfd6eb76f77f683a0d6e4cc2ff403aae18d0676d2a4
+#EXTINF:-1 group-title="华视界港澳",TVB 話當年
+https://tvbox.catvod.com/hsj2/live/hsj05c3e3b8cb5d.m3u8?exp=1797996116&sig=3296459d07cffbabe733cacfd8bca352317acb8b65256ac329dc17a858deff2b
+#EXTINF:-1 group-title="华视界港澳",TVB 體育台
+https://tvbox.catvod.com/hsj2/live/hsjd81a75cea55c.m3u8?exp=1797996116&sig=f6095f2bbff8b7b3f2ef26201df36dcae17710a00888b0a9194b37b9ab6a98a5
+#EXTINF:-1 group-title="华视界港澳",黃金翡翠台
+https://tvbox.catvod.com/hsj2/live/hsj9c05015926df.m3u8?exp=1797996116&sig=403fa5ba244643cbfc04ba78d03354e2eaf0d8e31b5fd7a4bcdc3bacb6d147d8
+#EXTINF:-1 group-title="华视界港澳",鳳凰中文台
+https://tvbox.catvod.com/hsj2/live/hsjca64567094d2.m3u8?exp=1797996116&sig=4a36eeef27946888b982409041609568c6cc818864c842c37c2a9d9811a78c51
+#EXTINF:-1 group-title="华视界港澳",鳳凰香港台
+https://tvbox.catvod.com/hsj2/live/hsj29cc736a0b9d.m3u8?exp=1797996116&sig=9e8b2e527cf6ec07d8799ef25d59195a37d3e19ff9416a5b035a55de480d4b06
+#EXTINF:-1 group-title="华视界港澳",鳳凰資訊台
+https://tvbox.catvod.com/hsj2/live/hsj77519904693c.m3u8?exp=1797996116&sig=bd88de3fec442b0f3ad65970774c43938676b84122c87c9859c0f0d3f4d53bbd
+#EXTINF:-1 group-title="华视界港澳",TVB娛樂新聞
+https://tvbox.catvod.com/hsj2/live/hsja17328477b36.m3u8?exp=1797996116&sig=bfea008d6cb9451c1a11e05731d4b7853302f5e0e48a0ea7f04ab34f28aa5772
+#EXTINF:-1 group-title="华视界港澳",美亞電影台(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsj471f7b3404a2.m3u8?exp=1797996116&sig=d9cd117cd978ff5bd05ff75618b83be5143ec9679f3efb107ae8e443b80e2c68
+#EXTINF:-1 group-title="华视界港澳",天映經典頻道(多音轨)
+https://tvbox.catvod.com/hsj2/live/hsjef39a9e82b0c.m3u8?exp=1797996116&sig=cc8da47af6fc866c5208100d1a604d4b7163df2ce4114e6f8d6c843c45a90a68
