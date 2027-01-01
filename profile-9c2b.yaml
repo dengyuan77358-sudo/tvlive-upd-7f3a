@@ -1,0 +1,672 @@
+mode: rule
+log-level: error
+ipv6: false
+dns:
+  enable: true
+  prefer-h3: false
+  listen: 0.0.0.0:5350
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: rule
+  fake-ip-filter:
+  - DOMAIN-SUFFIX,lan,real-ip
+  - DOMAIN-SUFFIX,local,real-ip
+  - DOMAIN,localhost.ptlogin2.qq.com,real-ip
+  - DOMAIN-SUFFIX,msftconnecttest.com,real-ip
+  - DOMAIN-SUFFIX,msftncsi.com,real-ip
+  - DOMAIN-SUFFIX,xboxservices.com,real-ip
+  - DOMAIN-SUFFIX,xboxlive.com,real-ip
+  - DOMAIN-SUFFIX,gamepass.com,real-ip
+  - DOMAIN,alt1-mtalk.google.com,real-ip
+  - DOMAIN,alt2-mtalk.google.com,real-ip
+  - DOMAIN,alt3-mtalk.google.com,real-ip
+  - DOMAIN,alt4-mtalk.google.com,real-ip
+  - DOMAIN,alt5-mtalk.google.com,real-ip
+  - DOMAIN,alt6-mtalk.google.com,real-ip
+  - DOMAIN,alt7-mtalk.google.com,real-ip
+  - DOMAIN,alt8-mtalk.google.com,real-ip
+  - DOMAIN,mtalk.google.com,real-ip
+  - DOMAIN,local.adguard.org,real-ip
+  - DOMAIN,injections.adguard.org,real-ip
+  - DOMAIN-SUFFIX,8uri.cn,real-ip
+  - DOMAIN-SUFFIX,kanimg.com,real-ip
+  - DOMAIN-SUFFIX,sandai.net,real-ip
+  - DOMAIN-SUFFIX,thunderurl.com,real-ip
+  - DOMAIN-SUFFIX,xunlei.com,real-ip
+  - DOMAIN-SUFFIX,00cdn.com,real-ip
+  - DOMAIN-SUFFIX,88cdn.com,real-ip
+  - DOMAIN-SUFFIX,p2cdn.com,real-ip
+  - DOMAIN-SUFFIX,thundercdn.com,real-ip
+  - MATCH,fake-ip
+  use-hosts: true
+  default-nameserver:
+  - 114.114.114.114#DIRECT
+  - 223.5.5.5#DIRECT
+  - 119.29.29.29#DIRECT
+  - 180.76.76.76#DIRECT
+  - 180.184.1.1#DIRECT
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query#DIRECT
+  - https://doh.pub/dns-query#DIRECT
+  - https://doh.onedns.net/dns-query#DIRECT
+  nameserver:
+  - https://cloudflare-dns.com/dns-query#🌏️Main Proxy&disable-ipv6=true
+  direct-nameserver:
+  - https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+  direct-nameserver-follow-policy: true
+  nameserver-policy:
+    ntp.aliyun.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    rules.sakuraikaede.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    zashboard.sakuraikaede.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    yacd.sakuraikaede.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    clash.sakuraikaede.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    violet.sakuraikaede.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    +.lan: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    +.local: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    localhost.ptlogin2.qq.com: https://dns.alidns.com/dns-query#DIRECT&disable-ipv6=true
+    +.msftconnecttest.com: https://doh.pub/dns-query#🌏️Main Proxy&disable-ipv6=true
+    +.msftncsi.com: https://doh.pub/dns-query#🌏️Main Proxy&disable-ipv6=true
+    +.xboxservices.com: https://doh.pub/dns-query#💻Microsoft&disable-ipv6=true
+    +.xboxlive.com: https://doh.pub/dns-query#💻Microsoft&disable-ipv6=true
+    +.gamepass.com: https://doh.pub/dns-query#💻Microsoft&disable-ipv6=true
+    alt1-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt2-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt3-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt4-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt5-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt6-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt7-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    alt8-mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    mtalk.google.com: https://cloudflare-dns.com/dns-query#🔍Google&disable-ipv6=true
+    local.adguard.org: system
+    injections.adguard.org: system
+    +.8uri.cn: system
+    +.kanimg.com: system
+    +.sandai.net: system
+    +.thunderurl.com: system
+    +.xunlei.com: system
+    +.00cdn.com: system
+    +.88cdn.com: system
+    +.p2cdn.com: system
+    +.thundercdn.com: system
+proxies:
+- name: 🇭🇰 HK CMHK
+  type: vless
+  server: cmhk.akastrmix.com
+  port: 23112
+  udp: true
+  uuid: 16e0f5c3-7122-4389-8fc9-8064985c4440
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirror.xtom.com.hk
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qX6jxzKH1a3and28igvPm0H0VJ4em2RBNDquwtd6E3s
+    short-id: df0c942d
+    support-x25519mlkem768: true
+- name: 🇭🇰 HK CMHK-V6
+  type: vless
+  server: cmhkv6.akastrmix.com
+  port: 23112
+  udp: true
+  uuid: 16e0f5c3-7122-4389-8fc9-8064985c4440
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirror.xtom.com.hk
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qX6jxzKH1a3and28igvPm0H0VJ4em2RBNDquwtd6E3s
+    short-id: df0c942d
+    support-x25519mlkem768: true
+- name: 🇭🇰 HK CMHK-SS
+  type: ss
+  server: cmhk.akastrmix.com
+  port: 26655
+  cipher: 2022-blake3-aes-256-gcm
+  password: rzHAudN9ExMbmnE07WLtxNg1H5uaogZX+CAcrfqoIvI=:ysb4Sx7iGNttrQfSGc3u8GAMpj71JEFcC3nCbPcHpcE=
+  udp: true
+- name: 🇹🇼 TW HiNet
+  type: vless
+  server: hinet.akastrmix.com
+  port: 18899
+  udp: true
+  uuid: 2ed38066-8b3c-4984-b2b0-11b293e90d69
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirror.twds.com.tw
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6pDnJBDaDYmV9L9oA4dvnj5aTFJap47X8WRO7RERUBc
+    short-id: 1b8c33
+    support-x25519mlkem768: true
+- name: 🇹🇼 TW HiNet-V6
+  type: vless
+  server: hinetv6.akastrmix.com
+  port: 18899
+  udp: true
+  uuid: 2ed38066-8b3c-4984-b2b0-11b293e90d69
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirror.twds.com.tw
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6pDnJBDaDYmV9L9oA4dvnj5aTFJap47X8WRO7RERUBc
+    short-id: 1b8c33
+    support-x25519mlkem768: true
+- name: 🇹🇼 TW HiNet-SS
+  type: ss
+  server: hinet.akastrmix.com
+  port: 22677
+  cipher: 2022-blake3-aes-256-gcm
+  password: MS7/9wJhqIFwx3Oyx1UmkzNwZu8hP9MLnePZbXgXyTk=:n709cDqxTkVVnUd/Z9TofzjGGI9hAvAhKYYARom4rD4=
+  udp: true
+- name: 🇸🇬 SG AWS [赠品]
+  type: vless
+  server: awssg.akastrmix.com
+  port: 14218
+  udp: true
+  uuid: 9cf28290-fc29-4c27-aba0-477b9e84fcad
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirror.sg.gs
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kRi9NHnc8Oujm_6-BuyW7p2L7qdbxgOUOUQAcKJkfxk
+    short-id: '21'
+    support-x25519mlkem768: true
+- name: 🇯🇵 JP RFC [赠品]
+  type: vless
+  server: rfcjp.akastrmix.com
+  port: 18868
+  udp: true
+  uuid: 64d343c5-1284-4347-8235-1086c8fd5f20
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirrors.xtom.jp
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: WzSeUyHG0lN_IZLYlaX8QYB7omS7NagbFSDSEcYPQAY
+    short-id: 39f43e478a66066f
+    support-x25519mlkem768: true
+- name: 🇺🇸 US DMIT [赠品]
+  type: vless
+  server: dmitlax.akastrmix.com
+  port: 33752
+  udp: true
+  uuid: fe88148d-0f13-4861-9bdd-b39e4b49a7cb
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: mirrors.xtom.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: W-72JnL8cgKO-uShOTpEEaCmC83s2ujrXty3_mxzXVk
+    short-id: 119eaa6055887a
+    support-x25519mlkem768: true
+proxy-groups:
+- name: 🌏️Main Proxy
+  type: select
+  proxies:
+  - ♾️Auto Select
+  - DIRECT
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🇨🇳China Services
+  type: select
+  proxies:
+  - DIRECT
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🍎Apple
+  type: select
+  proxies:
+  - DIRECT
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🔍Google
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 💻Microsoft
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - DIRECT
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🤖AI
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 📺Bilibili
+  type: select
+  proxies:
+  - DIRECT
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🎙️Discord
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🎥Disney
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🪢Meta
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🎥Netflix
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 💬Reddit
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🎵Spotify
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 🎮Steam
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - DIRECT
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: ✈️Telegram
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: 💬Twitter
+  type: select
+  proxies:
+  - 🌏️Main Proxy
+  - ♾️Auto Select
+  - REJECT
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+- name: ♾️Auto Select
+  type: url-test
+  proxies:
+  - 🇭🇰 HK CMHK
+  - 🇭🇰 HK CMHK-V6
+  - 🇭🇰 HK CMHK-SS
+  - 🇹🇼 TW HiNet
+  - 🇹🇼 TW HiNet-V6
+  - 🇹🇼 TW HiNet-SS
+  - 🇸🇬 SG AWS [赠品]
+  - 🇯🇵 JP RFC [赠品]
+  - 🇺🇸 US DMIT [赠品]
+  url: https://cp.cloudflare.com
+  interval: 2592000
+  tolerance: 30
+  lazy: true
+rule-providers:
+  AI-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/AI/AI-Site.mrs
+    path: ./ruleset/AI-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Apple-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Apple/Apple-Site.mrs
+    path: ./ruleset/Apple-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Bilibili-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Bilibili/Bilibili-Site.mrs
+    path: ./ruleset/Bilibili-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  China-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/China/China-Site.mrs
+    path: ./ruleset/China-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  China-IP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/China/China-IP.mrs
+    path: ./ruleset/China-IP.mrs
+    proxy: DIRECT
+    interval: 600
+  Discord-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Discord/Discord-Site.mrs
+    path: ./ruleset/Discord-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Disney-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Disney/Disney-Site.mrs
+    path: ./ruleset/Disney-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Google-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Google/Google-Site.mrs
+    path: ./ruleset/Google-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Local-IP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Local/Local-IP.mrs
+    path: ./ruleset/Local-IP.mrs
+    proxy: DIRECT
+    interval: 600
+  Meta-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Meta/Meta-Site.mrs
+    path: ./ruleset/Meta-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Microsoft-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Microsoft/Microsoft-Site.mrs
+    path: ./ruleset/Microsoft-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Netflix-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Netflix/Netflix-Site.mrs
+    path: ./ruleset/Netflix-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Reddit-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Reddit/Reddit-Site.mrs
+    path: ./ruleset/Reddit-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Spotify-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Spotify/Spotify-Site.mrs
+    path: ./ruleset/Spotify-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Steam-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Steam/Steam-Site.mrs
+    path: ./ruleset/Steam-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Telegram-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Telegram/Telegram-Site.mrs
+    path: ./ruleset/Telegram-Site.mrs
+    proxy: DIRECT
+    interval: 600
+  Telegram-IP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Telegram/Telegram-IP.mrs
+    path: ./ruleset/Telegram-IP.mrs
+    proxy: DIRECT
+    interval: 600
+  Twitter-Site:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://rules.sakuraikaede.com/mihomo/Twitter/Twitter-Site.mrs
+    path: ./ruleset/Twitter-Site.mrs
+    proxy: DIRECT
+    interval: 600
+rules:
+- RULE-SET,Local-IP,DIRECT,no-resolve
+- AND,((DST-PORT,443),(NETWORK,UDP)),REJECT
+- DST-PORT,25/587/465/143/993/110/995,DIRECT
+- DOMAIN,ntp.aliyun.com,DIRECT
+- DOMAIN-SUFFIX,rules.sakuraikaede.com,DIRECT
+- DOMAIN,zashboard.sakuraikaede.com,DIRECT
+- DOMAIN,yacd.sakuraikaede.com,DIRECT
+- DOMAIN,clash.sakuraikaede.com,DIRECT
+- DOMAIN,violet.sakuraikaede.com,DIRECT
+- DOMAIN-SUFFIX,lan,DIRECT
+- DOMAIN-SUFFIX,local,DIRECT
+- DOMAIN,localhost.ptlogin2.qq.com,DIRECT
+- DOMAIN-SUFFIX,msftconnecttest.com,🌏️Main Proxy
+- DOMAIN-SUFFIX,msftncsi.com,🌏️Main Proxy
+- DOMAIN,alt1-mtalk.google.com,🔍Google
+- DOMAIN,alt2-mtalk.google.com,🔍Google
+- DOMAIN,alt3-mtalk.google.com,🔍Google
+- DOMAIN,alt4-mtalk.google.com,🔍Google
+- DOMAIN,alt5-mtalk.google.com,🔍Google
+- DOMAIN,alt6-mtalk.google.com,🔍Google
+- DOMAIN,alt7-mtalk.google.com,🔍Google
+- DOMAIN,alt8-mtalk.google.com,🔍Google
+- DOMAIN,mtalk.google.com,🔍Google
+- DOMAIN,local.adguard.org,DIRECT
+- DOMAIN,injections.adguard.org,DIRECT
+- DOMAIN-SUFFIX,googleapis.com,🔍Google
+- DOMAIN-SUFFIX,googleapis.cn,🔍Google
+- PROCESS-NAME,xray.exe,DIRECT
+- PROCESS-NAME,sing-box.exe,DIRECT
+- PROCESS-NAME,DownloadSDKServer.exe,DIRECT
+- PROCESS-NAME,CrossDeviceResume.exe,DIRECT
+- PROCESS-NAME,CrossDeviceService.exe,DIRECT
+- PROCESS-NAME,PhoneExperienceHost.exe,DIRECT
+- AND,((PROCESS-NAME,baidunetdiskhost.exe),(DST-PORT,80/1000-65535)),REJECT
+- RULE-SET,AI-Site,🤖AI
+- RULE-SET,Bilibili-Site,📺Bilibili
+- RULE-SET,Discord-Site,🎙️Discord
+- RULE-SET,Disney-Site,🎥Disney
+- RULE-SET,Meta-Site,🪢Meta
+- RULE-SET,Netflix-Site,🎥Netflix
+- RULE-SET,Reddit-Site,💬Reddit
+- RULE-SET,Spotify-Site,🎵Spotify
+- RULE-SET,Steam-Site,🎮Steam
+- RULE-SET,Telegram-Site,✈️Telegram
+- RULE-SET,Twitter-Site,💬Twitter
+- RULE-SET,Apple-Site,🍎Apple
+- RULE-SET,Google-Site,🔍Google
+- RULE-SET,Microsoft-Site,💻Microsoft
+- RULE-SET,China-Site,🇨🇳China Services
+- RULE-SET,Telegram-IP,✈️Telegram,no-resolve
+- RULE-SET,China-IP,🇨🇳China Services
+- MATCH,🌏️Main Proxy
